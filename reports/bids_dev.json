@@ -7,120 +7,6 @@
   "tool": {
    "label": "Tieback",
    "recall": 1.0,
-   "precision": 0.9153,
-   "f1": 0.9558,
-   "ci": {
-    "recall": [
-     1.0,
-     1.0
-    ],
-    "precision": [
-     0.8936,
-     0.9412
-    ],
-    "f1": [
-     0.9438,
-     0.9697
-    ]
-   },
-   "caught": 54,
-   "missed": 0,
-   "false_alarms": 5,
-   "needs_review": 2,
-   "perfect_quotes": 1,
-   "passages_verbatim": [
-    117,
-    117
-   ],
-   "by_state": {
-    "contradicted": [
-     16,
-     16
-    ],
-    "outdated": [
-     12,
-     12
-    ],
-    "deviation": [
-     7,
-     7
-    ],
-    "missing": [
-     9,
-     9
-    ],
-    "excluded": [
-     4,
-     4
-    ],
-    "option": [
-     6,
-     6
-    ]
-   },
-   "cost_per_quote_usd": 0.0676,
-   "calls": 43,
-   "latency_ms_p50": 9634,
-   "register_errors": [],
-   "detail": {
-    "gen/a": {
-     "missed": [],
-     "false_alarms": [
-      "5.3"
-     ],
-     "review": [
-      "4.6"
-     ]
-    },
-    "gen/b": {
-     "missed": [],
-     "false_alarms": [],
-     "review": []
-    },
-    "gen/c": {
-     "missed": [],
-     "false_alarms": [
-      "5.3"
-     ],
-     "review": []
-    },
-    "swg/a": {
-     "missed": [],
-     "false_alarms": [
-      "4.1"
-     ],
-     "review": [
-      "7.2"
-     ]
-    },
-    "swg/b": {
-     "missed": [],
-     "false_alarms": [
-      "4.1"
-     ],
-     "review": []
-    },
-    "swg/c": {
-     "missed": [],
-     "false_alarms": [
-      "4.1"
-     ],
-     "review": []
-    }
-   },
-   "options_priced": [
-    6,
-    6
-   ],
-   "outdated_named": [
-    12,
-    12
-   ],
-   "second_readings": 101
-  },
-  "single-strong": {
-   "label": "One careful prompt, claude-sonnet-5-6",
-   "recall": 1.0,
    "precision": 0.9643,
    "f1": 0.9818,
    "ci": {
@@ -129,11 +15,11 @@
      1.0
     ],
     "precision": [
-     0.931,
+     0.913,
      1.0
     ],
     "f1": [
-     0.9643,
+     0.9545,
      1.0
     ]
    },
@@ -172,28 +58,192 @@
      6
     ]
    },
-   "cost_per_quote_usd": 0.0542,
-   "calls": 6,
-   "latency_ms_p50": 13349,
+   "cost_per_quote_usd": 0.0042,
+   "calls": 10,
+   "latency_ms_p50": 16249,
    "register_errors": [],
    "detail": {
     "gen/a": {
      "missed": [],
-     "false_alarms": [
-      "5.3"
-     ],
+     "false_alarms": [],
      "review": []
     },
     "gen/b": {
      "missed": [],
-     "false_alarms": [],
+     "false_alarms": [
+      "4.8"
+     ],
      "review": []
     },
     "gen/c": {
      "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "swg/a": {
+     "missed": [],
      "false_alarms": [
-      "5.3"
+      "7.5"
      ],
+     "review": []
+    },
+    "swg/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "swg/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    }
+   },
+   "options_priced": [
+    6,
+    6
+   ],
+   "outdated_named": [
+    12,
+    12
+   ],
+   "small_print_named": [
+    16,
+    16
+   ],
+   "second_readings": 0,
+   "original_key": {
+    "recall": 1.0,
+    "precision": 0.9643,
+    "f1": 0.9818,
+    "ci": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      0.913,
+      1.0
+     ],
+     "f1": [
+      0.9545,
+      1.0
+     ]
+    },
+    "missed": 0,
+    "false_alarms": 2,
+    "perfect_quotes": 4,
+    "detail": {
+     "gen/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "gen/b": {
+      "missed": [],
+      "false_alarms": [
+       "4.8"
+      ],
+      "review": []
+     },
+     "gen/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "swg/a": {
+      "missed": [],
+      "false_alarms": [
+       "7.5"
+      ],
+      "review": []
+     },
+     "swg/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "swg/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     }
+    }
+   }
+  },
+  "single-strong": {
+   "label": "One careful prompt, claude-sonnet-5-6",
+   "recall": 1.0,
+   "precision": 0.9818,
+   "f1": 0.9908,
+   "ci": {
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "precision": [
+     0.9375,
+     1.0
+    ],
+    "f1": [
+     0.9677,
+     1.0
+    ]
+   },
+   "caught": 54,
+   "missed": 0,
+   "false_alarms": 1,
+   "needs_review": 0,
+   "perfect_quotes": 5,
+   "passages_verbatim": [
+    116,
+    117
+   ],
+   "by_state": {
+    "contradicted": [
+     16,
+     16
+    ],
+    "outdated": [
+     12,
+     12
+    ],
+    "deviation": [
+     7,
+     7
+    ],
+    "missing": [
+     9,
+     9
+    ],
+    "excluded": [
+     4,
+     4
+    ],
+    "option": [
+     6,
+     6
+    ]
+   },
+   "cost_per_quote_usd": 0.0523,
+   "calls": 6,
+   "latency_ms_p50": 12068,
+   "register_errors": [],
+   "detail": {
+    "gen/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "gen/b": {
+     "missed": [],
+     "false_alarms": [
+      "4.4"
+     ],
+     "review": []
+    },
+    "gen/c": {
+     "missed": [],
+     "false_alarms": [],
      "review": []
     },
     "swg/a": {
@@ -211,30 +261,86 @@
      "false_alarms": [],
      "review": []
     }
+   },
+   "original_key": {
+    "recall": 1.0,
+    "precision": 0.9818,
+    "f1": 0.9908,
+    "ci": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      0.9375,
+      1.0
+     ],
+     "f1": [
+      0.9677,
+      1.0
+     ]
+    },
+    "missed": 0,
+    "false_alarms": 1,
+    "perfect_quotes": 5,
+    "detail": {
+     "gen/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "gen/b": {
+      "missed": [],
+      "false_alarms": [
+       "4.4"
+      ],
+      "review": []
+     },
+     "gen/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "swg/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "swg/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "swg/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     }
+    }
    }
   },
   "single-fast": {
    "label": "One careful prompt, claude-haiku-5-5",
    "recall": 1.0,
-   "precision": 0.931,
-   "f1": 0.9643,
+   "precision": 0.9474,
+   "f1": 0.973,
    "ci": {
     "recall": [
      1.0,
      1.0
     ],
     "precision": [
-     0.8769,
-     0.9836
+     0.9057,
+     0.9844
     ],
     "f1": [
-     0.9344,
-     0.9917
+     0.9505,
+     0.9921
     ]
    },
    "caught": 54,
    "missed": 0,
-   "false_alarms": 4,
+   "false_alarms": 3,
    "needs_review": 0,
    "perfect_quotes": 3,
    "passages_verbatim": [
@@ -267,36 +373,35 @@
      6
     ]
    },
-   "cost_per_quote_usd": 0.0044,
+   "cost_per_quote_usd": 0.0042,
    "calls": 6,
-   "latency_ms_p50": 20254,
+   "latency_ms_p50": 20156,
    "register_errors": [],
    "detail": {
     "gen/a": {
      "missed": [],
      "false_alarms": [
-      "4.8",
-      "5.3"
+      "4.8"
      ],
      "review": []
     },
     "gen/b": {
      "missed": [],
-     "false_alarms": [],
+     "false_alarms": [
+      "4.8"
+     ],
      "review": []
     },
     "gen/c": {
      "missed": [],
      "false_alarms": [
-      "5.3"
+      "4.8"
      ],
      "review": []
     },
     "swg/a": {
      "missed": [],
-     "false_alarms": [
-      "7.5"
-     ],
+     "false_alarms": [],
      "review": []
     },
     "swg/b": {
@@ -309,13 +414,73 @@
      "false_alarms": [],
      "review": []
     }
+   },
+   "original_key": {
+    "recall": 1.0,
+    "precision": 0.9474,
+    "f1": 0.973,
+    "ci": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      0.9057,
+      0.9844
+     ],
+     "f1": [
+      0.9505,
+      0.9921
+     ]
+    },
+    "missed": 0,
+    "false_alarms": 3,
+    "perfect_quotes": 3,
+    "detail": {
+     "gen/a": {
+      "missed": [],
+      "false_alarms": [
+       "4.8"
+      ],
+      "review": []
+     },
+     "gen/b": {
+      "missed": [],
+      "false_alarms": [
+       "4.8"
+      ],
+      "review": []
+     },
+     "gen/c": {
+      "missed": [],
+      "false_alarms": [
+       "4.8"
+      ],
+      "review": []
+     },
+     "swg/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "swg/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "swg/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     }
+    }
    }
   },
   "chat-strong": {
    "label": "One plain request, claude-sonnet-5-6",
    "recall": 1.0,
-   "precision": 0.9,
-   "f1": 0.9474,
+   "precision": 0.8852,
+   "f1": 0.9391,
    "ci": {
     "recall": [
      1.0,
@@ -323,21 +488,21 @@
     ],
     "precision": [
      0.8491,
-     0.9524
+     0.9273
     ],
     "f1": [
      0.9184,
-     0.9756
+     0.9623
     ]
    },
    "caught": 54,
    "missed": 0,
-   "false_alarms": 6,
+   "false_alarms": 7,
    "needs_review": 0,
    "perfect_quotes": 1,
    "passages_verbatim": [
-    32,
-    61
+    27,
+    66
    ],
    "by_state": {
     "contradicted": [
@@ -365,16 +530,15 @@
      6
     ]
    },
-   "cost_per_quote_usd": 0.0551,
+   "cost_per_quote_usd": 0.055,
    "calls": 6,
-   "latency_ms_p50": 16133,
+   "latency_ms_p50": 16184,
    "register_errors": [],
    "detail": {
     "gen/a": {
      "missed": [],
      "false_alarms": [
-      "4.8",
-      "5.3"
+      "4.8"
      ],
      "review": []
     },
@@ -388,28 +552,96 @@
     "gen/c": {
      "missed": [],
      "false_alarms": [
-      "5.3"
+      "4.8"
      ],
      "review": []
     },
     "swg/a": {
      "missed": [],
      "false_alarms": [
-      "5.1"
+      "5.1",
+      "7.5"
      ],
      "review": []
     },
     "swg/b": {
      "missed": [],
-     "false_alarms": [],
+     "false_alarms": [
+      "5.1",
+      "7.2"
+     ],
      "review": []
     },
     "swg/c": {
      "missed": [],
-     "false_alarms": [
-      "5.1"
-     ],
+     "false_alarms": [],
      "review": []
+    }
+   },
+   "original_key": {
+    "recall": 1.0,
+    "precision": 0.8852,
+    "f1": 0.9391,
+    "ci": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      0.8491,
+      0.9273
+     ],
+     "f1": [
+      0.9184,
+      0.9623
+     ]
+    },
+    "missed": 0,
+    "false_alarms": 7,
+    "perfect_quotes": 1,
+    "detail": {
+     "gen/a": {
+      "missed": [],
+      "false_alarms": [
+       "4.8"
+      ],
+      "review": []
+     },
+     "gen/b": {
+      "missed": [],
+      "false_alarms": [
+       "4.8"
+      ],
+      "review": []
+     },
+     "gen/c": {
+      "missed": [],
+      "false_alarms": [
+       "4.8"
+      ],
+      "review": []
+     },
+     "swg/a": {
+      "missed": [],
+      "false_alarms": [
+       "5.1",
+       "7.5"
+      ],
+      "review": []
+     },
+     "swg/b": {
+      "missed": [],
+      "false_alarms": [
+       "5.1",
+       "7.2"
+      ],
+      "review": []
+     },
+     "swg/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     }
     }
    }
   }
@@ -421,12 +653,12 @@
     0.0
    ],
    "precision": [
-    -0.0943,
-    -0.0138
+    -0.0535,
+    0.0
    ],
    "f1": [
-    -0.0495,
-    -0.0074
+    -0.028,
+    0.0
    ]
   },
   "single-fast": {
@@ -435,12 +667,12 @@
     0.0
    ],
    "precision": [
-    -0.0701,
-    0.0329
+    -0.0397,
+    0.0666
    ],
    "f1": [
-    -0.037,
-    0.0185
+    -0.0217,
+    0.0351
    ]
   },
   "chat-strong": {
@@ -449,12 +681,57 @@
     0.0
    ],
    "precision": [
-    -0.031,
-    0.0693
+    0.0375,
+    0.114
    ],
    "f1": [
-    -0.0169,
-    0.0391
+    0.0204,
+    0.0615
+   ]
+  }
+ },
+ "planted_gaps": 54,
+ "tool_minus_original_key": {
+  "single-strong": {
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "precision": [
+    -0.0535,
+    0.0
+   ],
+   "f1": [
+    -0.028,
+    0.0
+   ]
+  },
+  "single-fast": {
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "precision": [
+    -0.0397,
+    0.0666
+   ],
+   "f1": [
+    -0.0217,
+    0.0351
+   ]
+  },
+  "chat-strong": {
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "precision": [
+    0.0375,
+    0.114
+   ],
+   "f1": [
+    0.0204,
+    0.0615
    ]
   }
  }

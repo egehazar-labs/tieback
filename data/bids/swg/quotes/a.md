@@ -125,105 +125,104 @@ Yours faithfully,
 
 | Parameter | Value |
 |---|---|
-| Short-time withstand current | 40 kA for 3 seconds |
-| Rated voltage and lightning impulse withstand | rated 36 kV with 170 kV lightning impulse withstand |
-| Protection relays | Protection relays with Modbus TCP |
-| Control and protection unit | LSC2B with partition class PM |
-| Insulation medium | Insulation by dry air, free of SF6 and other fluorinated gases |
-| Arc flash detection | Optical arc flash detection tripping in 7 ms |
+| Product | 33 kV switchgear, panel line-up |
+| Number of panels | 6 |
 | Panel width | 800 mm |
-| Panel depth | 1,500 mm |
-| Panel height | 2,350 mm |
-| Weight per panel (approx.) | 1,450 kg |
-| Exterior paint colour | RAL 7035 light grey |
-| Cable entry side | Front, bottom |
-| Cable entry type | Bottom entry cable box |
-| Enclosure material | Galvanised sheet steel |
-| Installation | Free-standing, indoor |
-| Lifting points per panel | 4 lifting eyes |
-| Packing units | 1 wooden crate per panel |
-| Number of transport pieces per panel | 2 |
-| Protective film | Removable, on all panel faces |
-| Packing list | 1 per shipment |
-| Shipment marking | Panel number on each crate |
-| Nameplate language | English |
-| Label language | English |
-| Nameplate material | Anodised aluminium |
-| Drawing format | DWG and PDF |
-| Drawing scale | As stated on each drawing |
-| Document language | English |
-| Panel numbering | Sequential, left to right |
-| Operating handle position | Front |
-| Accessory bag | 1 per panel |
+| Panel depth | 1,600 mm |
+| Panel height | 2,450 mm |
+| Overall line-up length | 4,800 mm |
+| Short-time withstand current | 40 kA for 3 seconds |
+| Rated voltage | 36 kV |
+| Lightning impulse withstand voltage | 170 kV |
+| Insulation medium | Dry air, free of SF6 and other fluorinated gases |
+| Protection relay communication | Protection relays with Modbus TCP |
+| Loss of service continuity category | LSC2B with partition class PM |
+| Arc flash detection | Optical arc flash detection, tripping in 7 ms |
+| Cable entry side | Rear |
+| Cable compartment depth | 1,100 mm |
+| Enclosure material | Galvanised steel sheet, 2.0 mm |
+| Paint colour (outer surfaces) | RAL 7035 light grey |
+| Front door hinge side | Left |
+| Floor fixing holes | 4 per panel, diameter 14 mm |
+| Net weight per panel (approx.) | 1,450 kg |
+| Total net weight of line-up | 8,700 kg |
+| Number of transport pieces | 8 |
+| Largest transport piece (L x W x H) | 2,600 mm x 1,700 mm x 2,300 mm |
+| Gross weight of largest transport piece | 1,950 kg |
+| Lifting points | 4 per transport piece, marked on base frame |
+| Packing units | 6 wooden crates, one per panel |
+| Packing material | Timber crate with PE film wrap |
+| Drawing sheet size | A3 landscape |
+| Operating handle | Removable, one per panel |
 
 ---
 
 # Annex B - General terms of sale
 
-**Article 1 - Delivery**
+## Article 1 - Governing law
 
-Delivery of the goods is made EXW the seller's works. Delivery dates stated by the seller are estimates only and do not bind the seller. These estimates are given for planning purposes. Any other delivery date becomes binding only if the parties expressly agree it in writing.
+These general terms of sale and every contract to which they apply are governed by the laws of the Kingdom of Norway, without regard to its conflict of law rules. The parties exclude the application of the United Nations Convention on Contracts for the International Sale of Goods. Any dispute arising out of or in connection with these terms shall be submitted to the courts of Oslo, Norway, which shall have exclusive jurisdiction, subject to any mandatory rules that apply to the parties.
 
-**Article 2 - Warranty claims**
+## Article 2 - Confidentiality
 
-Any claim relating to defects in the goods is subject to the limitation that it must be notified to the seller in writing within 12 months of dispatch from the works. A notification made after the expiry of that period is not accepted as a valid claim. The date of dispatch shall be evidenced by the seller's shipping documents. Each notification shall identify the goods concerned and describe the defect observed, to the extent permitted by law.
+Each party shall keep confidential all technical and commercial information received from the other party in connection with a contract that is marked as confidential. The receiving party shall use such information solely to evaluate and perform the contract and shall disclose it only to employees, advisers and subcontractors who need to know it and are bound by equivalent obligations. These obligations do not apply to information that is or becomes public without breach of these terms, or that the law requires to be disclosed.
 
-**Article 3 - Governing law**
+## Article 3 - Intellectual property
 
-This contract and any non-contractual obligations arising out of or in connection with it are governed by the laws of the Kingdom of Norway. The application of conflict-of-laws rules that would lead to the law of another jurisdiction is excluded. Where the parties have not agreed otherwise in writing, the courts competent at the seller's registered office shall have jurisdiction over disputes arising from this contract.
+The seller retains all intellectual property rights in its drawings, technical descriptions, software, know-how and other materials, whether created before or during the performance of a contract. No licence is granted by implication or by the supply of goods, except a non-exclusive right to use the goods for their intended purpose. The buyer shall not copy, modify or pass on the seller's materials to third parties without the seller's prior written consent.
 
-**Article 4 - Confidentiality**
+## Article 4 - Export control
 
-Each party shall keep confidential all technical, commercial and other information received from the other party in connection with this contract, and shall use such information solely for the purposes of performing this contract. Confidential information may be disclosed only to employees, advisers and subcontractors who need to know it and who are bound by equivalent obligations of confidence. This obligation does not apply to information that is or becomes publicly available without breach of this article, or that must be disclosed by law or by a competent authority. The obligations in this article remain in force after termination of this contract.
+The buyer shall comply with all applicable export control and customs laws and regulations, including those governing dual-use items. It shall not export, re-export or transfer the goods or technical information to any destination, end user or end use for which a licence is required, unless that licence has first been obtained. The seller may suspend performance where an export licence has not been granted or where continued performance would breach applicable export control rules.
 
-**Article 5 - Intellectual property**
+## Article 5 - Assignment
 
-All drawings, documents, software, specifications and other materials provided by the seller in connection with the goods remain the intellectual property of the seller or its licensors. The buyer receives no rights in such materials other than the right to use them for the operation, installation and maintenance of the goods as supplied. The buyer shall not copy, modify, reproduce or disclose such materials to third parties without the seller's prior written consent. Nothing in this contract transfers any patent, trademark, design or other intellectual property right of the seller.
+The buyer may not assign, transfer or otherwise dispose of any of its rights or obligations under a contract, in whole or in part, without the prior written consent of the seller. The seller may assign its rights to a company within its group, or to a successor to the relevant part of its business, by written notice to the buyer. Any purported assignment in breach of this article is void.
 
-**Article 6 - Export control**
+## Article 6 - Notices
 
-Each party shall comply with all applicable export control and sanctions laws and regulations governing the goods, technology and documentation supplied under this contract. The buyer shall not export, re-export or transfer the goods to any destination, person or end use where such action would require a licence or authorisation that has not been obtained. The buyer shall provide the seller with the end-use and end-user information reasonably required to verify compliance with this article.
+Notices under these terms shall be given in writing and delivered by hand, by registered post or by email to the address of the receiving party stated in the contract. A notice is deemed received on the day of delivery. Warranty claims are limited to defects notified within 12 months of dispatch from the works, and any later notice shall not be considered. Each party shall promptly inform the other of any change to its notice address.
 
-**Article 7 - Assignment**
+## Article 7 - Severability
 
-Neither party may assign, transfer or otherwise dispose of any of its rights or obligations under this contract without the prior written consent of the other party. Such consent shall not be unreasonably withheld where the assignment is made to a company within the same group that takes over the whole of the business to which this contract relates. Any purported assignment in breach of this article is void. An assignment does not release the assigning party from obligations accrued before the date of assignment.
+If any provision of these terms is or becomes invalid, illegal or unenforceable in whole or in part, the validity of the remaining provisions shall not be affected. The parties shall replace the invalid provision with a valid provision that comes as close as possible to its commercial purpose. The same approach applies to any gap in these terms. Where a provision cannot be replaced, the remaining terms continue to apply as agreed.
 
-**Article 8 - Notices**
+## Article 8 - Data protection
 
-Any notice under this contract shall be in writing and in the English language, and shall be delivered by hand, by registered post or by electronic mail to the address of the receiving party stated in the order documents or as later notified in writing. A notice delivered by hand is received on the day of delivery, a notice sent by post is received on the date of its delivery, and a notice sent by electronic mail is received when sent, provided that no delivery failure message is received by the sender. Each party shall promptly notify the other of any change of its address or contact details.
+Each party shall process personal data contained in any contract or related correspondence in accordance with applicable data protection legislation, including Regulation (EU) 2016/679 where it applies. Each party acts as an independent controller for the personal data of its own personnel and shall ensure that required notices have been given. Where the seller processes personal data on behalf of the buyer, the parties shall first conclude a separate data processing agreement.
 
-**Article 9 - Severability**
+## Article 9 - Packaging
 
-If any provision of this contract is or becomes invalid, illegal or unenforceable, the validity, legality and enforceability of the remaining provisions shall not be affected or impaired. The parties shall negotiate in good faith to replace the invalid provision with a valid provision that comes as close as possible to the economic and legal purpose of the original provision. The failure of either party to enforce any provision at any time shall not constitute a waiver of that provision or of the right to enforce it later.
+The seller packs the goods in the packing units and materials stated in Annex A, in a manner intended to protect them during normal transport. The goods are delivered EXW the seller's works. Delivery dates are estimates and do not bind the seller. Any change to packing requested by the buyer requires the seller's written agreement.
 
-**Article 10 - Data protection**
+## Article 10 - Waiver
 
-Each party shall comply with the data protection laws applicable to the processing of personal data in connection with this contract, including Regulation (EU) 2016/679 where applicable. Personal data exchanged between the parties shall be processed only for the performance, administration and follow-up of this contract. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure. The parties shall cooperate in responding to requests from data subjects and supervisory authorities.
+No failure or delay in exercising a right under these terms operates as a waiver of it. A waiver is effective only if given in writing and expressly referring to the provision waived. A single or partial exercise of a right does not preclude its further exercise. A waiver of one breach does not waive any other breach. Time limits in these terms, including the period in Article 6, are not extended by delay or course of dealing.
 
-**Article 11 - Contract language**
+## Article 11 - Records
 
-This contract is drawn up in the English language. Where the contract or any related document is translated into another language, the English text shall prevail in case of any inconsistency or doubt as to interpretation. Technical documents, drawings and nameplates shall be in the languages stated in the technical data sheet forming part of this contract. Correspondence between the parties relating to this contract shall be conducted in English unless the parties agree otherwise in writing.
+Each party shall keep complete and accurate records of orders, confirmations, dispatch notes and correspondence relating to each contract for the period required by applicable law. The seller's records of dispatch from the works are evidence of the date of dispatch, absent manifest error. The buyer may inspect the relevant records of the seller on reasonable prior notice during normal business hours, subject to Article 2. Records may be kept electronically if they can be reproduced in readable form.
 
-**Article 12 - Packaging**
+## Article 12 - Code of conduct
 
-The goods are packed in the manner stated in the technical data sheet, which forms part of this contract, including the number of packing units and transport pieces indicated there. Packing is intended to protect the goods during normal handling and transport from the works. Packing lists and shipment markings shall identify each transport piece by its panel number. Any change to the packing arrangement requires the prior written agreement of both parties.
+Each party shall conduct its business in accordance with applicable anti-corruption and anti-money laundering laws and with recognised principles of good business conduct. Neither party shall offer, promise, give, request or accept any improper advantage in connection with a contract. Each party shall maintain internal procedures appropriate to its size to prevent such conduct, and shall report to the other party without undue delay any credible suspicion of a breach of this article. Each party shall ensure that its subcontractors are bound by equivalent obligations.
 
-**Article 13 - Force majeure**
+## Article 13 - Sanctions
 
-Neither party shall be in breach of this contract to the extent that performance is prevented or delayed by an event beyond its reasonable control, including natural disasters, war, armed conflict, epidemic, government action or failure of public utilities. The affected party shall notify the other party without undue delay, stating the nature and expected duration of the event, and shall make reasonable efforts to mitigate its effects. Performance shall resume as soon as the event has ceased to prevent it.
+Each party represents that neither it nor its owners or controlling persons is subject to sanctions administered by the United Nations, the European Union, Norway or the United States. The buyer shall not use the goods, or resell them to any person, in a manner that would violate applicable sanctions. If a sanctions measure makes performance unlawful, the affected party may suspend performance for as long as the prohibition continues, and the parties shall cooperate in good faith.
 
-**Article 14 - Records and code of conduct**
+## Article 14 - Headings and interpretation
 
-Each party shall keep complete and accurate records relating to this contract, including test reports, certificates, inspection documents and correspondence, for the period required by applicable law. Each party shall conduct its business in accordance with applicable anti-bribery, anti-corruption and labour standards, and shall ensure that its employees and subcontractors comply with the code of conduct applicable to the seller, a copy of which is available on request. Each party shall permit reasonable access to such records for audit purposes where required by law.
+Headings in these terms are for convenience only and do not affect their interpretation. Words in the singular include the plural and vice versa. The word including is to be read without limitation. References to articles are to articles of these terms, and references to annexes are to annexes forming part of the relevant offer. Where these terms conflict with a specific written agreement signed by both parties, that agreement prevails.
 
 ---
 
 # Annex C - About us
 
-Nordhavn Switchgear AS is a Norwegian manufacturer of medium-voltage switchgear for utilities, industrial plants and renewable energy projects. The company was founded on the Norwegian coast with a focus on compact and reliable switchgear suited to demanding climatic conditions, and it has since grown into an established supplier to customers in Northern Europe and beyond.
+Nordhavn Switchgear AS is a Norwegian manufacturer of medium-voltage switchgear for utilities, industrial plants, renewable energy installations and infrastructure projects. The company began in a small workshop on the Norwegian coast and grew over several decades into an established supplier of metal-enclosed switchgear for voltages up to 36 kV. Its development has been guided by a steady focus on reliable operation, practical installation and long service life.
 
-Manufacturing is carried out at the company's own works, where switchgear panels are assembled, wired and tested before dispatch. The production area is organised into assembly, busbar preparation, wiring and final test zones, supported by in-house engineering for layout, protection settings and documentation.
+Production takes place at two factories in Norway. The main factory houses assembly, wiring and final checking lines for switchgear panels, while the second site handles sheet-metal fabrication and surface treatment. Both sites are organised around clear material flows, trained personnel and documented work instructions.
 
-The company operates under a quality management system aligned with ISO 9001 and an environmental management system aligned with ISO 14001. Its staff are trained in electrical safety and handling procedures, and product development follows recognised international standards for medium-voltage equipment. Continuous improvement, traceability of components and clear documentation form the basis of the company's approach to its customers.
+The company operates a quality management system certified to a recognised international standard, and its environmental management is certified in the same way. Certification is confirmed by independent bodies at regular intervals, and the company continues to invest in training and in the modernisation of its equipment.
 
-Nordhavn Switchgear AS works with consultants, contractors and grid operators on projects of varying size, adapting its equipment and documentation to the requirements of each installation and the regulations that apply to it.
+Nordhavn Switchgear AS works closely with customers, consultants and partners to match each project to the conditions of the site.

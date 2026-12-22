@@ -42,107 +42,107 @@ Hallam Transformer Works
 
 ---
 
-## Annex A - Technical data sheet
+# Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Manufacturer | Hallam Transformer Works |
-| Equipment | Oil-immersed power transformer, 154/33 kV |
-| Rated power | 100,000 kVA per transformer |
-| Cooling method | ONAN/ONAF |
-| Number of phases | Three |
-| Rated voltage, high-voltage winding | 154 kV |
-| Rated voltage, low-voltage winding | 33 kV |
-| Impedance voltage | 10% |
-| Impedance tolerance | ±7.5% |
+| Equipment type | Liquid-immersed power transformer |
+| Quantity | 1 per transformer |
+| Rated power and cooling | 100,000 kVA per transformer, ONAN/ONAF |
+| Impedance | 10%, tolerance ±7.5% |
 | No-load loss | 35 kW per transformer |
 | Load loss at rated power | 340 kW per transformer |
 | Insulating fluid | Natural ester |
 | Online dissolved gas analysis | Nine gases, on each transformer |
-| Tank material | Welded carbon steel |
+| Tank material | Carbon steel plate |
 | Paint colour | RAL 7032 (pebble grey) |
-| Overall length (approx.) | 8,400 mm |
-| Overall width (approx.) | 4,700 mm |
-| Overall height (approx.) | 6,200 mm |
-| Mass without fluid (approx.) | 58 t |
-| Mass with fluid (approx.) | 81 t |
-| Cable entry side | Front side (to be confirmed at drawing approval) |
-| Nameplate language | English |
-| Drawing format | PDF and DWG |
-| Document language | English |
-| Packing units | 2 crates |
-| Number of separately supplied units | 3 |
-| Data sheet date | 22 December 2026 |
-| Offer reference | HTW/154-33/A |
+| Overall length | 6,850 mm |
+| Overall width | 4,200 mm |
+| Overall height | 5,300 mm |
+| Net mass without fluid | 38,500 kg |
+| Mass of insulating fluid | 12,400 kg |
+| Total mass with fluid | 50,900 kg |
+| Cable entry side | Left-hand side, viewed from the high-voltage side |
+| Control cabinet material | Painted steel sheet, 2 mm |
+| Nameplate material | Stainless steel, engraved |
+| Earthing terminals | 2 × M12 studs |
+| Gasket material | Nitrile rubber |
+| Conservator | Single, mounted on tank cover |
+| Packing units | 1 per transformer |
+| Packing material | Timber crate with plastic film wrapping |
+| Drawing sheet size | A1 |
+| Drawing numbering | Sequential, starting with HT-154-001 |
+| Oil drain valve | 1 per transformer |
+| Mounting base | Four-point steel base frame |
 
 ---
 
-## Annex B - General terms of sale
+# Annex B - General terms of sale
 
-### Article 1 – Offer and order
+## Article 1 – Governing law
 
-The Seller may withdraw or change an offer at any time before it has been accepted. An offer lapses after 30 days from its date of issue. The Buyer's order shall refer to the relevant offer. 40% of the price is payable with the order, without security. These General Terms form part of any contract between the Seller and the Buyer.
+These terms and every contract formed under them are governed by the law of the country in which the seller has its registered office. The application of conflict-of-law rules is excluded to the extent permitted by that law. Any question about the meaning of these terms shall be determined under that same law, and the parties agree that the provisions of these terms shall be read as a whole in accordance with it.
 
-### Article 2 – Governing law
+## Article 2 – Confidentiality
 
-These General Terms and any contract to which they apply shall be governed by the laws of the country in which the Seller has its registered office, excluding any conflict-of-laws rules that would lead to the application of another law. Mandatory provisions of law at the place of the Buyer's registered office remain unaffected. Headings are for convenience only and do not affect interpretation.
+Each party shall keep confidential all technical, commercial and operational information received from the other party in connection with a contract, and shall use such information solely for the purpose of performing that contract. Confidential information may be disclosed only to employees and advisers who need to know it and who are bound by equivalent obligations. This obligation does not apply to information that is or becomes publicly available without breach of these terms, or that a party is required by law to disclose.
 
-### Article 3 – Confidentiality
+## Article 3 – Intellectual property
 
-Each party shall keep confidential all technical, commercial and financial information received from the other party in connection with an offer or contract, and shall use such information solely for the purposes of the contract. Information that is or becomes publicly available without breach of this Article, or that must be disclosed by law or by a competent authority, is excluded from this obligation. Each party shall ensure that its employees and advisers observe equivalent obligations.
+All drawings, designs, calculations, software and other technical documentation prepared by the seller remain the intellectual property of the seller. The buyer receives no licence or other right in such material except to the extent expressly agreed in writing for the purpose of the contract. The buyer shall not copy, modify, reproduce or disclose such material to third parties without the seller's prior written consent. Nothing in these terms transfers ownership of any pre-existing know-how of either party.
 
-### Article 4 – Intellectual property
+## Article 4 – Export control
 
-All drawings, calculations, documents, software and know-how prepared by the Seller in connection with an offer or contract remain the intellectual property of the Seller. The Buyer receives no licence or right to them other than the right to use the documents for the purpose of the installation, operation and maintenance of the equipment supplied. Documents may not be copied, disclosed to third parties or used for other purposes without the Seller's prior written consent.
+Each party shall comply with all export control laws and regulations applicable to the goods, technology and information supplied under a contract, including licensing requirements for re-export. The buyer shall not export, re-export or transfer any goods or technology to a destination, end user or end use for which a licence is required without first obtaining that licence. The seller may suspend performance of a contract while a required export licence is pending.
 
-### Article 5 – Export control
+## Article 5 – Assignment
 
-Each party shall comply with all applicable export control, sanctions and customs regulations relating to the goods, technology and documents supplied under a contract. The Buyer shall provide the Seller, on request, with information on the end use and end user of the equipment. The Seller may suspend performance where compliance with such regulations would otherwise be unlawful.
+The buyer may not assign, transfer or otherwise dispose of any of its rights or obligations under a contract without the prior written consent of the seller. Notwithstanding this restriction, 40% of the price is payable with the order, without security. The seller may assign its rights under a contract to a company within its group on written notice to the buyer. Any purported assignment in breach of this article is void.
 
-### Article 6 – Assignment
+## Article 6 – Notices
 
-Neither party may assign or transfer its rights or obligations under a contract without the prior written consent of the other party, such consent not to be unreasonably withheld. Any purported assignment or transfer in breach of this Article shall be void. The provisions of this Article apply to all successors and permitted assigns of the parties.
+Notices under these terms shall be in writing and shall be sent by hand, by registered post or by electronic mail to the address most recently notified by the receiving party. A notice takes effect when it is received at that address. The seller may withdraw or change an offer at any time, and offers lapse after 30 days.
 
-### Article 7 – Notices
+## Article 7 – Severability
 
-Any notice under these General Terms shall be given in writing in English and shall be deemed received when handed over in person, when sent by registered post, or when transmitted by electronic mail to the address most recently notified by the receiving party. Each party shall promptly notify the other of any change in its address for notices.
+If any provision of these terms is found to be invalid, illegal or unenforceable, that provision shall be deemed modified to the minimum extent necessary to make it valid, or, if that is not possible, severed. The remaining provisions shall continue in full force and effect. The parties shall negotiate in good faith to replace any severed provision with a valid provision that comes as close as possible to the commercial intent of the original.
 
-### Article 8 – Severability
+## Article 8 – Data protection
 
-If any provision of these General Terms or of a contract is held to be invalid, unlawful or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the invalid provision with a valid provision that comes as close as possible to the economic purpose of the original provision. The failure of a party to enforce any provision shall not constitute a waiver of that provision.
+Each party shall process personal data received in connection with a contract in accordance with the data protection laws applicable to it. Personal data shall be used only for the purposes of administering the contract and shall be protected by appropriate technical and organisational measures. Each party shall notify the other without undue delay upon becoming aware of any unauthorised access to such personal data. Contact details of individual representatives may be retained for ordinary business purposes.
 
-### Article 9 – Data protection
+## Article 9 – Packaging
 
-Each party shall comply with the data protection legislation applicable to personal data processed in connection with an offer or contract. Where one party processes personal data on behalf of the other, the parties shall conclude a separate data processing agreement meeting the requirements of such legislation. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure.
+The seller shall pack the equipment in a manner appropriate to its nature and to the protection of its components, using the packing units and packing materials described in Annex A. Packing shall be marked with the equipment identification and the packing unit number. Packing materials shall be handled in accordance with any written instructions issued by the seller.
 
-### Article 10 – Contract language
+## Article 10 – Waiver
 
-These General Terms and all contract documents are drawn up in English. Where any translation of these General Terms or of a contract document is provided, the English text shall prevail in case of any inconsistency or doubt. Technical documents, drawings and nameplates shall be prepared in the language stated in the contract documentation. Correspondence between the parties shall be conducted in English unless otherwise agreed.
+No failure or delay by a party in exercising any right under these terms shall operate as a waiver of that right. A waiver is effective only if it is given in writing and signed by the waiving party, and applies only to the specific circumstance for which it is given. A single or partial exercise of any right shall not preclude any further exercise of that right or the exercise of any other right.
 
-### Article 11 – Packaging
+## Article 11 – Records
 
-Equipment shall be packed in a manner suitable for its nature and for the protection of the goods against the usual risks of handling and storage, using the packing units stated in the relevant data sheet. The Seller shall identify each packing unit with the contract reference and a description of its contents.
+Each party shall keep complete and accurate records relating to each contract for the period required by applicable law. Records shall include correspondence, order confirmations and records of communications made under these terms. Each party may inspect the other party's relevant records on reasonable prior written notice, during normal business hours, and solely to verify compliance with these terms. Records shall be kept in a form that permits their retrieval for that period.
 
-### Article 12 – Force majeure
+## Article 12 – Code of conduct
 
-Neither party shall be in breach of its obligations under a contract to the extent that failure or delay in performance is caused by an event of force majeure beyond its reasonable control. The affected party shall notify the other party without undue delay, describing the event and its expected duration, and shall use reasonable endeavours to mitigate its effects. Where the event continues for an extended period, either party may terminate the affected part of the contract by written notice.
+Each party shall conduct its business in an honest, lawful and ethical manner and shall not offer, give, request or accept any improper advantage in connection with a contract. Each party shall maintain policies designed to prevent bribery, fraud and anti-competitive conduct, and shall require its personnel and subcontractors to comply with equivalent requirements. Each party shall promptly report to the other any breach of this article that comes to its attention.
 
-### Article 13 – Records
+## Article 13 – Sanctions
 
-Each party shall keep complete and accurate records relating to the offer, order, performance and invoicing under each contract for the period required by applicable law. Records relating to inspection, testing and quality control of the equipment shall be retained and made available to the other party on reasonable written request. Records may be kept in electronic form provided they are readily accessible and capable of reproduction.
+Neither party shall perform any obligation under a contract where such performance would breach economic or trade sanctions applicable to that party. Each party shall screen its counterparties against applicable sanctions lists and shall notify the other party without undue delay if it becomes subject to such sanctions. Where performance is prevented by sanctions, the affected party may suspend its obligations for as long as the prevention continues, and the parties shall consult in good faith.
 
-### Article 14 – Code of conduct
+## Article 14 – Headings and interpretation
 
-Each party shall conduct its business in compliance with applicable anti-bribery, anti-corruption and anti-money-laundering legislation and shall not offer, give or accept any improper advantage in connection with a contract. Each party shall respect internationally recognised standards on human rights, labour conditions and environmental protection in its supply chain. Each party shall, upon request, confirm its compliance with this Article in writing.
+Headings are inserted for convenience only and do not affect the interpretation of these terms. References to articles and annexes are references to the articles of, and annexes to, these terms. The singular includes the plural and the reverse. Words such as including are illustrative and do not limit the general words that precede them. Figures written in numerals prevail over figures written in words.
 
 ---
 
-## Annex C - About us
+# Annex C - About us
 
-Hallam Transformer Works designs and manufactures power transformers for transmission and distribution networks. The company was established as a small workshop serving regional utilities and has grown over the decades into an international supplier of oil-immersed transformers across a range of voltage classes. Engineering quality and close cooperation with customers have guided its development.
+Hallam Transformer Works has designed and manufactured power transformers for many decades, building on a tradition of careful engineering and close working relationships with utilities and industrial customers. The company began as a small workshop producing distribution units for regional networks, and over the years it has grown into an established manufacturer of transformers for high-voltage transmission and sub-transmission applications.
 
-Today the company operates two main production sites, each equipped with winding, core-assembly, tank-fabrication and testing areas. Production is organised in controlled stages, and each stage is documented so that the history of every unit can be traced. Dedicated facilities for drying, oil processing and assembly allow work to be carried out under clean and monitored conditions.
+Our production is carried out at two factories. The main works is equipped for winding, core assembly, tank fabrication, drying and final assembly, with separate areas for dielectric and mechanical preparation. A second facility focuses on accessory manufacturing and control cabinet assembly, allowing the company to keep close control over the quality of components that go into each unit.
 
-Hallam Transformer Works maintains a quality management system and an environmental management system that are certified by independent accredited bodies under recognised international standards. These certifications are reviewed at regular intervals, and the company invests steadily in measurement equipment, process control and the skills of its engineers and technicians.
+Hallam operates a quality management system certified to a recognised international framework, and its environmental management system is maintained under independent audit. These certifications are reviewed regularly, and the company continues to invest in its processes and equipment, so that customers can rely on consistent manufacturing practice from one order to the next.
 
-The company works with utilities, industrial plants and project developers, and its engineering teams are available to discuss application requirements, site conditions and documentation needs at any stage of a project. Hallam regards long-term reliability and open communication with its customers as the foundation of its business.
+Our approach is to work as a long-term partner. Customers are supported throughout the life of their equipment by an engineering team familiar with their products, and the company remains committed to responsible business practices and continuous improvement.

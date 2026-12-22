@@ -132,108 +132,110 @@ Yours faithfully,
 
 ---
 
-Annex A - Technical data sheet
+## Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Equipment type | Uninterruptible power supply (UPS) unit |
-| Manufacturer | Korvan Güç Sistemleri A.Ş. |
-| Efficiency | 96.5% double-conversion efficiency at 50% load |
-| Battery type | lithium iron phosphate batteries tested to UL 9540A |
-| Bypass arrangement | centralised static bypass, 100% continuous |
-| Rated output per UPS | 1.0 MW per UPS at unity power factor and 95 °F |
-| Cabinet dimensions (W × D × H) | 800 mm × 1,000 mm × 2,000 mm |
-| Weight per cabinet | 850 kg |
-| Cabinet paint colour | RAL 7035 light grey |
+| Product | Uninterruptible power supply (UPS) system |
+| Double-conversion efficiency at 50% load | 96.5% |
+| Output rating | 1.0 MW per UPS at unity power factor and 95 °F |
+| Static bypass | Centralised static bypass, 100% continuous |
+| Battery technology | Lithium iron phosphate batteries tested to UL 9540A |
+| UPS cabinet dimensions (W × D × H) | 1,200 mm × 1,000 mm × 2,000 mm |
+| UPS cabinet net weight | 1,450 kg |
+| UPS cabinet gross weight (packed) | 1,620 kg |
+| Paint colour, UPS cabinet | RAL 7035 (light grey), textured |
 | Cable entry side | Bottom |
-| Cable gland plate | Removable, bottom side |
+| Gland plate material | Aluminium, 3 mm |
+| Gland plate position | Bottom, removable |
+| Lifting points | 4 × M16 eyebolt points on cabinet roof frame |
+| Transport pieces per UPS cabinet | 2 |
+| Packing unit | Wooden crate with steel strapping |
+| Packing units per UPS cabinet | 1 |
+| Plinth height | 100 mm |
+| Floor fixing holes | 4 × Ø16 mm |
 | Front door hinge side | Left |
-| Door handle colour | Black |
-| Base frame | Steel base frame with levelling feet |
-| Mounting | Floor-standing |
-| Packing units | One wooden crate per cabinet |
-| Number of transport pieces per UPS | 2 |
-| Pallet type | Fumigated wooden pallet |
-| Pallet dimensions (L × W) | 1,200 mm × 1,000 mm |
-| Gross weight per package | 950 kg |
-| Package marking | Equipment reference, gross weight and handling symbols |
-| Nameplate language | English and Turkish |
-| Nameplate material | Stainless steel |
-| Display language | English |
-| Documentation language | English |
-| Drawing format | PDF and DWG |
-| Drawing sheet size | A1 |
-| Equipment tag | To be assigned by buyer |
+| Air inlet | Front, lower section |
+| Air outlet | Top |
+| Frame material | Painted sheet steel, 2 mm |
+| Earthing terminal | M10 bolt, rear lower corner |
+| Mounting | Floor-standing, free-standing |
+| Battery cabinet dimensions (W × D × H) | 800 mm × 1,000 mm × 1,900 mm |
+| Battery cabinet net weight | 980 kg |
+| Paint colour, battery cabinet | RAL 7035 (light grey), textured |
+| Battery cabinet cable entry side | Bottom |
+| Drawing sheet size | A1 (594 mm × 841 mm) |
+| Drawing number prefix | KGS-UPS-DR |
+"
 
 ---
 
-Annex B - General terms of sale
+## Annex B - General terms of sale
 
-**Article 1 – Offers**
+**Article 1 – Governing law**
 
-The seller may withdraw or change an offer at any time. Unless the offer states otherwise, every offer lapses 30 days after its date of issue. An offer that has lapsed may not be accepted, and any later acceptance constitutes a new offer which the seller may refuse. Withdrawal or change of an offer takes effect when communicated in writing to the buyer.
+These terms and any contract formed under them shall be governed by and construed in accordance with the laws of the Republic of Türkiye, without regard to its conflict of laws principles. The parties shall apply those laws to every question concerning their rights and obligations arising from the offer and from the sale of the equipment described in these annexes. Nothing in this article removes any mandatory rule of law that applies to the buyer and cannot be excluded by agreement.
 
-**Article 2 – Delivery**
+**Article 2 – Confidentiality**
 
-Delivery is made EXW the seller's works, and the seller's works shall be the place of delivery. Any date for delivery stated in an offer, order acknowledgement or other document is an estimate only. Delivery dates are estimates that do not bind the seller, and the buyer shall not treat any estimated date as fixed. The parties shall cooperate in good faith to confirm arrangements for collection of the equipment.
+Each party shall keep confidential all technical and commercial information received from the other party in connection with the offer and the equipment. Such information shall be used solely for evaluating, ordering and operating the equipment. The receiving party shall restrict access to employees and advisers who need to know it and who are bound by equivalent duties. This obligation does not apply to information that is or becomes publicly available, or that must be disclosed by law or by a competent authority.
 
-**Article 3 – Governing law**
+**Article 3 – Intellectual property**
 
-These general terms of sale and every contract to which they apply shall be governed by and construed in accordance with the laws of the Republic of Türkiye, without regard to conflict of laws principles. The United Nations Convention on Contracts for the International Sale of Goods shall not apply. The courts of competent jurisdiction in the Republic of Türkiye shall have jurisdiction over any dispute arising from them.
+All drawings, data sheets, software, documentation and other intellectual property supplied by the seller remain the exclusive property of Korvan Güç Sistemleri A.Ş. or its licensors. No licence is granted by implication. The buyer shall not copy, modify, reverse engineer or disclose such materials except as expressly permitted in writing by the seller. Drawings and data sheets supplied for planning purposes may be used only for that purpose. Any other use requires the prior written consent of the seller.
 
-**Article 4 – Confidentiality**
+**Article 4 – Export control**
 
-Each party shall keep confidential all technical drawings, specifications, commercial information and other non-public material received from the other party in connection with a contract. Such material shall be used solely for the contract and disclosed only to employees and advisers who need to know it. These obligations do not apply to information that is or becomes public without fault of the receiving party, or that must be disclosed by law.
+Each party shall comply with all applicable export control laws and regulations, including those governing the export, re-export and transfer of goods, software and technology. The buyer shall provide the seller, upon request, with accurate information on the intended end use and end user of the equipment. The seller may suspend any action under these terms where compliance with export control requirements would otherwise be breached, and shall notify the buyer of such suspension in writing as soon as reasonably practicable.
 
-**Article 5 – Intellectual property**
+**Article 5 – Assignment**
 
-All designs, drawings, software, documentation and other intellectual property owned by the seller before or during performance of a contract remain its exclusive property. Nothing in these terms transfers any intellectual property right to the buyer, and the buyer shall not copy, modify or reverse engineer such material without written consent. Documents prepared specifically for the buyer may be used solely for the relevant contract.
+Neither party may assign, transfer or otherwise dispose of its rights or obligations under these terms without the prior written consent of the other party, such consent not to be unreasonably withheld. Any purported assignment made in breach of this article shall be void. Nothing in this article prevents a party from assigning its rights to a successor of all or substantially all of its business, provided that the successor agrees in writing to be bound by these terms.
 
-**Article 6 – Export control**
+**Article 6 – Notices**
 
-Each party shall comply with all applicable export control, sanctions and customs laws and regulations. The buyer shall not re-export or transfer the equipment, technology or documentation to any prohibited or restricted destination, end user or end use without required authorisations. The buyer shall provide the seller with end-use and end-user information reasonably required to comply with those laws.
+Any notice given under these terms shall be in writing and shall be sent by hand, by registered post or by email to the address stated in the relevant offer or order. A notice sent by hand is received on the day of handover, a notice sent by registered post is received on the date shown on the acknowledgement of receipt, and an email is received when sent, unless a failure message is returned. Each party shall notify the other of any change of notice address.
 
-**Article 7 – Assignment**
+**Article 7 – Severability**
 
-Neither party may assign, transfer or otherwise dispose of any right or obligation under a contract without the prior written consent of the other party, which shall not be unreasonably withheld. The seller may engage qualified subcontractors for any part of a contract, but shall remain responsible to the buyer for their performance.
+If any provision of these terms is held to be invalid, illegal or unenforceable by a competent court or authority, that provision shall be modified to the minimum extent necessary to make it valid and enforceable. The remaining provisions shall continue in full force and effect. The parties shall negotiate in good faith to replace the affected provision with a valid provision that achieves, as closely as possible, the commercial intent of the original provision.
 
-**Article 8 – Notices**
+**Article 8 – Data protection**
 
-All notices under these terms shall be made in writing, in English, and delivered by hand, registered post or electronic mail to the address stated in the contract. A notice takes effect on receipt by the addressee. Each party shall promptly notify the other of any change to its notice details.
+Each party shall comply with applicable data protection legislation when processing personal data in connection with the offer, the sale and the equipment. Personal data exchanged between the parties shall be limited to what is necessary for the purposes of these terms and shall be protected against unauthorised access. Each party shall process personal data only for those purposes. The parties shall cooperate promptly in responding to requests from data subjects or supervisory authorities.
 
-**Article 9 – Severability**
+**Article 9 – Packaging**
 
-If any provision of these terms is held invalid, illegal or unenforceable by a competent court, it shall be modified to the minimum extent necessary to make it enforceable or, failing that, severed. The validity, legality and enforceability of the remaining provisions shall not be affected in any way. The parties shall then negotiate in good faith a replacement provision as close as possible to the intent of the provision concerned.
+The seller shall pack the equipment in the packing units and transport pieces specified in Annex A, in a manner intended to protect it against the usual risks of handling and transport. Lifting points, crate markings and packing materials shall be as described in the technical data sheet. Each crate shall bear the equipment identification and the drawing number prefix stated in Annex A. Any special packing requirement of the buyer shall be agreed in writing before packing begins.
 
-**Article 10 – Data protection**
+**Article 10 – Waiver**
 
-Each party shall comply with applicable data protection laws in relation to personal data processed under a contract, including Law No. 6698. Personal data of the other party's employees and representatives shall be processed only to administer the contract and meet legal obligations. Each party shall apply appropriate security measures to such data and notify the other without undue delay of any personal data breach affecting it.
+No failure or delay by a party in exercising any right under these terms shall operate as a waiver of that right. A single or partial exercise of any right shall not preclude any further exercise of it or the exercise of any other right. A waiver is effective only if it is given in writing and signed by an authorised representative of the party waiving the right. A waiver of one breach shall not constitute a waiver of any later breach.
 
-**Article 11 – Contract language**
+**Article 11 – Records**
 
-These general terms of sale are drawn up in English. Where a translation is provided for convenience, the English text shall prevail in the event of any inconsistency. Correspondence, technical documents, drawings and records exchanged under a contract shall be in English unless the parties agree otherwise in writing.
+Each party shall keep complete and accurate records of its communications, orders and instructions relating to the equipment for the period required by applicable law. The seller shall keep copies of the offer, the order acknowledgement and the technical documentation issued under these terms in its commercial archive. Records may be kept in electronic form provided they can be reproduced accurately and in legible form. Records shall be made available to a competent authority where required by law.
 
-**Article 12 – Packaging**
+**Article 12 – Code of conduct**
 
-The seller shall pack the equipment in a manner appropriate to its size and weight, so as to protect it against ordinary handling and transport. Each package shall be marked with the equipment reference, the gross weight and recognised handling symbols. The number of transport pieces and packing units for each item shall be stated in the equipment documentation before the equipment is made available at the seller's works.
+Each party shall conduct its business in accordance with applicable anti-corruption, anti-bribery and fair competition laws. Neither party shall offer, promise or accept any improper advantage in connection with the offer or the sale. Each party shall require its employees, agents and subcontractors to observe comparable standards. Any suspected breach of this article shall be reported promptly to the other party's designated contact, and the parties shall cooperate in good faith to examine it.
 
-**Article 13 – Force majeure**
+**Article 13 – Sanctions**
 
-Neither party shall be liable for any failure or delay in performing its obligations under a contract to the extent caused by events beyond its reasonable control, including natural disasters, epidemics, war, acts of government and failure of public utilities. The affected party shall notify the other party promptly in writing, describe the event and use reasonable endeavours to mitigate its effects. The time for performance shall be extended by a period equal to the duration of the event.
+Each party shall ensure that it does not supply, sell, transfer or make available equipment, funds or services in breach of any applicable economic or trade sanctions. Each party shall ensure that neither it nor any of its owners or controllers is designated under such sanctions. The buyer shall notify the seller promptly in writing if it becomes aware that any person involved in the transaction is subject to such sanctions. The seller may decline to continue performance where continuing would breach applicable sanctions.
 
-**Article 14 – Code of conduct**
+**Article 14 – Headings and interpretation**
 
-Each party shall conduct its business in compliance with applicable anti-bribery and anti-corruption laws and shall not offer, promise or give any improper advantage to any person in connection with a contract. Each party shall respect internationally recognised standards on human rights, labour, and health and safety, and shall require its subcontractors to do likewise. Each party may request reasonable confirmation of compliance with this article and shall cooperate in good faith with any such request.
+Headings are inserted for convenience only and do not affect the interpretation of these terms. In these terms, "the seller" means Korvan Güç Sistemleri A.Ş. and "the buyer" means the addressee of the offer. The seller may withdraw or change an offer at any time, and offers lapse after 30 days. Delivery is EXW the seller's works, and delivery dates are estimates that do not bind the seller. Words in the singular include the plural and vice versa, and the word "including" is not limiting.
 
 ---
 
-Annex C - About us
+## Annex C - About us
 
-Korvan Güç Sistemleri A.Ş. is a Turkish manufacturer of power electronic and electrical power systems for industrial customers. The company began as a small engineering workshop and has grown into an organisation that designs and builds uninterruptible power supply systems and related power equipment for manufacturing plants, utilities and infrastructure projects.
+Korvan Güç Sistemleri A.Ş. is an industrial power engineering company that designs and manufactures uninterruptible power supply systems for data centres, process plants, transport infrastructure and other sites where a continuous supply of power is essential. The company was established to serve industrial customers who need dependable power protection and clear engineering support throughout the life of their installations.
 
-Over the years, its engineering teams have developed experience in power conversion, battery system integration and control software, and have supported customers across a range of industrial sectors. Production takes place at the company's manufacturing facilities, where component preparation, mechanical assembly, electrical wiring and final testing are carried out in separate controlled areas. Each facility works to documented procedures and keeps traceable records, so that every unit can be identified at each stage of manufacture.
+Over the years the company has grown from a small workshop into an organisation with several production sites. Its factories combine assembly lines, component preparation areas and dedicated spaces for electrical and mechanical checking, where engineers follow documented procedures. Production is planned around customer requirements, and each site is organised to keep material flow clear and traceable.
 
-The company operates a quality management system structured in line with internationally recognised standards, subject to internal audits and periodic external review. Its certifications are maintained through regular surveillance, and staff receive ongoing training in electrical safety and quality procedures.
+The company operates a quality management system that is certified against recognised international standards and reviewed regularly by independent bodies. It also maintains environmental and occupational health and safety management systems, and it updates its procedures as technology and regulation develop.
 
-Korvan Güç Sistemleri A.Ş. continues to invest in engineering capability and customer support, and works with each customer to match equipment to its operating environment.
-</company_markdown>
+Korvan's engineering team works closely with customers on site planning, documentation and integration with existing electrical networks. The company values transparency, technical clarity and long-term partnerships, and it aims to be a reliable partner for industrial users of uninterruptible power supply equipment.

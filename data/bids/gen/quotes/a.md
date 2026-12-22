@@ -152,102 +152,102 @@ Yours faithfully,
 
 | Parameter | Value |
 |---|---|
-| Document reference | HDP-ANX-A-2026-0412 |
-| Product | Standby diesel generator set |
-| Manufacturer | Halden Power Systems GmbH |
-| Fuel treatment | Fuel polishing system at 40 litres per minute |
-| Engine certification | Engines certified to EU Stage II |
-| Control scope | Synchronising and load-sharing controls for six sets with a single master controller |
+| Fuel polishing system flow | 40 litres per minute |
+| Engine certification | EU Stage II |
+| Synchronising and load-sharing controls | Synchronising and load-sharing controls for six sets with a single master controller |
 | Sound pressure | 70 dB(A) at 7 m, full load |
-| Cooling | Set-mounted radiator, full load without derating at the specified ambient |
-| Overall length | 3,850 mm |
-| Overall width | 1,450 mm |
-| Overall height | 2,100 mm |
-| Dry weight of set | 2,150 kg |
-| Paint colour | RAL 7016 |
+| Radiator | Set-mounted radiator, full load without derating at the specified ambient |
+| Overall length | 3,350 mm |
+| Overall width | 1,400 mm |
+| Overall height | 2,050 mm |
+| Net weight | 2,850 kg |
+| Gross packed weight | 3,100 kg |
+| Canopy colour | RAL 7016 anthracite grey |
+| Canopy material | Galvanised steel sheet |
+| Base frame material | Structural steel channel |
+| Canopy doors | 4 (four), lockable |
 | Cable entry side | Left-hand side, viewed from control panel |
-| Nameplate language | English |
-| Drawing format | PDF and DWG |
+| Exhaust outlet position | Top rear of canopy |
+| Anti-vibration mounts | 8 (eight) |
+| Lifting points | 4 (four), marked on base frame |
+| Number of transport pieces | 1 (one) skid-mounted set |
+| Packing units | 1 (one) per set |
+| Packing dimensions | 3,500 mm × 1,500 mm × 2,200 mm |
+| Nameplate material | Stainless steel |
+| Drip tray material | Painted steel |
+| Battery rack material | Painted steel |
+| Fastening bolts on base frame | 16 (sixteen) |
+| Control panel mounting | Set-mounted, on canopy |
 | Drawing sheet size | A3 |
-| Packing units | 1 set per crate |
-| Number of transport pieces | 3 |
-| Pallet type | Wooden pallet |
-| Lifting points | 4 |
-| Documentation language | English |
-| Document revision | Rev. 02 |
-| Date of issue | 2026-12-22 |
-| Packing list reference | PL-HDP-2026-0412 |
-| Label language | English |
-| Measurement system | SI units |
 
 ---
 
 # Annex B - General terms of sale
 
-## Article 1 - Governing law
+**Article 1 – Governing law**
 
-These general terms of sale and any contract concluded under them are governed by the laws of the Federal Republic of Germany, excluding the United Nations Convention on Contracts for the International Sale of Goods. Where the parties have not expressly agreed otherwise, the courts competent at the seller's registered office shall have jurisdiction over any dispute arising from or in connection with the contract. Mandatory rules of the buyer's country of habitual residence remain unaffected to the extent they cannot be excluded by agreement.
+This offer and any contract concluded on its basis shall be governed by the laws of the Federal Republic of Germany, excluding its conflict of laws rules and the United Nations Convention on Contracts for the International Sale of Goods. The parties agree that the courts having jurisdiction over the registered seat of the seller shall have exclusive jurisdiction over any dispute arising from or in connection with the contract.
 
-## Article 2 - Confidentiality
+**Article 2 – Confidentiality**
 
-Each party shall keep confidential all technical drawings, specifications and other non-public information received from the other party in connection with the contract. Such information may be used solely to perform the contract and disclosed only to employees and subcontractors who need to know it and are bound by equivalent obligations. This obligation does not apply to information that is or becomes publicly available without breach of these terms, or that must be disclosed by law or by a competent authority. These obligations survive termination of the contract.
+Each party shall keep confidential all technical, commercial and financial information received from the other party in connection with the offer or the resulting contract. Disclosure is permitted to employees, advisers and subcontractors who need to know the information and who are bound by equivalent obligations of secrecy. This obligation does not apply to information that is or becomes publicly available without breach of this article, or that a party is required by law to disclose.
 
-## Article 3 - Intellectual property
+**Article 3 – Intellectual property**
 
-All drawings, calculations, software and documentation prepared by the seller for the equipment remain the seller's intellectual property. The buyer receives a non-exclusive right to use such documents solely for the operation, maintenance and repair of the equipment supplied. The buyer shall not copy, modify or pass these documents to third parties for any other purpose without the seller's prior written consent. Nothing in these terms transfers ownership of any patent, trademark or know-how of the seller to the buyer.
+All drawings, calculations, software, descriptions and other technical documentation prepared by the seller remain the intellectual property of the seller. The buyer receives only the non-exclusive right to use such material for the operation, maintenance and repair of the equipment supplied. Such material shall not be copied, modified, passed to third parties or used for the manufacture of equivalent equipment without the prior written consent of the seller. Where the buyer provides designs or specifications, the buyer retains its own rights in them.
 
-## Article 4 - Export control
+**Article 4 – Export control**
 
-The buyer shall comply with all applicable export control and sanctions regulations of the European Union and the Federal Republic of Germany. The buyer shall not re-export the equipment or related documents to any destination, end user or end use that requires an authorisation which has not been obtained. The seller may suspend performance of the contract where a required export licence has not been granted or where continued performance would breach such regulations. The buyer shall provide the seller with end-use information upon request.
+The parties shall comply with all applicable export control and customs regulations, including those of the European Union and the Federal Republic of Germany. The buyer shall not re-export the equipment, or any technical data relating to it, to a destination or end user for which an export licence is required, unless the required licence has first been obtained.
 
-## Article 5 - Assignment
+**Article 5 – Assignment**
 
-Neither party may assign or transfer its rights or obligations under the contract without the prior written consent of the other party, which shall not be unreasonably withheld. Any purported assignment in breach of this article is void. Assignment to a company which controls, is controlled by or is under common control with the assigning party requires prior written notice only. Each party shall keep the other informed of any change in its legal form.
+Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party. Such consent shall not be unreasonably withheld where the assignment is made to an affiliated company within the same group that has the financial standing to perform the contract. Any purported assignment in breach of this article shall be void. The parties agree that nothing in this article restricts the seller from engaging qualified subcontractors for parts of the work.
 
-## Article 6 - Notices
+**Article 6 – Notices**
 
-Notices under the contract shall be in writing and in English and shall be delivered by hand, by registered post or by email to the address of the receiving party stated in the order confirmation. Notices by hand or registered post take effect on receipt. Email notices take effect on the business day following transmission unless the sender receives an automatic delivery failure message. Either party may change its notice address by giving written notice to the other party in accordance with this article.
+Any notice under the contract shall be given in writing and delivered by hand, by registered post or by e-mail to the address of the receiving party stated in the contract or in the most recent written notification of change of address. A notice takes effect on receipt by the receiving party. A party shall inform the other party promptly of any change of its address for notices.
 
-## Article 7 - Severability
+**Article 7 – Severability**
 
-If any provision of these terms or of a contract is or becomes invalid or unenforceable, the remaining provisions shall remain in full force and effect. The parties shall replace the invalid provision with a valid provision that comes as close as possible to the economic purpose of the original provision. The same applies to any gap in the contract. Failure to exercise any right under these terms shall not constitute a waiver of that right.
+If any provision of the contract is or becomes invalid, unlawful or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the affected provision with a valid provision that comes as close as possible to the economic purpose of the original provision. The same principle applies to any gap in the contract. The parties shall negotiate in good faith to agree such a replacement without undue delay.
 
-## Article 8 - Data protection
+**Article 8 – Data protection**
 
-Each party shall comply with the General Data Protection Regulation (Regulation (EU) 2016/679) and any applicable national data protection law when processing personal data in connection with the contract. Personal data shall be processed only for the performance of the contract and shall be deleted when no longer required for that purpose, subject to statutory retention periods. Each party shall implement appropriate technical and organisational measures to protect such personal data. Either party may request further information at any time.
+Each party shall comply with the General Data Protection Regulation (Regulation (EU) 2016/679) and other applicable data protection law when processing personal data in connection with the contract. Where the seller processes personal data on behalf of the buyer, the parties shall conclude a separate agreement meeting the requirements of Article 28 of that Regulation. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure.
 
-## Article 9 - Contract language
+**Article 9 – Packaging**
 
-These terms are drawn up in the English language. Where a translation of these terms or of any other contract document is provided, the English version shall prevail in case of discrepancy. Technical documentation supplied with the equipment shall be in English unless the contract expressly states otherwise. Any correspondence between the parties relating to the contract shall be conducted in English or in German. Headings in these terms are for convenience only and do not affect their interpretation.
+The equipment shall be packed in a manner suitable for transport and storage, using the packing units stated in Annex A. Each set is protected against moisture during transport by wrapping foil and is secured to a timber skid. Each package shall be identified by the equipment it contains. Packing shall be prepared in accordance with the seller's standard procedures for the equipment described in this offer.
 
-## Article 10 - Packaging
+**Article 10 – Code of conduct**
 
-Equipment shall be packed in a manner suitable for transport and protected against moisture, dust and mechanical damage. Packing units, the number of transport pieces and the marking of each piece are stated in the packing list provided with the equipment. On receipt, the buyer shall check each piece for visible damage and record any such damage on the consignment document. Packaging shall be marked in English.
+Each party shall comply with applicable anti-bribery, anti-corruption and anti-competition laws in performing the contract. Each party shall refrain from offering, promising or accepting any improper advantage in connection with the contract. Each party shall report to the other party without delay any credible indication of a breach of this article, and the parties shall cooperate in examining it.
 
-## Article 11 - Force majeure
+**Article 11 – Sanctions**
 
-Neither party shall be in breach of the contract to the extent that performance is prevented by an event beyond its reasonable control, including natural disasters, war, epidemics or government action. The affected party shall notify the other party without undue delay, describing the event and its expected duration. It shall use reasonable efforts to mitigate the effects of the event and to resume performance as soon as practicable. The affected party shall keep a written record of the event for the purposes of this article.
+Neither party shall perform the contract in a manner that would breach any economic or financial sanctions, embargoes or trade restrictions applicable to it, including those of the European Union and the United Nations. Each party shall inform the other party without delay if it becomes aware that it or any of its owners is subject to such sanctions.
 
-## Article 12 - Records
+**Article 12 – Security**
 
-Each party shall keep complete and accurate records relating to the performance of the contract, including correspondence, technical documentation, consignment documents and all changes agreed in writing. Records shall be kept for the period required by applicable law and in any event for at least ten years after the contract has ended. Each party may inspect the relevant records of the other party on reasonable prior notice, during normal business hours, and only to the extent necessary to verify compliance with these terms.
+Security arrangements under the contract are subject to this article. The seller does not issue on-demand bonds. In place of such a bond, a letter from the parent company of the seller is available, on request, in a form to be agreed between the parties. The wording of that letter shall be agreed in writing between the parties.
 
-## Article 13 - Code of conduct
+**Article 13 – Price adjustment**
 
-Each party shall conduct its business in accordance with applicable anti-corruption, anti-bribery, competition and labour laws. Neither party shall offer, promise or accept any improper advantage in connection with the contract. Each party shall respect internationally recognised human rights and shall require comparable standards from its own suppliers. Any suspected breach of this article should be reported promptly to the other party's compliance contact, and the parties shall cooperate in good faith to clarify the matter.
+The contract is subject to this article. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. The adjustment shall be calculated on the basis of reference sources customary in the industry, applied to the dates of order and of dispatch. Any adjustment shall be limited to the extent of the change that has actually occurred.
 
-## Article 14 - Security and pricing
+**Article 14 – Headings and interpretation**
 
-The parties agree that the following provisions apply to the contract. The seller does not issue on-demand bonds; a letter from the parent company is available instead. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. Any adjustment shall be documented in writing. Headings do not form part of these provisions.
+Headings are inserted for convenience only and do not affect the interpretation of the contract. References to articles and annexes are references to the articles and annexes of the contract. Words in the singular include the plural and vice versa. The word including shall be read without limitation. Where a term is defined in the contract, the defined meaning applies throughout the contract and its annexes.
 
 ---
 
 # Annex C - About us
 
-Halden Power Systems GmbH is a German manufacturer of engine-driven power generation equipment, serving industrial, commercial and infrastructure customers across Europe and beyond. The company was founded in the late twentieth century as a small workshop producing switchgear and control panels for regional utilities. Over the following decades it expanded into complete generator sets, building up in-house expertise in engine integration, electrical design and control systems.
+Halden Power Systems GmbH manufactures industrial power generation equipment, with a focus on standby power solutions for commercial, industrial and infrastructure customers. The company grew from a small workshop that repaired and rebuilt engine-driven equipment into an organisation with several production sites and a wide network of partners.
 
-Today the group operates production sites in two locations in Germany, where standby and prime power units are assembled, wired and prepared for dispatch. Each site combines modern assembly lines with dedicated areas for control panel manufacturing and component storage, allowing close control over quality at every stage.
+Over the years, the company has invested steadily in its factories, extending its assembly halls, enlarging its component stores and modernising its control areas. Production is organised in dedicated lines for base frames, canopies, electrical panels and final assembly, which allows each set to be built to the configuration agreed with the customer.
 
-Halden Power Systems holds certification to ISO 9001 for its quality management system and to ISO 14001 for its environmental management system. Its processes are documented, audited regularly by independent bodies and reviewed by management each year.
+The company operates a management system certified to recognised international quality standards, and its environmental and occupational health practices are reviewed by independent auditors on a regular basis. These certifications are maintained through continuous improvement programmes covering design, purchasing and production.
 
-Customers are supported by engineers, project coordinators and service specialists who work with them from first enquiry onwards. The company continues to invest in its factories, its people and its engineering capabilities.
+Halden Power Systems GmbH works closely with engine and alternator suppliers, and it maintains its own engineering department to adapt standard designs to specific site requirements. The company's long-term aim is to remain a reliable partner for customers who depend on backup power every day.

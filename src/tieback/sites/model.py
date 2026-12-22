@@ -117,8 +117,16 @@ def rank(sites: list[Site], market: Market) -> list[tuple[Site, Result]]:
 
 # Whether a higher value of the assumption helps the site.
 ASSUMPTIONS = {
-    "slip_months": -1, "grid_cost": -1, "capex_per_mw": -1, "land_cost": -1, "fibre_cost": -1,
-    "power_usd_mwh": -1, "rent_usd_kw_month": +1, "build_months": -1, "pue": -1, "occupancy": +1,
+    "slip_months": -1,
+    "grid_cost": -1,
+    "capex_per_mw": -1,
+    "land_cost": -1,
+    "fibre_cost": -1,
+    "power_usd_mwh": -1,
+    "rent_usd_kw_month": +1,
+    "build_months": -1,
+    "pue": -1,
+    "occupancy": +1,
 }
 assert set(ASSUMPTIONS) <= {f.name for f in fields(Site)}
 
@@ -170,13 +178,27 @@ def flips(sites: list[Site], market: Market, limits: dict[str, float], *, stretc
                 flip = b
                 break
         out.append(Flip(name, base, flip, limit, best_name if flip is not None else None))
-    return sorted(out, key=lambda f: (not f.critical, abs((f.flips_at - f.base) / (f.base or 24)) if f.flips_at is not None else 9))
+    return sorted(
+        out,
+        key=lambda f: (
+            not f.critical,
+            abs((f.flips_at - f.base) / (f.base or 24)) if f.flips_at is not None else 9,
+        ),
+    )
 
 
-def winner_map(sites: list[Site], market: Market, delays: list[float], shocks: list[float]) -> list[list[str]]:
+def winner_map(
+    sites: list[Site], market: Market, delays: list[float], shocks: list[float]
+) -> list[list[str]]:
     """Who leads if the leading site's grid date slips by each delay, under each rate shock (rows)."""
     leader = rank(sites, market)[0][0].name
-    return [[rank([delay(s, d) if s.name == leader else s for s in sites], shock(market, bp))[0][0].name for d in delays] for bp in shocks]
+    return [
+        [
+            rank([delay(s, d) if s.name == leader else s for s in sites], shock(market, bp))[0][0].name
+            for d in delays
+        ]
+        for bp in shocks
+    ]
 
 
 def highest_bridge_price(site: Site, market: Market) -> float | None:
@@ -189,5 +211,9 @@ def highest_bridge_price(site: Site, market: Market) -> float | None:
         return 0.0
     for _ in range(60):
         mid = (lo + hi) / 2
-        lo, hi = (mid, hi) if evaluate(site, replace(market, bridge_usd_mwh=mid), bridge=True).npv >= wait else (lo, mid)
+        lo, hi = (
+            (mid, hi)
+            if evaluate(site, replace(market, bridge_usd_mwh=mid), bridge=True).npv >= wait
+            else (lo, mid)
+        )
     return lo

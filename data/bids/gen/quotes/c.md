@@ -126,105 +126,103 @@ Yours faithfully,
 
 | Parameter | Value |
 |---|---|
-| Product type | Standby diesel generator set |
-| Document reference | TES-DS-SBY-01, Revision 0 |
-| Issue date | 22 December 2026 |
-| Engine emissions certification | Engines certified to EU Stage V |
+| Engine certification | Engines certified to EU Stage V |
 | Fuel polishing system | Fuel polishing system at 40 litres per minute |
-| Starting time | Start to rated load in 15 seconds from mains failure signal |
-| Day tank | Double-walled day tank for 12 hours at full load |
+| Start to rated load | 15 seconds from mains failure signal |
+| Day tank construction | Double-walled day tank |
+| Day tank endurance | 12 hours at full load |
 | Radiator | Set-mounted radiator, full load without derating at the specified ambient |
-| Network controller certification | Network controllers certified to IEC 62443-4-2, security level 1 |
-| Overall length | 3,850 mm |
-| Overall width | 1,450 mm |
-| Overall height | 2,100 mm |
-| Approximate unit weight | 3,200 kg |
-| Canopy paint colour | RAL 7016 Anthracite grey |
-| Base frame paint colour | RAL 7021 Black grey |
-| Cable entry side | Left-hand side, viewed from control panel |
-| Control panel mounting | Front face, hinged door |
-| Lifting points | 4 integral lifting eyes |
-| Packing unit | 1 wooden crate per unit |
-| Number of transport pieces | 2 |
-| Heaviest transport piece weight | 1,850 kg |
-| Crate dimensions (largest piece) | 3,950 mm × 1,550 mm × 2,250 mm |
-| Nameplate language | English |
-| Drawing format | PDF and DWG |
-| Drawing sheet size | A3 |
-| Manual language | English |
-| Packing list language | English |
-| Fastener system | Metric |
-| Units of measure | SI metric |
-"""
+| Network controllers | Certified to IEC 62443-4-2, security level 1 |
+| Canopy overall length | 3,850 mm |
+| Canopy overall width | 1,450 mm |
+| Canopy overall height | 2,100 mm |
+| Net weight of set | 3,200 kg |
+| Shipping weight of set | 3,450 kg |
+| Canopy paint colour | Light grey |
+| Base frame finish | Black powder coat |
+| Cable entry side | Left side, as viewed from the control panel |
+| Power cable entry | Bottom gland plate |
+| Lifting points | 4 lifting eyes on canopy |
+| Anti-vibration mounts | 6 units |
+| Exhaust outlet position | Top of canopy |
+| Air inlet louvres | Front and rear |
+| Control panel door hinge | Right-hand |
+| Fuel connection | 1 1/2 inch BSP |
+| Drain valve | Lockable ball valve on base frame |
+| Earth stud | M12 |
+| Packing units | 1 unit per crate |
+| Crate construction | Wooden crate |
+| Number of transport pieces | 3 pieces |
+| Drawing sheet size | A1 |
+| Base frame material | Structural steel |
+| Canopy access doors | 2 doors, lockable |
 
 ---
 
 # Annex B - General terms of sale
 
-## Article 1 – Governing law
+**Article 1 – Governing law**
 
-These general terms of sale and every contract to which they apply shall be governed by the laws of the Republic of Turkey, without regard to its conflict of laws rules. The United Nations Convention on Contracts for the International Sale of Goods is excluded. Any dispute arising from or in connection with the contract shall be submitted to the competent courts of Istanbul, Turkey, which shall have exclusive jurisdiction, unless the parties agree otherwise in writing.
+This Annex and any contract to which it relates shall be governed by and construed in accordance with the laws of the Republic of Türkiye, without regard to its conflict of laws principles. The parties submit to the exclusive jurisdiction of the competent courts of Istanbul for any dispute arising from or in connection with the contract.
 
-## Article 2 – Confidentiality
+**Article 2 – Confidentiality**
 
-Each party shall keep confidential all technical drawings, documents, specifications and other information received from the other party in connection with the contract. Such information shall be used solely for the purpose of performing the contract and shall not be disclosed to any third party without prior written consent. This obligation does not apply to information that is or becomes publicly available without breach of this article, or that must be disclosed by law or by order of a competent authority.
+Each party shall keep confidential all technical, commercial and operational information received from the other party in connection with the contract. Such information shall be used solely for the purpose of the contract and shall not be disclosed to third parties without prior written consent, save where disclosure is required by law or by a competent authority. This obligation shall survive completion of the contract.
 
-## Article 3 – Intellectual property
+**Article 3 – Intellectual property**
 
-All drawings, software, manuals, designs and other technical documentation supplied under the contract remain the intellectual property of the seller or its licensors. The buyer receives a non-exclusive, non-transferable right to use such documentation solely for operating, installing and maintaining the equipment supplied. No right to copy, modify, or pass documentation to third parties is granted, except as expressly agreed in writing. Nothing in these terms transfers ownership of any patent, trademark or know-how of the seller.
+All drawings, designs, software, know-how and other intellectual property supplied by the Seller in connection with the equipment remain the property of the Seller or its licensors. The Buyer receives no rights in such intellectual property other than the limited right to use the equipment as intended. Nothing in this Annex shall be construed as a transfer of ownership of any intellectual property right unless agreed expressly and in writing by the Seller.
 
-## Article 4 – Export control
+**Article 4 – Export control**
 
-The buyer shall comply with all applicable export control and sanctions laws and regulations, including those of the Republic of Turkey, the European Union and the United States of America, as they apply to the goods, software and technology supplied. The buyer shall not export, re-export or transfer the goods to any destination, end user or end use that requires a licence which has not been obtained. The seller may suspend performance where a required licence has not been granted.
+Each party shall comply with all applicable export control and customs laws and regulations relating to the sale, transfer, re-export and use of the equipment. The Buyer shall not export, re-export or transfer the equipment or related technology to any destination, end user or end use where such activity requires an authorisation that has not been obtained. Each party shall provide the other with reasonable information needed to satisfy its obligations under such laws.
 
-## Article 5 – Assignment
+**Article 5 – Assignment**
 
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party. Such consent shall not be unreasonably withheld where the assignment is made to a successor of the whole or a substantial part of the business concerned. Any purported assignment in breach of this article shall be void. Nothing in this article prevents the seller from engaging qualified subcontractors for the performance of its obligations, provided that the seller remains responsible for them.
+Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party. Such consent shall not be unreasonably withheld where the assignment forms part of a transfer of the whole of the relevant business. Any purported assignment made in breach of this Article shall be void.
 
-## Article 6 – Notices
+**Article 6 – Notices**
 
-Any notice under these terms shall be in writing and shall be delivered by hand, by registered post or by e-mail to the address of the receiving party stated in the contract. A notice delivered by hand takes effect on receipt. A notice sent by registered post takes effect on the date of acknowledged receipt. A notice sent by e-mail takes effect when sent, provided that no delivery failure message is received. Each party may change its notice address by written notice to the other party.
+Any notice under the contract shall be in writing and shall be deemed duly given when delivered by hand, by registered post or by email to the address last notified by the receiving party for that purpose. Each party shall promptly notify the other of any change to its registered address or designated contact details. Where the contract so requires, a notice sent by email shall be confirmed by a copy sent by registered post.
 
-## Article 7 – Severability
+**Article 7 – Severability**
 
-If any provision of these general terms of sale is held to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the affected provision with a valid provision that comes as close as possible to the economic purpose of the original provision. The failure of either party to enforce any provision at any time shall not constitute a waiver of that provision or of the right to enforce it later.
+If any provision of this Annex or of the contract is held to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall negotiate in good faith to replace the affected provision with a valid provision that achieves, as nearly as possible, the same commercial effect. The invalidity of one provision shall not affect the validity of any other provision.
 
-## Article 8 – Data protection
+**Article 8 – Data protection**
 
-Each party shall comply with applicable data protection legislation, including Law No. 6698 on the Protection of Personal Data of the Republic of Turkey. Personal data exchanged under the contract shall be processed only for the purposes of performing the contract. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure. Each party shall notify the other without undue delay upon becoming aware of a personal data breach affecting data exchanged under the contract.
+Each party shall process personal data received in connection with the contract in accordance with applicable data protection legislation. The parties shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure. Personal data shall be used only for the purposes of performing the contract and for legitimate administrative purposes. Each party shall promptly inform the other of any breach affecting personal data it has received.
 
-## Article 9 – Contract language
+**Article 9 – Packaging**
 
-The contract and these general terms of sale are made in the English language. Where a translation of any document is provided, the English text shall prevail in the event of any inconsistency or ambiguity. All correspondence, technical documents and notices exchanged between the parties in connection with the contract shall be in English, unless the parties agree otherwise in writing. Measurements shall be expressed in SI metric units.
+The equipment shall be packed in a manner suitable for transport and protected against weather, impact and corrosion during carriage. Packing units, crate construction and the number of transport pieces are as stated in Annex A. Packaging materials shall be marked with the contract reference and the consignee's identification.
 
-## Article 10 – Packaging
+**Article 10 – Waiver**
 
-Equipment shall be prepared for transport and protected against corrosion, moisture and mechanical damage in a manner suitable for its size, weight and intended route. Each transport piece shall be clearly marked with its piece number, gross weight, lifting points and handling instructions in English. Packing lists identifying the contents of each transport piece shall accompany the equipment. Packaging materials shall be recyclable wherever practicable.
+No failure or delay by either party in exercising any right under the contract shall operate as a waiver of that right. A waiver shall be effective only if given in writing and signed by the party waiving the right. A single or partial exercise of any right shall not preclude any further exercise of that right or the exercise of any other right.
 
-## Article 11 – Force majeure
+**Article 11 – Code of conduct**
 
-Neither party shall be in breach of the contract to the extent that performance is prevented by an event of force majeure beyond its reasonable control. Such events include natural disasters, epidemics, war, civil unrest, governmental action and failure of public utilities. The affected party shall notify the other party in writing without undue delay and shall use reasonable endeavours to mitigate the effects of the event.
+Each party shall conduct its business in an honest, lawful and ethical manner and shall not offer, give, request or accept any improper advantage in connection with the contract. Each party shall maintain adequate internal controls to prevent bribery, fraud and conflicts of interest. Each party shall require its subcontractors to observe equivalent standards of conduct.
 
-## Article 12 – Records
+**Article 12 – Sanctions**
 
-Each party shall keep complete and accurate records relating to the contract, including correspondence, technical documentation, certificates and dispatch documents, for a period required by applicable law. Records shall be kept in a form that permits retrieval and review. Each party shall, upon reasonable written request and during normal business hours, allow the other party to inspect the relevant records to verify compliance with the contract.
+Neither party shall perform any obligation under the contract where doing so would breach economic or financial sanctions applicable to that party. Each party shall promptly notify the other if it becomes subject to any sanctions that affect performance of the contract.
 
-## Article 13 – Code of conduct
+**Article 13 – Damages for late delivery**
 
-Each party shall conduct its business in accordance with applicable anti-bribery and anti-corruption laws. Neither party shall offer, give, request or accept any improper advantage in connection with the contract. Each party shall respect internationally recognised human rights, labour standards and environmental requirements in its operations. Each party shall promptly report to the other any breach of this article.
+The Seller accepts no damages for late delivery, whatever the cause. This Article applies irrespective of the reason for any delay, and the Buyer acknowledges that it has taken this into account in entering into the contract. The position under this Article shall be read in conjunction with the other provisions of the contract and shall not affect the parties' rights under the governing law set out in Article 1.
 
-## Article 14 – Pricing and late delivery
+**Article 14 – Price adjustment**
 
-These general terms of sale apply to every contract in which they are incorporated, and the provisions of this article shall be read together with the other articles. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. The seller accepts no damages for late delivery, whatever the cause. Headings are included for convenience only and shall not affect the interpretation of any article.
+Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. Adjustments shall be calculated on the basis of the relevant cost and exchange rate information applicable at the respective dates and shall be stated in writing to the Buyer. The adjusted price shall apply to equipment dispatched after the relevant change.
 
 ---
 
 # Annex C - About us
 
-Tessara Enerji A.Ş. is a manufacturer of power generation equipment, with a long-standing focus on standby power solutions for industrial, commercial and infrastructure customers. The company began as a small workshop serving regional users and has grown into an established supplier with an international customer base. Its reputation rests on robust engineering, careful workmanship and dependable service.
+Tessara Enerji A.Ş. is a Turkish manufacturer of power generation equipment, serving industrial, commercial and infrastructure customers in a number of export markets. The company began as a small workshop focused on engine-driven power units and has since developed into a broader supplier of standby and prime power solutions. Its growth has been built on steady investment in engineering capacity, production equipment and skilled people.
 
-Production takes place at purpose-built factories designed for the assembly and finishing of generator sets. Manufacturing follows documented process controls, and each production area is organised so that components can be traced from receipt of raw material to the finished unit. Skilled technicians work under the supervision of qualified engineers, and continuous training is provided to maintain their competence.
+The company operates production facilities organised around assembly, fabrication and control panel manufacture. Each facility follows defined process routines, with materials and sub-assemblies checked at key stages before they move to the next step. Production planning is coordinated across sites so that engineering changes reach the shop floor in a controlled way.
 
-The company's management systems are certified under recognised international standards for quality and environmental management. Our engineering teams also follow developments in emissions regulation and cybersecurity requirements, so that equipment designs are updated as standards evolve. Compliance is reviewed regularly, and the results inform continuous improvement across the organisation.
-
-We work with customers from early specification through to final supply, valuing long-term relationships built on clarity and reliability. Our aim is to provide equipment that performs as intended in demanding environments, supported by clear documentation and responsive communication with our customers.
+Tessara Enerji A.Ş. maintains a quality management system and environmental management arrangements that are reviewed regularly by independent bodies. The company's certifications reflect its commitment to structured processes, traceability and continuous improvement. Customers can expect a consistent approach across the product range, supported by trained technical teams and a clear chain of responsibility.

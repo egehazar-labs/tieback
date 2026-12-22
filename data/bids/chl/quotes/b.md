@@ -38,108 +38,110 @@ Aurelia Clima S.p.A.
 
 ---
 
-## Annex A - Technical data sheet
+# Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Equipment type | Air-cooled chiller |
+| Product type | Air-cooled chiller |
 | Manufacturer | Aurelia Clima S.p.A. |
-| Operation with free cooling | full free cooling at 14 °C ambient and below |
-| Condenser coil protection | epoxy-coated condenser coils, corrosion class C3 |
-| Power supply arrangement | two independent supplies with automatic transfer switch |
-| Sound power level | 90 dB(A) per chiller at full load |
-| Refrigerant | R-1234ze with a global warming potential below 10 |
-| Overall length | 3,850 mm |
-| Overall width | 2,240 mm |
-| Overall height | 2,330 mm |
-| Operating weight | 2,140 kg |
-| Shipping weight | 1,980 kg |
-| Casing paint colour | RAL 7035 (light grey) |
-| Cable entry side | Left side, front view |
+| Model series | AC-A |
+| Overall length | 3,250 mm |
+| Overall width | 1,150 mm |
+| Overall height | 1,980 mm |
+| Base footprint | 3.74 m² |
+| Operating weight | 1,420 kg |
+| Shipping weight | 1,310 kg |
+| Paint colour | RAL 7035 |
+| Cable entry side | Left side, bottom entry |
 | Packing units | 1 unit per chiller |
-| Number of transport pieces | 1 piece per chiller |
-| Packing material | Stretch-wrapped on wooden pallet |
-| Pallet footprint | 3,900 mm × 2,300 mm |
-| Nameplate language | English and Italian |
+| Number of transport pieces | 2 per chiller |
+| Lifting points | 4 (one per corner) |
+| Lifting point type | Eyebolt |
+| Drawing sheet size | A1 |
+| Drawing scale | 1:20 |
+| Packaged dimensions | 3,300 × 1,200 × 2,050 mm |
+| Packing material | Timber crate on pallet |
+| Pallet dimensions | 1,200 × 800 mm |
+| Pallets per unit | 1 |
 | Nameplate material | Stainless steel |
-| Nameplate position | Front panel |
-| Drawing format | DWG and PDF |
-| Drawing sheets | 2 sheets, A3 |
-| Drawing revision | Rev. 0 |
-| Documentation language | English |
-| Lifting points | 4, marked on base frame |
-| Installation location | Outdoor |
-| Serial number marking | Stamped on nameplate |
-| Unit identification | Tag number as stated in order |
+| Access panels | 4 removable panels |
+| Free cooling | Full free cooling at 14 °C ambient and below |
+| Condenser coils | Epoxy-coated, corrosion class C3 |
+| Power supply | Two independent supplies with automatic transfer switch |
+| Sound power | 90 dB(A) per chiller at full load |
+| Refrigerant | R-1234ze, global warming potential below 10 |
+"
 
 ---
 
-## Annex B - General terms of sale
+# Annex B - General terms of sale
 
-**Article 1 – Offer and Order**
+**Article 1 - Governing law**
 
-The Seller may withdraw or change an offer at any time, and offers lapse after 30 days. The Buyer's order shall be placed in writing and shall refer to the relevant offer. 40% of the price shall be payable with the order, without security. These general terms form part of every offer and every order accepted by the Seller, and they prevail over any conflicting terms printed by the Buyer on its own purchase documents.
+These general terms of sale and every contract to which they apply shall be governed by the laws of the Italian Republic, without regard to its conflict-of-laws rules. The parties exclude the application of the United Nations Convention on Contracts for the International Sale of Goods. Any dispute arising from or in connection with these terms shall be submitted to the exclusive jurisdiction of the courts of the place where the seller has its registered office.
 
-**Article 2 – Governing Law**
+**Article 2 - Confidentiality**
 
-These general terms and every contract to which they apply shall be governed by the laws of the Italian Republic, excluding its conflict-of-law rules and the United Nations Convention on Contracts for the International Sale of Goods. Any question concerning the formation, interpretation or performance of such contract shall be determined in accordance with that law. The parties agree that the courts competent under applicable procedural rules shall have jurisdiction over any dispute arising from it.
+Each party shall keep confidential all technical, commercial and financial information received from the other party in connection with the offer and any resulting contract. Such information shall be used solely for the purposes of the contract and shall not be disclosed to third parties without the prior written consent of the disclosing party. This obligation does not apply to information that is public, already known to the receiving party, or required to be disclosed by law or by a competent authority.
 
-**Article 3 – Confidentiality**
+**Article 3 - Intellectual property**
 
-Each party shall keep confidential all technical drawings, specifications, pricing information and other non-public information received from the other party in connection with an offer or order. Such information shall be used solely for the purpose of evaluating, executing or administering the relevant contract. It shall not be disclosed to third parties without the prior written consent of the disclosing party, save where disclosure is required by law or by a competent authority.
+All drawings, specifications, software, know-how and other intellectual property produced by the seller in connection with the offer remain the exclusive property of the seller. The buyer acquires no right, title or licence in such material beyond the right to use it for the purposes of the contract. The buyer shall not copy, modify, reproduce or pass to third parties any such material without the seller's prior written authorisation, and shall return it on request.
 
-**Article 4 – Intellectual Property**
+**Article 4 - Export regulations**
 
-All drawings, documentation, know-how and other intellectual property rights relating to the equipment remain the exclusive property of the Seller or of its licensors. Nothing in these general terms transfers any such right to the Buyer. The Buyer may use the documentation supplied solely for the installation, operation and maintenance of the equipment purchased, and shall not copy, modify or disclose it to third parties without prior written authorisation from the Seller.
+The buyer shall comply with all applicable export and re-export regulations, including those of the European Union, the Italian Republic and the United States of America, where applicable. The buyer shall not export, re-export or transfer the equipment or related technical information to any destination, end user or end use that requires authorisation, unless such authorisation has been obtained in writing. The buyer shall provide the seller with the information reasonably required to verify compliance with these regulations.
 
-**Article 5 – Export Compliance**
+**Article 5 - Assignment**
 
-The Buyer shall comply with all applicable export and re-export regulations, including those of the European Union, the Italian Republic and the United States where applicable, and shall not supply the equipment to any person or destination in breach of such regulations. The Buyer shall provide the Seller with the information reasonably required to classify the equipment under those regulations. The Seller may suspend the performance of any contract where compliance with such regulations would otherwise be prevented.
+The buyer may not assign, transfer or otherwise dispose of its rights or obligations under the contract, in whole or in part, without the prior written consent of the seller. The seller may assign the contract to a company of its group, provided that the assignee assumes in writing all obligations of the seller under the contract and that the buyer is informed in writing. Any purported assignment in breach of this article shall be void.
 
-**Article 6 – Assignment**
+**Article 6 - Notices**
 
-Neither party may assign, transfer or otherwise dispose of any of its rights or obligations under a contract to which these general terms apply without the prior written consent of the other party. Consent shall not be unreasonably withheld where the assignment is made to a company belonging to the same group. Any purported assignment made in breach of this article shall be void and without effect between the parties.
+All notices under these terms shall be made in writing and sent by registered letter or by electronic mail to the address stated in the offer or in the contract. The seller may withdraw or change an offer at any time, and an offer lapses after 30 days. Any withdrawal or change shall take effect upon its written communication to the buyer in accordance with this article. Notices are deemed received when they reach the address indicated.
 
-**Article 7 – Notices**
+**Article 7 - Severability**
 
-Any notice under these general terms shall be given in writing and sent by registered letter or by electronic mail to the address of the receiving party stated in the relevant offer or order. A notice is deemed received when it reaches the address of the recipient or, where sent electronically, on the first working day following its transmission. Each party shall promptly notify the other of any change of its address for notices.
+If any provision of these general terms of sale is found to be invalid, unlawful or unenforceable, that provision shall be deemed deleted to the extent of such invalidity, and the remaining provisions shall continue in full force and effect. The parties shall replace the invalid provision with a valid provision that comes as close as possible to the economic and legal purpose of the original provision. The invalidity of one provision shall not affect the validity of the contract as a whole.
 
-**Article 8 – Severability**
+**Article 8 - Data protection**
 
-If any provision of these general terms is found to be invalid, illegal or unenforceable under applicable law, such provision shall be deemed modified to the minimum extent necessary to make it valid and enforceable. The validity, legality and enforceability of the remaining provisions shall not be affected. The parties shall cooperate in good faith to replace any such provision with a valid provision that achieves, as far as possible, the same commercial effect.
+Each party shall process personal data received in connection with the offer and any resulting contract in compliance with Regulation (EU) 2016/679 and the applicable national data protection legislation. The parties shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure. Each party shall inform the other of any personal data concerning its personnel that it transmits, and shall use such data only for the performance of the contract.
 
-**Article 9 – Data Protection**
+**Article 9 - Packaging**
 
-Each party shall process personal data received in connection with an offer or order in compliance with Regulation (EU) 2016/679 and any applicable national data protection legislation. Personal data shall be processed only for the purposes of administering the contract, complying with legal obligations and maintaining the business relationship. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure.
+The equipment shall be packed in a manner suitable for transport and protected against the usual risks of handling, in accordance with the packing units and the number of transport pieces stated in Annex A. Packing materials, pallets and crates shall be clearly marked with the identification of the equipment. Any packing material returned by the buyer shall be handled in accordance with applicable environmental legislation. Handling instructions shall be observed wherever they are indicated on the packing.
 
-**Article 10 – Contract Language**
+**Article 10 - Waiver**
 
-These general terms and the offer to which they relate are drawn up in English. Where a translation is provided for convenience, the English text shall prevail in case of any discrepancy or dispute. Technical documentation may be supplied in English and in Italian, as indicated in the relevant offer. All notices, correspondence and documents exchanged between the parties in connection with a contract shall be in English unless the parties agree otherwise in writing.
+No failure or delay by a party in exercising any right or remedy under these terms shall operate as a waiver of that right or remedy. A waiver is effective only if it is given in writing and expressly refers to the provision concerned. A single or partial exercise of any right shall not preclude any further exercise of that right or of any other right. The rights provided in these terms are cumulative and are not exclusive of rights provided by law.
 
-**Article 11 – Packaging**
+**Article 11 - Records**
 
-The equipment shall be packed in a manner suitable to protect it against the ordinary risks of handling and transport, using the packing units and the number of transport pieces indicated in the technical data sheet annexed to the offer. Packing materials supplied by the Seller remain its property unless otherwise agreed in writing. The Buyer shall check the packing upon receipt and record any visible irregularity on the transport documents.
+The seller shall keep complete and accurate records of each order received under these terms, including the order confirmation and the record of payments. An amount equal to 40% of the price is payable with the order, without security. The records shall be kept for the period required by applicable law and shall be made available to the buyer on reasonable written request. Each party shall keep its own records in a form permitting verification of the transactions performed.
 
-**Article 12 – Force Majeure**
+**Article 12 - Code of conduct**
 
-Neither party shall be considered in breach of a contract to the extent that its performance is prevented by an event beyond its reasonable power, including natural disaster, war, epidemic, governmental action or industrial action not limited to its own workforce. The affected party shall notify the other party without undue delay and shall use reasonable efforts to mitigate the effects of the event. Performance shall resume as soon as the event ceases to prevent it.
+Each party shall conduct its business in an honest, ethical and lawful manner and shall respect the principles set out in its own code of conduct, where adopted. Neither party shall offer, promise, give or accept any undue advantage in connection with the offer or any resulting contract. Each party shall ensure that its employees and agents apply equivalent standards and shall report to the other party any breach of this article of which it becomes aware.
 
-**Article 13 – Records**
+**Article 13 - Sanctions**
 
-Each party shall keep complete and accurate records of all offers, orders, correspondence, technical documentation and transport documents relating to a contract for the period required by applicable law. Such records shall be made available to the other party upon reasonable written request, subject to the confidentiality obligations set out in these general terms. Records may be kept in electronic form, provided that they remain legible and retrievable throughout that period.
+Each party represents that neither it nor its shareholders or directors is subject to economic or financial sanctions imposed by the European Union, the United Nations, the United States of America or the Italian Republic. The buyer shall not use the equipment or the funds paid for it in any manner that would cause the seller to breach applicable sanctions. If a party becomes subject to sanctions during the term of the contract, it shall promptly notify the other party in writing.
 
-**Article 14 – Code of Conduct**
+**Article 14 - Headings and interpretation**
 
-Each party shall conduct its business in accordance with applicable anti-corruption, anti-money-laundering and labour laws, and shall not offer, promise or accept any improper advantage in connection with an offer or order. The Seller applies a code of conduct for its suppliers and business partners, and a copy shall be made available to the Buyer upon request. Each party shall ensure that its employees and agents observe these standards in dealings under these general terms.
+Headings in these terms are inserted for convenience only and shall not affect their interpretation. Words in the singular include the plural and vice versa. The words "including" and "in particular" shall be read without limitation. References to articles and annexes are references to those of these general terms of sale, and the annexes form an integral part of them.
+"
 
 ---
 
-## Annex C - About us
+# Annex C - About us
 
-Aurelia Clima S.p.A. is an Italian manufacturer of air-cooled chillers for commercial, industrial and comfort-cooling applications. The company was founded as a small workshop focused on refrigeration components and, over the following decades, developed into an independent designer and builder of complete water-chilling systems. Its growth has been built on steady investment in engineering and in the skills of its workforce.
+Aurelia Clima S.p.A. is an Italian manufacturer of air conditioning and refrigeration equipment, with a long tradition in the design and production of air-cooled chillers for commercial, industrial and institutional buildings. The company was founded in northern Italy and has grown steadily over the decades, combining engineering experience with a continuous effort to improve its products.
 
-Today the company operates from its main production site and a second assembly plant, where welding, assembly and final inspection of chillers are carried out within one organised production process. Each facility is equipped to handle the range of unit sizes offered by the company, and the factories are laid out to keep material flows short and traceable.
+Our production is carried out in our factories in Italy, where assembly, cabinet fabrication and the handling of refrigeration circuits are organised in dedicated areas. The facilities are designed to support flexible production runs, from standard units to made-to-measure solutions requested by project designers and installers.
 
-Aurelia Clima operates a management system certified against internationally recognised standards for quality and environmental management. These certifications are reviewed periodically by independent certification bodies, and the company maintains documented procedures covering design, purchasing, production and after-sales service.
+Aurelia Clima operates a quality management system certified in accordance with recognised international standards, and it maintains an environmental management system aimed at reducing the impact of its activities. Our staff work within these frameworks, and the company regularly reviews its processes to keep them current with industry practice.
 
-The company works with engineering consultants, installers and distributors in Europe and beyond. Its aim is to provide clear documentation, responsive technical dialogue and equipment that suits the needs of each project.
+We work with consulting engineers, contractors and distributors across Europe and beyond, and we value long-term relationships built on clear communication and technical reliability.
+"

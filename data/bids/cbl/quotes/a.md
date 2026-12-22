@@ -142,107 +142,109 @@ Yours faithfully,
 
 ---
 
-Annex A - Technical data sheet
+### Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Product | Single-core power cable |
-| Conductor material | Compacted aluminium |
-| Conductor cross-section | 800 mm² |
-| Conductor shape | Compacted |
-| Insulation | Water-tree-retardant XLPE |
-| Insulation temperature rating | 194 °F continuous |
-| Water blocking | Longitudinal and radial water blocking |
+| Supplier | Sorrento Cavi S.p.A. |
+| Product | Medium-voltage power cable on drum |
+| Item reference | SC-MV-800-AL-1500 |
+| Data sheet revision | 03 |
+| Conductor | single-core, compacted aluminium, 800 mm² |
+| Conductor diameter (approx.) | 33.4 mm |
+| Insulation | water-tree-retardant XLPE, 194 °F continuous |
+| Insulation wall thickness (nominal) | 8.0 mm |
+| Water blocking | longitudinal and radial water blocking |
+| Outer sheath colour | Red |
+| Outer diameter (approx.) | 42.5 mm |
+| Cable mass per metre (approx.) | 2.9 kg/m |
 | Reaction to fire | Euroclass Cca-s1b,d1,a1 for cables in buildings |
-| Routine test | DC withstand test on every circuit |
+| Routine checks | DC withstand test on every circuit |
 | Drum length | 1,500 m |
-| Approximate outer diameter | 62 mm |
-| Approximate weight per metre | 3.9 kg/m |
 | Drum type | Wooden drum |
 | Drum flange diameter | 1,600 mm |
-| Drum width | 1,250 mm |
-| Empty drum weight | 980 kg |
-| Outer sheath colour | Black |
-| Cable entry side | Left-hand side of drum |
+| Drum core diameter | 800 mm |
+| Drum overall width | 1,120 mm |
+| Drum paint colour | RAL 5015 |
+| Cable entry side | Left flange |
+| Drum identification plate | Fixed to left flange |
+| Drum net weight (empty) | 185 kg |
+| Gross drum weight (approx.) | 4,600 kg |
 | Packing units | 1 drum per unit |
 | Number of transport pieces | 1 |
-| Nameplate language | English |
-| Drawing format | PDF |
-| Drum colour | Natural wood |
-| Drum identification | Label on flange |
-| Cable ends | Sealed |
-| Packing unit length | 1,500 m |
-| Data sheet revision | Rev. 3 |
-| Document language | English |
+| Lifting points | 2, at drum flanges |
+| Drawing sheet size | A3 |
 
 ---
 
-Annex B - General terms of sale
+### Annex B - General terms of sale
 
 **Article 1 – Governing law**
 
-These general terms of sale and every contract to which they apply are governed by the laws of the Italian Republic, excluding its conflict-of-law rules and the United Nations Convention on Contracts for the International Sale of Goods. Any dispute arising from or in connection with such contracts shall be submitted to the exclusive jurisdiction of the courts of Milan, Italy, without prejudice to any mandatory provision applicable to the buyer.
+These general terms of sale and every contract concluded under them shall be governed by the laws of the Italian Republic, excluding its conflict-of-laws rules. Any dispute arising from or in connection with such contracts shall be submitted to the courts of the place where the Seller has its registered office, without prejudice to any mandatory rule that grants the Buyer a different forum.
 
 **Article 2 – Confidentiality**
 
-Each party shall keep confidential all technical drawings, specifications, test records and commercial information received from the other party in connection with an order, using it solely to perform the contract. The receiving party shall disclose such information only to employees, agents and subcontractors who need to know it and who are bound by equivalent obligations. This obligation does not apply to information that is or becomes publicly available, or that must be disclosed by law.
+Each party shall keep confidential all technical, commercial and financial information received from the other party in connection with an order, and shall use such information solely for the purpose of performing that order. This obligation does not apply to information that is or becomes publicly available without fault of the receiving party, or that must be disclosed by law or by an authority having jurisdiction. These obligations survive completion of each order.
 
 **Article 3 – Intellectual property**
 
-All drawings, data sheets, calculations, software and other documents supplied by the seller remain the seller's intellectual property and are provided to the buyer for the sole purpose of evaluating and using the supplied products. The buyer shall not copy, reproduce, modify or disclose such documents to third parties without the seller's prior written consent. Nothing in these terms transfers any licence or ownership right in patents, trademarks, know-how or other intellectual property of the seller, except as expressly agreed in writing.
+All drawings, specifications, samples, technical descriptions and other documents provided by the Seller remain the property of the Seller and are provided for the Buyer's use in connection with the relevant order only. Nothing in these terms transfers to the Buyer any patent, trademark, design right or know-how of the Seller. The Buyer shall not copy, reproduce or disclose such material to third parties without the Seller's prior written consent, and shall return it on request.
 
 **Article 4 – Export control**
 
-The buyer shall comply with all export control and sanctions regulations applicable to the goods, software and technology supplied under the contract, including those of the European Union, Italy and the United States where applicable. The buyer shall not export, re-export or transfer the goods to any person, entity or destination that is prohibited under such regulations. The seller may suspend performance where required by export control rules, and shall provide on request the export classification information reasonably available to it.
+The Buyer shall comply with all applicable export control regulations, including those governing the export, re-export and transfer of goods, software and technology. The Buyer shall not resell, export or transfer the goods to any destination, end user or end use for which an export licence or other authorisation is required, unless such licence or authorisation has been obtained beforehand. The Buyer shall provide the Seller, upon request, with the information needed to verify compliance with this article.
 
 **Article 5 – Assignment**
 
-The buyer may not assign, transfer or otherwise dispose of any right or obligation under the contract without the prior written consent of the seller, which shall not be unreasonably withheld. The seller may assign its rights to a company of the same group that controls, is controlled by, or is under common control with the seller, upon written notice to the buyer. Any purported assignment in breach of this Article is void.
+Neither party may assign or transfer any right or obligation arising from a contract concluded under these terms without the prior written consent of the other party. Any purported assignment made in breach of this article shall be void. This article does not restrict any assignment that is required by mandatory law.
 
 **Article 6 – Notices**
 
-All notices under these terms shall be in writing and in English or Italian, and shall be delivered by hand, by registered post or by e-mail to the address designated by the receiving party in the order. A notice takes effect on receipt; an e-mail is deemed received on the business day following transmission unless a delivery failure message is received. Each party shall promptly notify the other of any change of address or contact person.
+Notices under these terms shall be made in writing and delivered by hand, by registered post or by electronic mail to the address of the receiving party stated in the relevant order or in the most recent written communication. A notice takes effect when it is received at that address. Either party may change its notice address by giving written notice to the other party, effective from the date of receipt of that notice.
 
 **Article 7 – Severability**
 
-If any provision of these terms is found to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the invalid provision with a valid provision that comes as close as possible to the economic and legal purpose of the original provision. The invalidity of one provision shall not affect the validity of any other provision of the contract.
+If any provision of these terms is found to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the invalid provision with a valid provision that comes as close as possible to the economic and legal purpose of the original provision. The invalidity of one provision does not affect any other provision of the contract.
 
 **Article 8 – Data protection**
 
-Each party shall process personal data contained in the contract, including the names and contact details of its personnel, in compliance with Regulation (EU) 2016/679 and applicable national legislation. The seller shall process such data solely for the purposes of performing the contract, managing the business relationship and complying with legal obligations. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure.
+Each party shall process personal data contained in orders and related correspondence in accordance with the applicable data protection legislation, including Regulation (EU) 2016/679. Each party acts as an independent controller of the personal data of its own personnel and shall use such data only for the performance of the relevant order. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access.
 
-**Article 9 – Order conditions**
+**Article 9 – Packaging**
 
-The following conditions apply at the order stage and form an integral part of each order. The seller does not issue on-demand bonds; a letter from the parent company is available instead. 40% of the price is payable with the order, without security. Each order shall be confirmed in writing by the buyer.
+Goods are packed and secured for transport in the manner stated in the relevant order or in the Seller's standard packing arrangements. Drums shall be fitted with flange protection and identified by a label showing the drum number. The Buyer shall inspect the packaging on receipt and shall record any visible damage on the carrier's consignment note before accepting the goods.
 
-**Article 10 – Contract language**
+**Article 10 – Waiver**
 
-These terms and any contract to which they apply are drawn up in English. Where a translation is provided, the English version shall prevail in case of any inconsistency or ambiguity. Technical documents, drawings and data sheets may be issued in English or Italian, and the language of each document shall be indicated on its cover page.
+No failure or delay by a party in exercising any right under these terms shall operate as a waiver of that right or of any other right. A waiver is effective only if it is given in writing and signed by the waiving party. A single or partial exercise of any right does not preclude any further exercise of that right or of any other right.
 
-**Article 11 – Packaging**
+**Article 11 – Records**
 
-The seller shall pack the cables on drums suitable for handling and transport, protected against mechanical stress and moisture. Cable ends shall be sealed and each drum shall carry an identification label showing the product reference and the length supplied. The buyer shall inspect the packaging on receipt and record any visible anomaly in writing.
+Each party shall keep complete and accurate records of every order and of the arrangements agreed for it, for the period required by applicable law. The parties agree that 40% of the price is payable with the order, without security. The Seller does not issue on-demand bonds; a letter from the parent company is available instead. Records of such arrangements shall be made available to the other party on reasonable written request.
 
-**Article 12 – Force majeure**
+**Article 12 – Code of conduct**
 
-Neither party is in breach where performance is prevented by an event beyond its reasonable control, such as natural disasters, epidemics, war, fire or governmental action. The affected party shall notify the other party in writing without undue delay and use reasonable efforts to mitigate the effects of the event. Where the event continues for more than six months, either party may terminate the affected part of the contract by written notice.
+Each party shall conduct its business in accordance with applicable anti-corruption, labour and environmental laws and shall not offer, promise or accept any improper advantage in connection with an order. The parties shall promptly report to each other any breach of this article that comes to their attention. Each party shall require its subcontractors to observe standards of conduct consistent with this article.
 
-**Article 13 – Records**
+**Article 13 – Sanctions**
 
-Each party shall keep complete and accurate records relating to the contract, including order documentation, test reports, certificates and correspondence, for a period of ten years from the date of the last document issued under the contract. Records may be kept in electronic form provided they remain legible, complete and retrievable throughout that period. Upon reasonable written request, each party shall make such records available to the other for inspection during normal business hours.
+Neither party shall perform any obligation under a contract if doing so would breach economic or trade sanctions applicable to that party, including sanctions imposed by the European Union, the United Nations, the United Kingdom or the United States of America. Where such sanctions apply, the affected party shall notify the other party without delay and the parties shall consult in good faith on any lawful alternative.
 
-**Article 14 – Code of conduct**
+**Article 14 – Headings and interpretation**
 
-Each party shall conduct its business in compliance with applicable anti-corruption, anti-bribery, anti-money-laundering and labour laws. Neither party shall offer, promise or accept any undue advantage in connection with the contract. Each party shall ensure that its subcontractors and suppliers observe equivalent standards, and shall respond promptly to reasonable enquiries concerning compliance.
+Headings in these terms are for convenience only and do not affect their interpretation. Words in the singular include the plural and vice versa. The words including and include shall be construed without limitation. References to an article are references to an article of these terms, and references to a contract include any order accepted under them.
 
 ---
 
-Annex C - About us
+### Annex C - About us
 
-Sorrento Cavi S.p.A. has been designing and manufacturing cables for the energy and infrastructure sectors for several decades. Founded as a family-run workshop, the company grew steadily through investment in cable production technology, laboratory capacity and skilled personnel, and today serves utilities, industrial plant builders and construction contractors in Italy and abroad.
+Sorrento Cavi S.p.A. is an Italian manufacturer of power cables with a long tradition in the production of cables for energy transmission and distribution. The company grew from a small workshop serving regional electricity utilities into an industrial group that supplies network operators, engineering contractors and industrial customers in Europe and beyond.
 
-The company operates production facilities organised around three main areas: conductor drawing and stranding, insulation extrusion and cable assembly, and final testing and packing. Each site is equipped with process controls that allow production records to be traced to individual batches, and an in-house laboratory carries out dimensional checks and material verification in accordance with the applicable standards.
+Over the decades the company has invested steadily in extrusion, conductor drawing and quality control equipment, and has widened its range from low-voltage products to medium-voltage cables for distribution networks. Its expertise rests on continuous process improvement and on close cooperation with its customers' engineering teams.
 
-Sorrento Cavi maintains quality, environmental and occupational health and safety management systems that are independently audited at regular intervals. Its products are designed to comply with recognised international and European standards for medium-voltage power cables, and certificates of conformity are available on request for each product family.
+Production takes place in manufacturing plants in southern Italy. Each plant is organised into dedicated areas for conductor preparation, insulation extrusion, cabling and finishing, supported by storage and logistics areas for finished drums.
 
-Continuous improvement, training of technical staff and close cooperation with customers remain central to the company's approach. The organisation regularly reviews its processes to respond to evolving regulatory requirements and to the needs of the energy transition.
+The company operates a management system certified for quality and environmental responsibility, and applies recognised industry practices for traceability of raw materials and finished products. Its staff receives regular training, and the company promotes safety and sustainability across its operations.
+
+Sorrento Cavi S.p.A. aims to provide clear technical information and lasting partnership to the customers it serves.

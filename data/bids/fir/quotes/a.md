@@ -126,108 +126,107 @@ Yours faithfully,
 
 ---
 
-Annex A - Technical data sheet
+# Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Product family | Fire detection and alarm system |
-| Nozzles | Silent nozzles, 97 dB |
-| Detector type | Aspirating detectors, class C to EN 54-20 |
+| Control panel dimensions (W × H × D) | 600 × 1,800 × 400 mm |
+| Control panel net weight | 115 kg |
+| Control panel paint colour | RAL 7035 (light grey) |
+| Control panel cable entry side | Bottom |
+| Control panel cable entry points | 6 × M25 |
+| Control panel door hinge side | Left |
+| Control panel lifting points | 4 integrated eyebolts |
+| Control panel networking | Control panels networked in a fault-tolerant loop |
+| Aspirating detectors | Aspirating detectors, class C to EN 54-20 |
+| Aspirating detector housing dimensions | 230 × 120 × 90 mm |
+| Aspirating detector net weight | 1.2 kg |
+| Aspirating detector housing colour | White (RAL 9010) |
+| Nozzle type | Silent nozzles, 97 dB |
+| Nozzle net weight | 0.05 kg |
+| Nozzle cap colour | Grey |
 | Release logic | Release only on confirmation from two independent zones |
 | Battery room protection | Separate water mist system for the battery rooms |
-| Control panel network | Control panels networked in a fault-tolerant loop |
-| Cabinet dimensions (H x W x D) | 1,800 x 800 x 600 mm |
-| Cabinet weight (empty) | 185 kg |
-| Paint colour | RAL 7035 light grey |
-| Cable entry side | Bottom |
-| Enclosure material | Sheet steel, powder-coated |
-| Mounting type | Wall-mounted |
-| Door hinge side | Left |
-| Lid fixing | Four captive screws |
-| Nameplate language | German and English |
-| Nameplate material | Anodised aluminium |
-| Label size | 100 x 50 mm |
-| Drawing format | DWG and PDF, A3 sheet size |
-| Drawing scale | 1:50 |
-| Documentation language | German and English |
-| Serial number format | Eight digits |
-| Packing unit | 1 control cabinet per carton |
-| Number of transport pieces | 3 |
-| Pallet dimensions (L x W x H) | 1,200 x 800 x 150 mm |
-| Gross weight per pallet | 240 kg |
-| Carton dimensions (L x W x H) | 900 x 600 x 400 mm |
-| Carton weight | 30 kg |
-| Packaging material | Cardboard and shrink film |
-| Shipping mark | Customer reference stencilled on carton |
+| Detector cable entry side | Rear |
+| Junction box dimensions (W × H × D) | 300 × 300 × 120 mm |
+| Junction box net weight | 3.5 kg |
+| Junction box paint colour | RAL 7035 (light grey) |
+| Junction box cable entry points | 4 × M20 |
+| Packing units | 1 control panel per crate |
+| Number of transport pieces | 3 pieces per set |
+| Packing dimensions per transport piece | 1,250 × 800 × 2,000 mm |
+| Packing gross weight per transport piece | 150 kg |
+| Lifting points per transport piece | 4 |
+| Drawing sheet size | DIN A1 |
 
 ---
 
-Annex B - General terms of sale
+# Annex B - General terms of sale
 
 **Article 1 – Governing law**
 
-These terms and every contract concluded on their basis are governed by the laws of the Federal Republic of Germany. The United Nations Convention on Contracts for the International Sale of Goods does not apply. Any dispute arising from or in connection with a contract shall be submitted to the courts competent at the Seller's registered seat. Mandatory provisions of the law of the Buyer's country that cannot be excluded by agreement remain unaffected.
+These terms and any contract formed under them are governed by the laws of the Federal Republic of Germany, excluding its conflict of laws rules. The courts having jurisdiction at the seller's registered office shall have exclusive jurisdiction over any dispute arising from or in connection with a contract. Where a mandatory provision of another jurisdiction applies, that provision prevails to the extent it cannot be excluded by agreement.
 
 **Article 2 – Confidentiality**
 
-Each party shall keep confidential all technical drawings, plans, specifications and commercial information that it receives from the other party in connection with a contract. Such information may be used only for the purpose of performing the contract. Disclosure is permitted to employees, advisers and subcontractors who need the information for that purpose and who are bound by equivalent obligations. These obligations do not apply to information that is or becomes publicly available without breach of this Article or that must be disclosed by law.
+Each party shall keep confidential all technical, commercial and other non-public information received from the other party in connection with an order. Such information may be used solely for the purpose of performing the contract and may be disclosed only to employees, advisers and subcontractors who need to know it and who are bound by equivalent obligations. This obligation does not apply to information that is publicly available or that must be disclosed by law.
 
 **Article 3 – Intellectual property**
 
-All drawings, software, documentation and other materials provided by the Seller remain the intellectual property of the Seller or its licensors. The Buyer receives no rights in them beyond the use necessary to operate the supplied equipment as intended. Copying, modification or disclosure to third parties requires the Seller's prior written consent. Nothing in these terms transfers ownership of any patent, trademark or design right.
+All drawings, documentation, software and know-how supplied by the seller remain the seller's intellectual property. The buyer receives a non-exclusive, non-transferable right to use such material solely for the operation of the equipment supplied under the order. The buyer shall not copy, modify, or pass on such material to third parties without the seller's prior written consent.
 
 **Article 4 – Export control**
 
-Each party shall comply with all applicable export control and sanctions regulations, including those of the European Union, the Federal Republic of Germany and the United States where applicable. The Buyer shall not re-export the goods or technical data to any destination, end user or end use for which an authorisation is required and has not been obtained. The parties shall cooperate in good faith in obtaining any required authorisation. The Buyer shall provide accurate information on the end use upon request.
+The buyer shall comply with all applicable export control and customs regulations when dealing with goods, software and technology supplied under these terms. The buyer shall not export, re-export or transfer such items without first obtaining any licence or authorisation required by the competent authorities. On request, the buyer shall provide the seller with the information needed to classify the items for export purposes.
 
 **Article 5 – Assignment**
 
-Neither party may assign or transfer its rights or obligations under a contract without the prior written consent of the other party. Consent shall not be unreasonably withheld where the assignment is made to an affiliated company that takes over the whole business to which the contract relates. An assignment made in breach of this Article is not effective against the other party. Assignment of claims is subject to the same condition.
+Neither party may assign or transfer its rights or obligations under these terms without the prior written consent of the other party, such consent not to be unreasonably withheld. The seller does not issue on-demand bonds; a letter from the parent company is available instead. Any permitted assignment shall be notified in writing to the other party without delay.
 
 **Article 6 – Notices**
 
-Notices under these terms shall be made in writing and in the English language. They may be delivered by hand, by registered post or by email to the address last notified by the receiving party for that purpose. A notice takes effect on receipt. Each party shall promptly notify the other of any change of its address or contact persons.
+Notices under these terms shall be made in writing and shall be sent by registered post, by courier, or by email to the address last notified by the receiving party. A notice takes effect on receipt. Each party shall promptly inform the other of any change to its address or email contact details. Notices of a purely operational nature may be exchanged by the contact persons named in the order without formal written form.
 
 **Article 7 – Severability**
 
-If any provision of these terms is or becomes invalid or unenforceable, the validity of the remaining provisions is not affected. The parties shall replace the invalid provision with a valid provision that comes as close as legally possible to the economic purpose of the original provision. The same approach applies to any gap in these terms. Headings do not affect the construction of any provision.
+If any provision of these terms is or becomes invalid or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the invalid or unenforceable provision with a valid provision that comes as close as possible to the economic purpose of the original provision. The invalidity of one provision shall not affect the validity of the contract as a whole, unless continuing it would be unreasonable for one party.
 
 **Article 8 – Data protection**
 
-Each party shall process personal data received in connection with a contract in accordance with Regulation (EU) 2016/679 (GDPR) and the applicable national data protection law. Personal data are used only for performing the contract, for communication between the parties and for compliance with legal obligations. Each party shall implement appropriate technical and organisational measures to protect such data. Further details may be set out in a separate data processing agreement where required by law.
+Each party shall comply with applicable data protection legislation when processing personal data under these terms. Personal data shall be processed only for the purposes of the contract. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access. Where a party processes personal data on behalf of the other, the parties shall conclude a separate written agreement.
 
-**Article 9 – Contract language**
+**Article 9 – Packaging**
 
-The contract and these terms are drawn up in the English language. Where a translation is provided, the English version prevails in case of any discrepancy in interpretation. Technical documentation may be supplied in German in addition to English. Communications in the course of performance may be conducted in either language, provided that formal notices follow Article 6.
+Goods shall be packed in a manner suitable for the type of equipment and for the intended mode of transport. Packing materials shall be clearly marked with the order reference and the number of each transport piece. Returned packing materials shall be accepted only where agreed in writing. Packaging shall be handled in accordance with the markings applied to it.
 
-**Article 10 – Packaging**
+**Article 10 – Waiver**
 
-The Seller packs the goods in a manner suitable for transport and storage under normal conditions and for the type of equipment concerned. Packaging materials are chosen with regard to protection of the goods and recyclability. Packaging units and the number of transport pieces are stated in the technical documentation. The Buyer shall dispose of packaging materials in accordance with applicable recycling regulations.
+No failure or delay by a party in exercising any right under these terms shall operate as a waiver of that right. A waiver is effective only if it is given in writing and expressly refers to the right concerned. A single or partial exercise of a right does not preclude any further exercise of that right or the exercise of any other right. Rights and remedies under these terms are cumulative unless expressly stated otherwise.
 
-**Article 11 – Force majeure**
+**Article 11 – Records**
 
-Neither party is in breach of its obligations to the extent that performance is prevented by an event beyond its reasonable control, including natural disasters, epidemics, war, government action and industrial action affecting third parties. The affected party shall notify the other party without undue delay and shall use reasonable efforts to mitigate the effects of the event. Performance resumes as soon as the event has ceased. Obligations that fell due before the event remain unaffected.
+Each party shall keep complete and accurate records of orders, correspondence and other information relating to the contract for the period required by law. Records may be kept in electronic form provided they can be reproduced in readable form on request. Each party may inspect the other party's records relating to the contract on reasonable notice. Records shall be kept secure and protected against loss or unauthorised alteration.
 
-**Article 12 – Records**
+**Article 12 – Code of conduct**
 
-Each party shall keep complete and accurate records of all contracts, correspondence, technical documentation and transactions relating to the supplied equipment for the period required by applicable law. Records may be kept in electronic form provided they remain retrievable and legible. Each party may, upon reasonable notice and during normal business hours, inspect the other party's records that relate to the contract, subject to Article 2.
+Each party shall conduct its business in accordance with applicable laws and shall not offer, give, request or accept any improper advantage in connection with a contract. Each party shall ensure that its employees and subcontractors comply with equivalent rules of conduct. A party may request confirmation of such compliance from the other party at any time.
 
-**Article 13 – Code of conduct**
+**Article 13 – Sanctions**
 
-Each party shall conduct its business in compliance with applicable anti-corruption, anti-bribery, competition and labour laws. Neither party shall offer, promise or accept any improper advantage in connection with a contract. Each party shall respect internationally recognised human rights and shall require comparable standards from its own subcontractors. Breaches of this Article shall be reported to the other party without delay.
+Each party shall comply with all economic and trade sanctions applicable to it. Neither party shall perform any obligation under these terms where doing so would breach such sanctions. The parties shall inform each other without delay if a sanctions restriction arises that affects the performance of a contract. Each party shall provide reasonable information to confirm sanctions compliance.
 
-**Article 14 – Pricing and security**
+**Article 14 – Headings and interpretation**
 
-This Article sets out the Seller's position on security and pricing. The Seller does not issue on-demand bonds; a letter from the Seller's parent company is available instead. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. Headings are for convenience only and do not affect the interpretation of these terms.
+Headings are inserted for convenience only and do not affect the interpretation of these terms. Words in the singular include the plural and vice versa. The words including and in particular are illustrative and do not limit the general words that precede them. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. References to a party include its permitted successors.
 
 ---
 
-Annex C - About us
+# Annex C - About us
 
-Falkenberg Brandschutz GmbH is a manufacturer and system integrator of fire protection technology for commercial, industrial and infrastructure projects. The company began as a small family-run workshop and has grown over several decades into an international supplier. Its early work focused on alarm equipment for public buildings, and the range has since been extended to networked control technology and detection systems.
+Falkenberg Brandschutz GmbH has a long history in fire protection. What began as a small workshop producing simple detection equipment has developed over the years into a specialist supplier of fire detection and suppression systems for industrial and commercial buildings. Throughout this development the company has kept a steady focus on engineering quality and on close cooperation with its customers.
 
-Production takes place at two factories in Germany, where electronics assembly, cabinet construction and final testing are carried out under one roof. Each site has dedicated areas for cable preparation and packaging. Engineering and project teams at the head office work closely with production to keep technical documentation consistent across the product range.
+The company operates production facilities organised by product group, so that each stage of manufacture has clear responsibility and consistent workflows. Control panels, detection components and piping assemblies are produced at separate locations, and each site is equipped with modern assembly lines and dedicated inspection areas. Production planning is coordinated centrally to keep quality standards consistent across the sites.
 
-The company operates a quality management system certified by an independent body, and its environmental management follows recognised international standards. Staff receive regular training in applicable safety standards and in the company's documentation practices. Certificates are available to customers on request.
+Falkenberg Brandschutz GmbH holds certifications for its quality management, environmental management and occupational health and safety systems. These are reviewed regularly by independent certification bodies. The company regards structured processes and well-trained staff as the foundation of reliable products.
 
-Falkenberg Brandschutz GmbH regards itself as a reliable partner for planners, operators and contractors. It aims to combine clear documentation, robust hardware and attentive project support.
+Today the company works with planners, installers and site operators in several countries. It continues to invest in research and in the skills of its workforce, and it regards long-term partnership with its customers as central to its business.

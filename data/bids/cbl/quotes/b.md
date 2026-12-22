@@ -60,103 +60,89 @@ Pennine Cable Company
 
 | Parameter | Value |
 |---|---|
-| Document | Annex A - Technical data sheet |
-| Product family | Medium-voltage cables |
-| Fibre for distributed temperature sensing | One optical fibre for distributed temperature sensing in each circuit |
+| Product | Medium-voltage cable |
+| Manufacturer | Pennine Cable Company |
 | Insulation | Water-tree-retardant XLPE, 194 °F continuous |
 | Water blocking | Longitudinal and radial water blocking |
+| Distributed temperature sensing | Fibre for distributed temperature sensing in each circuit |
 | Joints and terminations | Premoulded joints and terminations, type-tested with this cable |
+| Cable outer diameter (approx.) | 38 mm |
+| Cable weight (approx.) | 1.4 kg/m |
+| Cable colour | Black |
 | Drum length | 1,000 m |
-| Nominal outer diameter of cable | 42 mm |
-| Approximate net weight per metre | 2.1 kg/m |
+| Drum type | Wooden drum with steel-reinforced flanges |
 | Drum flange diameter | 1,600 mm |
-| Drum core diameter | 600 mm |
-| Drum width | 1,100 mm |
-| Empty drum weight | 420 kg |
-| Gross weight per drum | 2,300 kg |
-| Drum type | Wooden, non-returnable |
-| Paint colour (drum flanges) | RAL 7032 |
-| Cable entry side | Left |
-| Cable identification marking | Sequential marking at 1 m intervals |
-| Drum marking | Drum number, cable type, net length, gross weight |
-| Packing units | 1 drum per unit |
-| Number of transport pieces | 4 |
-| Nameplate language | English |
-| Drawing format | PDF, A3 landscape |
-| Drawing scale | 1:20 |
-| Packing list language | English |
-| Document revision | Rev. 0 |
-| Outer sheath colour | Black |
-| Measurement units | Metric (SI) |
+| Drum barrel diameter | 800 mm |
+| Drum width | 1,200 mm |
+| Drum overall height | 1,650 mm |
+| Drum weight (empty) | 380 kg |
+| Net cable weight per drum | 1,400 kg |
+| Gross weight per drum | 1,850 kg |
+| Flange paint colour | RAL 5010 blue |
+| Cable entry side | Flange A |
+| Drum rotation arrow | Marked on flange A |
+| Drum identification plate | Fixed to flange A |
+| Lifting points | 2 lifting lugs on drum flanges |
+| Packing units | 1 drum per packing unit |
+| Number of transport pieces | 1 piece per drum |
+| Cable end sealing | Sealed on drum |
+| Drawing number | PCC-MV-DWG-014 |
+| Drawing sheet size | A3 |
 
 ---
 
 # Annex B - General terms of sale
 
-## Article 1 – Governing Law
+**Article 1 – Governing law**
+These general terms of sale and every contract to which they apply shall be governed by the laws of England and Wales, without regard to any conflict of laws rules that would require the application of another jurisdiction's law. The United Nations Convention on Contracts for the International Sale of Goods is expressly excluded. Where a mandatory rule of the buyer's country of residence cannot be excluded by agreement, that rule shall apply only to the extent it is strictly required.
 
-These general terms of sale and every contract to which they apply shall be governed by the laws of England and Wales, without regard to its conflict of laws rules. The parties irrevocably submit to the non-exclusive jurisdiction of the courts of England and Wales. The United Nations Convention on Contracts for the International Sale of Goods shall not apply. Any mandatory provisions of the law of the buyer's country of residence shall remain unaffected by this clause.
+**Article 2 – Confidentiality**
+Each party shall keep confidential all information received from the other party under a contract and use it solely to perform that contract. Disclosure is permitted only to employees, advisers and subcontractors who need to know it and are bound by equivalent duties. Information that becomes public through no fault of the receiving party, or that law requires to be disclosed, is excluded. These obligations survive for five years after the contract ends.
 
-## Article 2 – Confidentiality
+**Article 3 – Intellectual property**
+All drawings, specifications, technical documentation, know-how and other intellectual property owned by the seller before or during performance of a contract remain the exclusive property of the seller. The buyer receives no licence beyond the right to use delivered goods for their intended purpose. The buyer shall not copy, modify, reverse engineer or disclose seller documentation to third parties without prior written consent. Ownership of any drawings created specifically for the buyer shall be agreed in writing between the parties.
 
-The buyer and the seller shall keep confidential all technical drawings and other information exchanged in connection with the contract, and use it solely for the purposes of the contract. Disclosure is permitted only to employees and subcontractors who need to know it and are bound by equivalent obligations. These obligations do not apply to information that is or becomes public through no fault of the receiving party, or that must be disclosed by law.
+**Article 4 – Export control**
+Each party shall comply with all export control laws and regulations applicable to the goods, technology and software supplied under a contract, including licence requirements for dual-use items. The buyer shall not re-export or transfer any goods to a destination, end user or end use requiring an export licence unless that licence has first been obtained. The buyer shall provide end-user and end-use information reasonably requested by the seller. Either party may suspend performance where compliance would otherwise be unlawful.
 
-## Article 3 – Intellectual Property
+**Article 5 – Assignment**
+Neither party may assign, transfer or otherwise dispose of any right or obligation under a contract without the prior written consent of the other party, such consent not to be unreasonably withheld. Each party shall notify the other in writing without undue delay of any change of control affecting it. Any purported assignment in breach of this article shall be void. Subject to the foregoing, a contract binds and benefits the parties and their respective permitted successors and assigns.
 
-All drawings, calculations, documents and technical know-how prepared by the seller in relation to the cables remain the intellectual property of the seller. The buyer receives a non-exclusive, non-transferable right to use such documents solely for installation, operation and maintenance of the supplied equipment. No licence is granted under any patent, utility model or trademark of the seller except as expressly stated in writing. The buyer shall not copy, modify or pass such documents to third parties without prior written consent of the seller.
+**Article 6 – Notices**
+Every notice under a contract shall be in writing and delivered by hand, by registered post or by electronic mail to the address stated in that contract. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch, and the seller shall give written notice of each adjustment in accordance with this article. A notice delivered by hand or electronic mail during business hours is received on that day; otherwise it is received on the next business day. Each party shall promptly notify any change of its address.
 
-## Article 4 – Export Control
+**Article 7 – Severability**
+If any provision of these general terms or of a contract is held invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall negotiate in good faith to replace the affected provision with a valid provision that achieves, as closely as possible, the original commercial effect. The invalidity of one provision shall not affect the validity of any other provision.
 
-The buyer shall comply with all applicable export control and sanctions regulations, including those of the European Union, the United Kingdom and the United States, insofar as they apply to the goods and related technology supplied under the contract. The buyer shall not re-export, transfer or make available the goods to any restricted person, entity or destination without the necessary governmental authorisation. The seller may suspend performance where such authorisation is refused or cannot be obtained. The buyer shall provide end-use information on request.
+**Article 8 – Data protection**
+Each party shall comply with applicable data protection legislation when processing personal data in connection with a contract, in its capacity as controller or processor as the case may be. Personal data shall be processed only to perform the contract, administer the commercial relationship and meet legal obligations. Each party shall implement appropriate technical and organisational measures against unauthorised access, loss or disclosure of personal data. Any transfer of personal data outside its country of collection shall rely on a recognised safeguard.
 
-## Article 5 – Assignment
+**Article 9 – Packaging**
+Goods are packed for transport in accordance with the seller's packing specification, and each drum shall carry the identification details shown on its identification plate. Packaging shall protect the cable ends against moisture and damage during handling and transport. The seller accepts no damages for late delivery, whatever the cause. The buyer shall inspect packaging on receipt and record any visible damage on the transport documents.
 
-Neither party may assign or transfer its rights or obligations under the contract without the prior written consent of the other party, such consent not to be unreasonably withheld. Notwithstanding the foregoing, the seller may assign the contract to an affiliated company within the same group, provided that the assignee assumes all obligations in writing and the seller remains jointly liable. Any purported assignment in breach of this article shall be void. Subcontracting of parts of the work does not constitute assignment.
+**Article 10 – Waiver**
+No failure or delay by a party in exercising any right under a contract operates as a waiver of that right. A single or partial exercise of any right does not preclude any further exercise of it or of any other right. Any waiver must be expressed in writing and signed by an authorised representative of the waiving party. A waiver of one breach does not waive any subsequent breach.
 
-## Article 6 – Notices
+**Article 11 – Records**
+Each party shall keep complete and accurate records relating to each contract for the period required by applicable law and, unless otherwise required, for not less than six years after the contract ends. Records may be kept in electronic form provided they can be reproduced accurately and promptly. On reasonable written request and during normal business hours, a party may inspect records that relate directly to the contract. Inspection shall not unreasonably disrupt the business of the party concerned.
 
-All notices under the contract shall be made in writing in English and shall be deemed validly given when served by hand, by registered post or by email to the address of the receiving party stated in the order confirmation or as later notified in writing. A notice shall be deemed received on the working day following transmission, unless the sender receives an automatic delivery failure message. Each party shall promptly inform the other of any change of its address.
+**Article 12 – Code of conduct**
+Each party shall conduct its business ethically and in accordance with its published code of conduct, which prohibits bribery, corruption, fraud and facilitation of tax evasion. Each party shall ensure that its employees and subcontractors observe equivalent standards when performing a contract. Each party shall promptly report to the other any breach of this article that comes to its attention. The parties shall cooperate in good faith to investigate any reported matter.
 
-## Article 7 – Severability
+**Article 13 – Sanctions**
+Neither party shall perform any obligation under a contract where such performance would breach economic or trade sanctions applicable to that party or to the goods concerned. Each party shall screen its counterparties against applicable sanctions lists when entering into a contract. A party prevented from performing by sanctions shall notify the other party without undue delay. The parties shall then consult in good faith on any lawful alternative.
 
-If any provision of these general terms of sale or of a contract is held to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the invalid provision with a valid provision that comes as close as possible to the economic purpose of the original provision. The failure of either party to enforce any provision shall not constitute a waiver of that provision or of any other right under the contract.
-
-## Article 8 – Data Protection
-
-Each party shall process personal data received in connection with the contract in accordance with applicable data protection legislation, including Regulation (EU) 2016/679 where it applies. Personal data shall be processed solely for the performance of the contract, for compliance with legal obligations and for legitimate business purposes. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure. On request, the parties shall enter into any data processing agreement that is required by law.
-
-## Article 9 – Contract Language
-
-The contract and these general terms of sale are drawn up in English. Where a translation is provided for convenience, the English text shall prevail in case of any discrepancy or dispute. Where so agreed in the order, drawings and other documents may be issued in other languages. Correspondence relating to the contract shall be conducted in English unless the parties agree otherwise in writing. Headings are for convenience only and shall not affect interpretation.
-
-## Article 10 – Packaging
-
-The seller shall pack the cables in a manner suitable for transport and storage, protecting them against mechanical damage, moisture and ultraviolet radiation. Cable drums shall be marked with the drum number, cable type, net length and gross weight. Drum flanges and cable ends shall be sealed to prevent ingress of moisture. Packaging materials shall be indicated in the packing list, and the buyer shall be informed of any special handling requirements for each drum.
-
-## Article 11 – Force Majeure
-
-Neither party shall be liable for failure or delay in performing its obligations to the extent caused by events beyond its reasonable control, including fire, flood, epidemic, war, embargo, governmental action or industrial action at third-party suppliers. The affected party shall notify the other party without undue delay and shall use reasonable endeavours to mitigate the effects of the event. If the event continues for more than the period stated in the contract, either party may terminate the affected part of the contract by written notice.
-
-## Article 12 – Records
-
-Each party shall keep complete and accurate records of all documents, test reports, certificates, correspondence and other information relating to the contract for the period required by applicable law after the contract has been fully performed. Records shall be kept in a form that permits retrieval and inspection. The seller shall make available upon reasonable request copies of the type test reports and quality certificates relevant to the supplied cables. Records may be kept in electronic form.
-
-## Article 13 – Code of Conduct
-
-The buyer and the seller shall comply with applicable anti-bribery, anti-corruption, anti-money-laundering and fair competition laws, and shall not offer, give or accept any improper advantage in connection with the contract. Each party shall respect internationally recognised human rights standards, prohibit forced and child labour, and ensure safe and healthy working conditions. Each party shall require its subcontractors to observe equivalent principles. Breach of this article constitutes a material breach of the contract.
-
-## Article 14 – Final Commercial Provisions
-
-This article sets out the commercial principles that apply to the contract as a whole. The seller accepts no damages for late delivery, whatever the cause. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. The buyer acknowledges that this adjustment mechanism forms an integral part of the contract. Nothing in this article affects any mandatory rights of the buyer under applicable law.
+**Article 14 – Headings and interpretation**
+Headings are inserted for convenience only and do not affect the interpretation of these general terms. Words in the singular include the plural and vice versa. The words including and include are construed without limitation. References to a statute include that statute as amended or re-enacted from time to time. These general terms shall be read together with each contract, and specific terms of a contract prevail in case of conflict.
 
 ---
 
 # Annex C - About us
 
-Pennine Cable Company has designed and manufactured cables for power distribution and industrial use for many decades. Founded in the north of England, the company grew from a small workshop into an established supplier of medium-voltage and low-voltage cable systems for utilities, infrastructure projects and heavy industry.
+Pennine Cable Company has manufactured power cables for several decades, growing from a single workshop into an established supplier to utilities, infrastructure developers and industrial customers. Our history is built on steady investment in extrusion and conductor processing, and on long-standing relationships with the customers we serve.
 
-Over the years the company has invested steadily in extrusion, stranding and testing technology. Production is organised across several factories, each specialising in a defined range of products, with dedicated areas for conductor preparation, insulation extrusion, armouring, drum winding and final testing.
+Our manufacturing is carried out at factories organised around clearly defined production lines for medium-voltage, high-voltage and control cables. Each site operates its own materials handling, insulation extrusion and finished-goods storage, supported by a central engineering function that coordinates product development and process improvement across the group.
 
-Quality management is central to how we operate. Our sites work under a documented management system certified to internationally recognised standards, and our environmental management is independently audited. Type tests, routine tests and sample tests are carried out in our own laboratories.
+Our operations are managed under certified management systems covering quality, environmental performance and occupational health and safety. These systems are reviewed regularly by independent auditors, and we work continuously to align our processes with recognised international frameworks.
 
-Our engineering and sales teams work closely with customers from the early stages of a project to its completion, offering clear technical advice. We value long-standing relationships built on consistent quality, open communication and a responsive approach.
+Our teams combine experienced cable engineers, production specialists and project coordinators. We value transparency, technical accuracy and responsible use of resources, and we aim to be a reliable partner throughout the life of every product we supply.

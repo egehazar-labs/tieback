@@ -100,9 +100,27 @@ class LLM:
 
 
 def _claude_cli(model: str, system: str, user: str, schema: dict):
-    cmd = ["claude", "-p", "--model", model, "--tools", "", "--strict-mcp-config", "--setting-sources", "",
-           "--disable-slash-commands", "--no-session-persistence", "--output-format", "json",
-           "--system-prompt", system, "--json-schema", json.dumps(schema), "--max-budget-usd", "0.50"]
+    cmd = [
+        "claude",
+        "-p",
+        "--model",
+        model,
+        "--tools",
+        "",
+        "--strict-mcp-config",
+        "--setting-sources",
+        "",
+        "--disable-slash-commands",
+        "--no-session-persistence",
+        "--output-format",
+        "json",
+        "--system-prompt",
+        system,
+        "--json-schema",
+        json.dumps(schema),
+        "--max-budget-usd",
+        "0.50",
+    ]
     with tempfile.TemporaryDirectory() as empty:
         try:
             done = subprocess.run(cmd, input=user, capture_output=True, text=True, timeout=240, cwd=empty)
@@ -116,7 +134,13 @@ def _claude_cli(model: str, system: str, user: str, schema: dict):
         raise LLMError(f"no structured output: {str(body.get('result'))[:200]}")
     u = body["usage"]
     tokens_in = u["input_tokens"] + u["cache_creation_input_tokens"] + u["cache_read_input_tokens"]
-    return body["structured_output"], tokens_in, u["output_tokens"], body["total_cost_usd"], body["duration_api_ms"]
+    return (
+        body["structured_output"],
+        tokens_in,
+        u["output_tokens"],
+        body["total_cost_usd"],
+        body["duration_api_ms"],
+    )
 
 
 # USD per million tokens (input, output). Check against the current price list before relying on them.
@@ -131,7 +155,9 @@ def _anthropic(model: str, system: str, user: str, schema: dict):
     started = time.monotonic()
     try:
         reply = anthropic.Anthropic().messages.create(
-            model=model, max_tokens=16000, system=system,
+            model=model,
+            max_tokens=16000,
+            system=system,
             messages=[{"role": "user", "content": user}],
             tools=[{"name": "answer", "description": "Return the answer.", "input_schema": schema}],
             tool_choice={"type": "tool", "name": "answer"},

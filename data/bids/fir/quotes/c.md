@@ -129,107 +129,105 @@ Yours faithfully,
 
 ---
 
-# Annex A - Technical data sheet
+## Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Document reference | ERG-FDS-A-01 |
-| Revision | Rev. 0 |
-| Silent nozzles, sound level | 110 dB |
-| Hold time | 20 minutes, shown by room integrity test |
+| System | Fire detection and gas suppression |
 | Detector type | Aspirating detectors, class A to EN 54-20 |
-| Release logic | Release only on confirmation from two independent zones |
-| Battery rooms protection | Separate water mist system for the battery rooms |
+| Suppression release | Release only on confirmation from two independent zones |
+| Hold time | 20 minutes hold time, shown by room integrity test |
+| Discharge nozzles | Silent nozzles, 110 dB |
+| Battery rooms | Separate water mist system for the battery rooms |
 | Control panel network | Control panels networked in a fault-tolerant loop |
-| Cabinet width | 600 mm |
-| Cabinet height | 1,800 mm |
-| Cabinet depth | 400 mm |
-| Net weight per cabinet | 85 kg |
-| Gross weight per package | 120 kg |
-| Paint colour | RAL 7035 |
+| Control cabinet dimensions (H × W × D) | 1,800 mm × 800 mm × 600 mm |
+| Control cabinet weight | 180 kg |
+| Paint colour | RAL 7035 light grey |
 | Cable entry side | Bottom |
-| Packing units | 1 crate per cabinet |
+| Cable entry plate | Removable gland plate |
+| Door hinge side | Left |
+| Enclosure material | Powder-coated sheet steel |
+| Lifting points | 4, at top corners |
+| Cabinet lock | Key lock, single key |
+| Wall mounting height (cabinet centre) | 1,400 mm above finished floor |
+| Handle type | Recessed, stainless steel |
+| Packing units | 1 crate per control cabinet |
 | Number of transport pieces | 2 |
-| Pallet dimensions | 1,200 × 800 mm |
-| Nameplate language | English and Turkish |
-| Drawing format | A3 PDF and DWG |
-| Document language | English |
-| Cabinet door hinge side | Left |
-| Label material | Stainless steel |
-| Crate material | Plywood |
-| Accessories box per unit | 1 |
-| Serial number format | ERG-YYYY-NNNN |
-| Drawing issue date | 22 December 2026 |
-| Number of drawing sets | 1 |
+| Crate dimensions (L × W × H) | 2,000 mm × 900 mm × 800 mm |
+| Crate weight, gross | 260 kg |
+| Pallet type | Wooden pallet, one per crate |
+| Detector housing colour | RAL 9010 pure white |
+| Nozzle body material | Brass |
+| Number of cabinets in set | 2 |
+| Drawing sheet size | A1 |
+| Cable gland thread | M25 |
 
 ---
 
-# Annex B - General terms of sale
+## Annex B - General terms of sale
 
 **Article 1 – Governing law**
 
-These general terms of sale and every contract to which they apply are governed by the laws of the Republic of Turkey, without regard to conflict-of-law rules. The parties agree that the courts of Istanbul shall have jurisdiction over any dispute arising from or in connection with the contract. Nothing in this article limits any mandatory provision of applicable law.
+This Annex, and any non-contractual obligation arising out of or in connection with it, shall be governed by the laws of the Republic of Türkiye, without regard to its conflict of laws rules. Where a mandatory rule of another jurisdiction applies to a matter, that rule shall prevail only to the extent it cannot lawfully be displaced by agreement. Headings in this clause are for convenience only and do not affect its meaning.
 
 **Article 2 – Confidentiality**
 
-Each party shall keep confidential all technical, commercial and financial information received from the other party in connection with the contract. Such information shall be used solely for the purpose of performing the contract and shall not be disclosed to third parties without prior written consent. This obligation does not apply to information that is or becomes publicly available without breach of this article, or that must be disclosed under applicable law or an order of a competent authority.
+Each party shall keep confidential all technical and commercial information received from the other party in connection with this Annex. Such information shall be used solely for the purpose of the supply, and shall not be disclosed to third parties without the prior written consent of the disclosing party. This obligation does not extend to information that is publicly available or that must be disclosed by law.
 
 **Article 3 – Intellectual property**
 
-All drawings, documents, software, know-how and other intellectual property created by the seller in connection with the goods remain the exclusive property of the seller. No licence is granted to the buyer except as expressly stated in writing. The buyer shall not copy, modify, reproduce or disclose such materials to third parties for any purpose other than the operation of the goods supplied under the contract.
+All drawings, software, know-how and other intellectual property created or owned by the seller before or during the supply remain the exclusive property of the seller. Nothing in this Annex transfers any right in such intellectual property to the buyer, save as expressly stated in writing. The buyer shall not copy, modify or reverse engineer the seller's intellectual property, nor use it other than for operating the equipment supplied.
 
 **Article 4 – Export control**
 
-The buyer shall comply with all applicable export control and sanctions laws and regulations of Turkey, the European Union, the United States and any other relevant jurisdiction. The buyer shall not export, re-export or transfer the goods or technical documents to any destination, end user or end use that requires an authorisation which has not been obtained. The seller may suspend performance where compliance with such laws cannot reasonably be assured.
+Each party shall comply with all export control laws and regulations applicable to the goods, software and technology supplied under this Annex. The buyer shall not export, re-export or transfer the goods to any destination, end user or end use for which a licence is required, unless it has first obtained that licence in writing. The buyer shall provide, on request, information reasonably required by the seller to confirm the end use and end user of the goods.
 
 **Article 5 – Assignment**
 
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party. Such consent shall not be unreasonably withheld where the assignment is made to an affiliated company that assumes all obligations in writing. Any purported assignment in breach of this article shall be void.
+Neither party may assign, transfer or otherwise dispose of any of its rights or obligations under this Annex without the prior written consent of the other party, such consent not to be unreasonably withheld. Any purported assignment in breach of this Article shall be void. Nothing in this Article prevents the seller from engaging its affiliated companies to manufacture or supply part of the goods.
 
 **Article 6 – Notices**
 
-All notices under these general terms shall be made in writing in English and delivered by hand, by registered post or by electronic mail to the address of the receiving party stated in the contract. A notice is deemed received on the day of delivery, provided that electronic notices are confirmed by a copy sent by registered post where required. Each party shall promptly notify the other of any change of its address for notices.
+Any notice under this Annex shall be made in writing and shall be delivered by hand, by registered post or by electronic mail to the address of the receiving party stated in the offer or in a later written notification. A notice is deemed received when delivered to that address during ordinary business hours on a working day. Each party shall promptly notify the other of any change to its address for notices.
 
 **Article 7 – Severability**
 
-If any provision of these general terms is found to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the invalid provision with a valid provision that most closely reflects the economic purpose of the original provision. The invalidity of one provision shall not affect the validity of the contract as a whole.
+If any provision of this Annex is found to be invalid, illegal or unenforceable, that provision shall be deemed modified to the minimum extent necessary to make it valid and enforceable or, if such modification is not possible, severed from this Annex. The validity and enforceability of the remaining provisions shall not be affected. The parties shall then endeavour in good faith to agree a valid replacement provision reflecting the original intent.
 
 **Article 8 – Data protection**
 
-Each party shall process personal data received in connection with the contract in compliance with applicable data protection legislation, including the Turkish Personal Data Protection Law No. 6698 and, where applicable, Regulation (EU) 2016/679. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access. The parties shall cooperate in responding to requests from data subjects and supervisory authorities.
+Each party shall comply with applicable data protection laws in relation to personal data processed under this Annex. Each party shall process personal data only for the purposes of performing this Annex and shall implement appropriate technical and organisational measures to protect such data against unauthorised access. The parties shall cooperate in responding to any request from a data subject.
 
-**Article 9 – Contract language**
+**Article 9 – Packaging and delivery**
 
-The contract and these general terms are made in English. Where a translation is provided, the English text shall prevail in case of any inconsistency or doubt regarding interpretation. Technical documents may bear nameplates or labels in additional languages, which shall not affect the interpretation of the contract.
+The goods shall be packed in a manner suitable for transport, using the packing units stated in Annex A. The goods are delivered EXW the seller's works. Delivery dates indicated by the seller are estimates only and do not bind the seller. The buyer acknowledges that such dates are provided for planning purposes only.
 
-**Article 10 – Packaging**
+**Article 10 – Waiver**
 
-The goods shall be packed in the packing units and number of transport pieces stated in Annex A, in a manner intended to protect them during handling. The goods are delivered EXW the seller's works. Delivery dates stated by the seller are estimates only and do not bind the seller. Any packing requirement not stated in the contract shall be agreed in writing.
+No failure by a party to exercise any right under this Annex shall operate as a waiver of that right. A waiver is effective only if given in writing and signed by the party waiving the right. A single or partial exercise of any right shall not preclude any further exercise of that right or of any other right. Any waiver applies only to the specific instance for which it is given.
 
-**Article 11 – Force majeure**
+**Article 11 – Records**
 
-Neither party shall be liable for any failure or delay in performing its obligations to the extent caused by an event beyond its reasonable control, including natural disasters, war, epidemic, governmental action, or industrial disputes not involving its own workforce. The affected party shall notify the other party without undue delay and shall use reasonable efforts to mitigate the effects of the event. Where the event continues for an extended period, either party may terminate the contract by written notice.
+Each party shall keep complete and accurate records of all matters relating to the supply under this Annex for the period required by applicable law. Records shall be kept in a form that allows them to be retrieved and reviewed on reasonable written request. Each party shall permit the other, on reasonable prior notice, to inspect the relevant parts of its records concerning the supply, subject to Article 2.
 
-**Article 12 – Security instruments**
+**Article 12 – Code of conduct**
 
-The seller does not issue on-demand bonds. A letter from the parent company is available instead, on request and in a form agreed in writing between the parties. The parties shall record any such agreement in writing as part of the contract, and no other security instrument shall be implied by these general terms.
+Each party shall conduct its business in accordance with applicable laws and with recognised standards of integrity and fair dealing. Neither party shall offer, give, request or accept any improper advantage in connection with this Annex. Each party shall ensure that its employees and agents act consistently with this Article and shall report to the other party any concern about a breach of it.
 
-**Article 13 – Records**
+**Article 13 – Sanctions**
 
-Each party shall keep complete and accurate records of all communications, orders, technical documents and inspections relating to the contract. Such records shall be kept for as long as required by applicable law and shall be made available to the other party upon reasonable written request, subject to Article 2. Records kept in electronic form are accepted as evidence of the matters they record, provided they are reliable and retrievable.
+Each party shall comply with all economic and trade sanctions applicable to it, including those of the United Nations, the European Union and the United States, to the extent applicable. The buyer shall not supply, sell or make available the goods to any person or entity that is subject to such sanctions. The seller may decline to perform this Annex where performance would breach applicable sanctions.
 
-**Article 14 – Code of conduct**
+**Article 14 – Headings and interpretation**
 
-Each party shall conduct its business in accordance with applicable anti-bribery, anti-corruption and competition laws and shall not offer, give, request or accept any improper advantage in connection with the contract. Each party shall require its employees and subcontractors to observe equivalent standards. Any material breach of this article shall be notified to the other party without undue delay.
+Headings in this Annex are for convenience only and do not affect its interpretation. Words in the singular include the plural and vice versa. References to Articles and Annexes are to those of this Annex unless otherwise stated. In this Annex, references to security instruments are to be read as follows: the seller does not issue on-demand bonds; a letter from the parent company is available instead.
 
 ---
 
-# Annex C - About us
+## Annex C - About us
 
-Ergun Yangın Sistemleri A.Ş. is a Turkish manufacturer of fire detection and gas suppression systems for industrial and infrastructure customers. Since its founding, the company has built its engineering capabilities in detection technology, extinguishing agents and control systems. It was established to meet growing demand for reliable protection of process plants, power installations and sensitive equipment rooms.
+Ergun Yangın Sistemleri A.Ş. was founded with the aim of bringing reliable fire protection to industrial sites. Over the years the company has grown from a small engineering workshop into an established manufacturer of fire detection and gas suppression systems. Its customers include operators in power generation, manufacturing, storage and infrastructure, for whom the company provides both standard and project-specific solutions.
 
-Production takes place at the company's factory complex, which includes assembly halls, a control panel workshop, a nozzle and piping area and a dedicated test facility. Each area works to documented procedures, and finished equipment is checked before it leaves the works. Engineering and project teams are based on the same site, so technical questions can be resolved quickly during manufacture.
+The company's production is carried out at its own factory facilities, where detectors, control panels, cabinets and suppression components are manufactured and assembled. Production areas are organised by product family, so that electronic, mechanical and cabinet work follow separate flows. Dedicated storage and packing areas support the preparation of equipment for dispatch.
 
-The company operates a quality management system certified to internationally recognised standards. Processes are reviewed by independent auditors at regular intervals, and personnel receive training in the relevant product standards. Traceability of components is kept for each project, and the company participates in recognised conformity assessment schemes for its fire detection and suppression products.
-
-Ergun Yangın Sistemleri A.Ş. aims to combine practical experience with careful engineering, so that each system is matched to the risk it protects. The company values long-term relationships with customers, suppliers and public authorities, and continues to invest in its people, its facilities and its technical knowledge.
+Quality is managed through documented internal procedures and regular training of production staff. The company holds certifications relevant to its activities in fire protection and quality management, which are renewed through periodic review by independent bodies. Its engineering team works closely with customers during design, so that each system is matched to the risks of the site it protects.

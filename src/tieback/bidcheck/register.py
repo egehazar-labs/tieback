@@ -24,7 +24,10 @@ SCHEMA = {
                     "op": {"enum": ["replace", "substitute", "delete", "add"]},
                     "clause": {"type": "string", "description": "clause number, for example 4.2"},
                     "title": {"type": "string", "description": "for add: the title of the new clause"},
-                    "text": {"type": "string", "description": "for replace and add: the full new clause text"},
+                    "text": {
+                        "type": "string",
+                        "description": "for replace and add: the full new clause text",
+                    },
                     "find": {"type": "string", "description": "for substitute: the words being replaced"},
                     "put": {"type": "string", "description": "for substitute: the words put in their place"},
                 },
@@ -49,7 +52,9 @@ add: a new clause is introduced.
 def build_register(llm: LLM, tender: str, addenda: list[str], *, model: str = FAST) -> dict[str, Clause]:
     clauses = parse_clauses(tender)
     for n, text in enumerate(addenda, 1):
-        reply = llm.complete(tag="register", model=model, system=SYSTEM, user=PROMPT.format(addendum=text), schema=SCHEMA)
+        reply = llm.complete(
+            tag="register", model=model, system=SYSTEM, user=PROMPT.format(addendum=text), schema=SCHEMA
+        )
         changes = [Change(**{k: v for k, v in c.items() if v is not None}) for c in reply["changes"]]
         apply_changes(clauses, changes, f"Addendum {n}")
     return clauses

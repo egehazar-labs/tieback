@@ -160,104 +160,105 @@ Yours faithfully,
 
 | Parameter | Value |
 |---|---|
-| Equipment type | Air-cooled chiller |
-| Manufacturer | Brennan Thermal Systems |
-| Cooling capacity per chiller | 1,420 kW |
+| Equipment type | Air-cooled liquid chiller |
+| Cooling capacity | 1,420 kW per chiller |
 | Leaving water temperature | 23 °C |
-| Ambient temperature | 45 °C |
+| Design ambient temperature | 45 °C |
 | Refrigerant | R-1234ze |
-| Global warming potential (GWP) of refrigerant | below 10 |
-| Plant controls | BACnet/IP |
+| Global warming potential (GWP) | below 10 |
+| Plant controls | With BACnet/IP |
 | Condenser coil coating | Epoxy-coated |
-| Corrosion class (condenser coils) | C5 |
-| Casing paint colour | RAL 7035 light grey |
-| Overall length | 4,250 mm |
-| Overall width | 2,240 mm |
-| Overall height | 2,380 mm |
-| Operating weight per chiller | 3,150 kg |
-| Transport weight of largest piece | 1,600 kg |
-| Number of transport pieces per chiller | 2 |
-| Packing units per chiller | 1 |
-| Packing method | Stretch film, corner protection, timber base |
-| Cable entry side | Left, as viewed from the front |
-| Nameplate language | English |
-| Drawing format | DWG and PDF |
-| Document language | English |
-| Dimension unit on drawings | mm |
+| Condenser coil corrosion class | C5 |
+| Overall length | 6,850 mm |
+| Overall width | 2,300 mm |
+| Overall height | 2,650 mm |
+| Operating weight | 4,200 kg |
+| Shipping weight | 3,950 kg |
+| Paint colour | RAL 7035 (light grey) |
 | Frame material | Hot-dip galvanised steel |
-| Control panel door | Lockable |
-| Lifting points | 4 |
+| Cable entry side | Left-hand side |
+| Number of lifting points | 4 |
+| Lifting point marking | Yellow painted |
+| Number of transport pieces | 2 |
+| Packing units | 2 timber pallets |
+| Gross weight per transport piece | 1,850 kg |
+| Pallet dimensions | 1,200 × 800 mm |
+| Nameplate material | Stainless steel |
+| Casing finish | Matt |
+| Drawing sheet size | A1 |
+| Drawing scale | 1:50 |
+"
 
 ---
 
 # Annex B - General terms of sale
 
-## Article 1 - Governing law
+## Article 1 – Warranty
 
-These general terms of sale and every contract to which they apply shall be governed by the laws of the country in which the seller has its registered office, excluding its conflict-of-laws rules and the United Nations Convention on Contracts for the International Sale of Goods. Any dispute arising from or in connection with the contract shall be resolved amicably between the parties in the first instance, failing which it shall be submitted to the competent courts of that country.
+This Article governs claims relating to defects in the equipment. Warranty claims are limited to defects notified within 12 months of dispatch from the works. Any notification shall identify the equipment concerned and describe the defect in reasonable detail. The Parties shall deal with notified defects in good faith and in accordance with the other provisions of these General Terms of Sale.
 
-## Article 2 - Confidentiality
+## Article 2 – Payment
 
-Each party shall keep confidential all technical drawings, specifications, commercial information and other non-public material received from the other party under the contract. Such information shall be used solely for the purposes of the contract and shall be disclosed only to employees, agents and subcontractors who need to know it and who are bound by equivalent obligations. This obligation does not apply to information that is or becomes publicly available without breach of these terms, or that a party is required by law to disclose.
+This Article applies to the price of the equipment described in the offer. 40% of the price is payable with the order, without security. The Buyer shall make that payment in the manner notified by the Seller in writing. The Seller shall issue its invoice for the amount payable in accordance with its standard invoicing practice.
 
-## Article 3 - Intellectual property
+## Article 3 – Governing law
 
-All drawings, calculations, software, documentation and other technical material prepared by the seller remain the intellectual property of the seller. The buyer receives a non-exclusive right to use such material solely for the operation, maintenance and repair of the equipment supplied. Without the seller's prior written consent, the buyer shall not copy, modify, disclose or transfer such material to third parties. Nothing in these terms transfers ownership of any patent, trademark or know-how.
+These General Terms of Sale and every contract to which they apply shall be governed by the laws of the country in which the Seller has its registered office, excluding any conflict-of-laws rules that would lead to the application of another law. The Parties shall first seek to settle any dispute arising from the contract amicably through their respective management representatives. Where amicable settlement fails, the courts of that country shall have jurisdiction, unless the Parties agree otherwise in writing.
 
-## Article 4 - Export control
+## Article 4 – Confidentiality
 
-Each party shall comply with all applicable export control, sanctions and customs regulations relating to the goods, technology and documentation supplied under the contract. The buyer shall not re-export the equipment or related technical material to any destination, end user or end use prohibited under such regulations. The seller may suspend fulfilment of its obligations where compliance would require an authorisation that has not yet been granted. Each party shall provide the information reasonably requested by the other for export classification purposes.
+Each Party shall treat as confidential all technical, commercial and financial information received from the other Party in connection with the equipment, and shall use such information solely for the purposes of the contract. Confidential information shall not be disclosed to third parties without the prior written consent of the disclosing Party, save where disclosure is required by law or by a competent authority. This obligation shall continue for a reasonable period after the contract has been fulfilled.
 
-## Article 5 - Assignment
+## Article 5 – Intellectual property
 
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party, which shall not be unreasonably withheld. Any purported assignment in breach of this article is void. Assignment to a company controlled by the assigning party or to its successor in the course of a merger or sale of the relevant business shall not require such consent, provided that the assignee assumes all obligations in writing.
+All drawings, specifications, software and other technical know-how provided by the Seller remain the intellectual property of the Seller or its licensors. The Buyer acquires no rights in such material other than the right to use it for the operation, installation and maintenance of the equipment supplied. Nothing in these General Terms of Sale shall be construed as a transfer of ownership of any patent, trademark, copyright or other industrial property right.
 
-## Article 6 - Notices
+## Article 6 – Export control
 
-All notices under the contract shall be given in writing in the English language. Notices shall be delivered by hand, by registered post or by e-mail to the address of the receiving party stated in the contract or later notified in writing. A notice delivered by hand takes effect upon receipt, a notice sent by registered post takes effect on the third working day after posting, and an e-mail notice takes effect when it is received in readable form.
+The Buyer shall comply with all export control laws and regulations applicable to the equipment, its technology and any related technical information. The Buyer shall not re-export, transfer or make available the equipment to any destination, person or end use for which an export licence is required, unless that licence has first been obtained. The Seller shall provide such classification information as is reasonably available to it to assist the Buyer in meeting its obligations under this Article.
 
-## Article 7 - Severability
+## Article 7 – Sanctions
 
-If any provision of these terms is held invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the affected provision with a valid provision that comes as close as possible to the economic purpose of the original. The failure of either party to enforce any provision shall not constitute a waiver of that provision or of any other right under these terms.
+Neither Party shall be obliged to perform any obligation under the contract where such performance would breach economic or financial sanctions imposed by the United Nations, the European Union, the United Kingdom or the United States of America. Each Party confirms that neither it nor, to its knowledge, any of its owners or controllers is the subject of any such sanctions. Each Party shall promptly inform the other if its status under applicable sanctions changes during the term of the contract.
 
-## Article 8 - Data protection
+## Article 8 – Data protection
 
-Each party shall process personal data received in connection with the contract in accordance with the data protection laws applicable to it. Personal data of the other party's employees, such as names, business contact details and signatures, shall be used only for the administration of the contract. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access and loss, and shall inform the other party without undue delay of any breach affecting it.
+Each Party shall comply with the data protection laws applicable to personal data processed in connection with the contract. Personal data exchanged between the Parties shall be used only for the purposes of the contract, including order administration and technical support, and shall be protected by appropriate technical and organisational measures. Each Party shall notify the other without undue delay if it becomes aware of any unauthorised access to such personal data.
 
-## Article 9 - Contract language
+## Article 9 – Packaging
 
-The contract and these general terms are drawn up in the English language. Where any translation is provided, the English text shall prevail in case of discrepancies in interpretation. Technical documents, nameplates and operating instructions shall likewise be issued in English unless otherwise agreed in writing. Headings are inserted for convenience only and shall not affect the interpretation of any provision.
+Equipment shall be packed in a manner suitable for transport and handling, using the packing units and transport pieces stated in Annex A. Each transport piece shall be marked so that it can be identified. Packing materials shall be disposed of in accordance with applicable local regulations, unless the Parties agree otherwise in writing. The lifting points marked on the equipment shall be used for all lifting operations.
 
-## Article 10 - Packaging
+## Article 10 – Notices
 
-Equipment is packed in a manner suitable for transport by road, rail or sea, using protective film, corner protection and timber bases where required by the nature of the goods. Each packing unit is marked with the equipment identification, the number of transport pieces and the handling symbols. The buyer shall dispose of packaging materials in accordance with the environmental regulations applicable at the place of installation.
+Any notice under these General Terms of Sale shall be given in writing and sent to the address of the receiving Party stated in the contract. A notice delivered by hand or sent by registered post shall be deemed received on the day it reaches the address concerned, as shown by the postal or courier record. A notice sent by electronic mail shall be effective only once the receiving Party has confirmed receipt in writing.
 
-## Article 11 - Force majeure
+## Article 11 – Assignment
 
-Neither party shall be liable for any failure or delay in fulfilling its obligations to the extent caused by an event beyond its reasonable control, including natural disasters, war, epidemics, governmental action or general shortages of energy or materials. The affected party shall notify the other party without undue delay, describing the event and its expected duration, and shall use reasonable endeavours to mitigate its effects. The parties shall consult in good faith on the further course of the contract while such event continues.
+Neither Party may assign, transfer or otherwise dispose of any of its rights or obligations under the contract without the prior written consent of the other Party, such consent not to be unreasonably withheld. Notwithstanding the foregoing, the Seller may assign the contract to a company within its group, provided that the assignee assumes in writing all of the Seller's obligations under the contract.
 
-## Article 12 - Records
+## Article 12 – Severability
 
-Each party shall keep complete and accurate records of all documents, correspondence, inspection reports and other information relating to the contract for the period required by applicable law. Such records shall be made available to the other party on reasonable written request, subject to the confidentiality obligations in these terms and to the protection of personal data. Records shall be kept in written or electronic form and shall be readily retrievable.
+If any provision of these General Terms of Sale is found to be invalid or unenforceable, that provision shall be deemed modified to the minimum extent necessary to make it valid and enforceable, and the remaining provisions shall continue in full force and effect. The Parties shall in good faith replace any invalid provision with a valid provision that achieves, as closely as possible, the commercial purpose of the original provision.
 
-## Article 13 - Code of conduct
+## Article 13 – Records
 
-Each party shall conduct its business in accordance with applicable anti-bribery, anti-corruption, competition and labour laws. Neither party shall offer, promise or accept any improper advantage in connection with the contract. Each party shall respect internationally recognised human rights in its own operations and shall require equivalent standards from its subcontractors. Any concern about a breach of this article may be raised with the other party in writing.
+Each Party shall keep complete and accurate records of all matters relating to the contract, including orders, correspondence and the technical information exchanged, for the period required by applicable law. Upon reasonable written request and during normal business hours, a Party shall make such records available for inspection by the other Party, subject to Article 4.
 
-## Article 14 - Warranty and payment conditions
+## Article 14 – Code of conduct
 
-Warranty claims are limited to defects notified within 12 months of dispatch from the works. Claims relating to defects notified after that period are excluded. 40% of the price is payable with the order, without security. These conditions apply in addition to the other provisions of these general terms of sale.
+Each Party shall conduct its business in compliance with applicable anti-bribery and anti-corruption laws and shall not offer, give, request or accept any improper advantage in connection with the contract. Each Party shall expect its employees, agents and subcontractors to observe ethical standards consistent with those set out in this Article, and shall take reasonable steps to ensure that such standards are respected in the performance of the contract.
+"
 
 ---
 
 # Annex C - About us
 
-Brennan Thermal Systems designs and manufactures heat transfer and cooling equipment for industrial and commercial plants. The company was founded by a small team of mechanical engineers who set out to combine robust construction with practical controls that operators can understand and maintain. Over time, the product range grew from simple heat exchangers to complete packaged cooling systems, including air-cooled chillers for process and comfort applications.
+Brennan Thermal Systems designs and manufactures air-cooled liquid chillers and related heat rejection equipment for commercial, industrial and institutional buildings. The company grew from a small workshop serving local heating and refrigeration contractors into an international supplier with customers in several regions. Over the years, its engineering team has built on that practical experience, refining its product ranges to meet changing requirements for efficiency, refrigerant choice and ease of installation.
 
-Today the group operates production facilities in several locations, where machining, welding, assembly and final checks are carried out under documented work instructions. Each factory is organised around clearly defined production lines, with dedicated areas for component preparation, coil manufacture and control panel wiring.
+Production is carried out at manufacturing sites where assembly and final inspection are performed under controlled procedures. Each factory operates with dedicated areas for coil manufacture, frame fabrication, control panel assembly and packing, so that work flows in a clear and traceable sequence.
 
-Brennan Thermal Systems maintains a quality management system based on recognised international standards, and its processes are reviewed regularly by independent auditors. The company also holds certifications relating to environmental management and occupational health and safety, and it applies these principles across all sites.
+Brennan Thermal Systems operates a quality management system certified by an independent third-party body. The company also maintains environmental and occupational health management practices appropriate to its activities, and it reviews these regularly to reflect current industry expectations.
 
-Engineering and customer support teams work alongside production so that each project reflects the requirements of the application. Documentation and operating manuals are prepared to internal standards.
-
-The company continues to focus on energy-efficient design, responsible use of refrigerants and long-term relationships with its customers.
+Customers are supported by a team of application engineers, project coordinators and service specialists who work closely with them from the initial enquiry through to commissioning and beyond.
+"

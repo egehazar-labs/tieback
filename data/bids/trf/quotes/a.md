@@ -151,108 +151,107 @@ Yours faithfully,
 
 ---
 
-## Annex A - Technical data sheet
+# Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Voltage ratio | 154/33 kV |
-| Monitoring | Online dissolved gas analysis, nine gases, on each transformer |
+| Product type | Oil-immersed power transformer |
+| Tank material | Painted carbon steel plate |
+| Paint colour | RAL 7035 (light grey) |
+| Overall length | 6,200 mm |
+| Overall width | 4,100 mm |
+| Overall height | 5,350 mm |
+| Roll-in footprint | 4,800 mm × 3,200 mm |
+| Total transformer mass | 48,500 kg |
+| Tank and cover mass | 9,800 kg |
+| Core and winding mass | 21,600 kg |
+| Insulating oil mass | 12,300 kg |
+| Cable entry side | Left side, viewed from HV side |
+| Number of transport pieces | 3 |
+| Heaviest transport piece | 26,400 kg |
+| Lifting points | 4 lifting lugs on tank cover |
+| Jacking points | 4 jacking pads on tank base |
+| Packing units | 1 unit per transport piece |
+| Packing method | Sealed packing on timber skid |
+| Drawing sheet size | A1 |
+| Roller system | Bi-directional wheels, 1,435 mm track gauge |
+| Nameplate material | Stainless steel |
+| Earthing terminals | 2 × M12 on tank base |
+| Online dissolved gas analysis | Nine gases, on each transformer |
 | Load loss at rated power | 325 kW per transformer |
 | On-load tap changer | Vacuum on-load tap changer, range ±10% |
-| Impedance | Impedance 12.5%, tolerance ±7.5% |
+| Impedance | 12.5%, tolerance ±7.5% |
 | Bushings | Dry-type bushings with composite insulators |
 | Seismic design | Designed for 0.4 g horizontal ground acceleration |
-| Overall length (approx.) | 6,400 mm |
-| Overall width (approx.) | 3,200 mm |
-| Overall height (approx.) | 4,100 mm |
-| Total mass (approx.) | 38,000 kg |
-| Heaviest transport piece (approx.) | 21,500 kg |
-| Accessories crate (approx. mass) | 320 kg |
-| Accessories crate (count) | 1 per transformer |
-| Number of transport pieces | 3 per transformer |
-| Packing units | 1 unit per transformer |
-| Pallet type | Wooden pallets |
-| Packing list | Attached to each transport piece |
-| Paint colour | RAL 7032 (pebble grey) |
-| Cable entry side | Left, viewed from the LV side |
-| Cable box cover colour | Same as paint colour |
-| Nameplate language | English |
-| Nameplate material | Stainless steel |
-| Drawing format | PDF and DWG, A3 sheets |
-| Drawing numbering | Ostrava Trafo standard |
-| Document language | English |
-| Units of measurement | SI units |
-| Data sheet revision | Rev. 0 |
-""
 
 ---
 
-## Annex B - General terms of sale
+# Annex B - General terms of sale
 
-### Article 1 – Governing law
+**Article 1 – Governing law**
 
-These General Terms of Sale and every contract concluded under them are governed by the laws of the Czech Republic, without regard to its conflict-of-laws rules. The application of the United Nations Convention on Contracts for the International Sale of Goods is excluded. Any dispute arising out of or in connection with a contract shall be resolved by the courts having jurisdiction at the Seller's registered seat in Ostrava, unless the parties agree otherwise in writing.
+These terms and every contract concluded under them shall be governed by the laws of the Czech Republic, excluding its conflict of law rules. The United Nations Convention on Contracts for the International Sale of Goods shall not apply. Disputes arising from or in connection with a contract shall be submitted to the competent court at the registered seat of the Seller.
 
-### Article 2 – Confidentiality
+**Article 2 – Confidentiality**
 
-Each party shall keep confidential all drawings, specifications, calculations and other information received from the other party in connection with a contract. Such information shall be used only to perform the contract and shall not be disclosed to third parties without the prior written consent of the disclosing party. This obligation does not apply to information that is or becomes publicly available, or that must be disclosed by law or by a competent authority. The obligation continues after the contract has ended.
+Each party shall keep confidential all information received from the other party in connection with a contract. Such information shall be used solely for the purpose of performing the contract and shall not be disclosed to third parties without prior written consent. This obligation does not apply to information that is or becomes publicly available through no fault of the receiving party, or that must be disclosed by law. The obligation shall survive termination of the contract for five years.
 
-### Article 3 – Intellectual property
+**Article 3 – Intellectual property**
 
-All drawings, calculations, software, documentation and other technical materials prepared by the Seller remain the intellectual property of the Seller. The Buyer receives a non-exclusive right to use such materials solely for the operation, maintenance and inspection of the equipment supplied under the contract. The Buyer shall not copy, modify or transfer such materials to third parties without the Seller's prior written consent. Nothing in these terms transfers ownership of any patent, trademark or know-how of the Seller.
+All drawings, specifications, software and other intellectual property created by the Seller in connection with a contract remain the exclusive property of the Seller. The Buyer receives no rights of ownership in such material and may use it solely for the installation, operation and maintenance of the supplied equipment. Nothing in a contract shall be construed as a transfer of any patent, trademark, design or know-how. The Buyer shall not copy, modify or disclose such material to third parties without the Seller's prior written consent.
 
-### Article 4 – Export control
+**Article 4 – Export control**
 
-Each party shall comply with all export control and sanctions laws applicable to the goods, technology and documentation supplied under a contract. The Buyer shall not export, re-export or transfer the goods to any destination, end user or end use that requires an authorisation which has not been obtained. The Seller may suspend performance of a contract where an authorisation is required and has not been granted, and the parties shall cooperate in providing the information required by competent authorities.
+The Buyer shall comply with all applicable export control regulations, including those of the Czech Republic and the European Union, in respect of the supplied equipment, technology and technical data. The Buyer shall not export, re-export or transfer any goods, software or technology to any destination, end user or end use that requires an authorisation, without first obtaining such authorisation. The Buyer shall provide the Seller with information on the final destination and end use upon request.
 
-### Article 5 – Assignment
+**Article 5 – Assignment**
 
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under a contract without the prior written consent of the other party. Consent shall not be unreasonably withheld where the assignment is made to a successor of the whole of the assigning party's business to which the contract relates. Any purported assignment in breach of this Article is void. Nothing in this Article prevents the Seller from engaging subcontractors, provided that the Seller remains responsible for their performance.
+Neither party may assign, transfer or otherwise dispose of its rights or obligations under a contract, in whole or in part, without the prior written consent of the other party. Such consent shall not be unreasonably withheld where the assignment is made to a successor of the whole of the relevant business. Any purported assignment made in breach of this article shall be null and void. This article shall apply to every contract and to any amendment thereto.
 
-### Article 6 – Notices
+**Article 6 – Notices**
 
-Notices under these terms and any contract shall be in writing in English and shall be served by hand, by registered post or by e-mail to the address of the receiving party stated in the contract. A notice takes effect when it is received at that address, or on the next business day if it is received after normal business hours. Each party may change its notice address by giving notice to the other party.
+Any notice under a contract shall be given in writing and shall be delivered by hand, by registered post or by electronic mail to the address stated in the contract. A notice shall be deemed received on the day of delivery, or, if sent by electronic mail, on the next business day after transmission. Either party may change its address for notices by giving written notice to the other party.
 
-### Article 7 – Severability
+**Article 7 – Severability**
 
-If any provision of these terms or of a contract is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the invalid or unenforceable provision with a valid provision that comes as close as possible to the economic and legal purpose of the original provision. The failure of either party to enforce any provision shall not constitute a waiver of that provision or of the right to enforce it later.
+If any provision of these terms or of a contract is held to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the invalid provision with a valid provision that comes as close as possible to the economic purpose of the original provision. The invalidity of one provision shall not affect the validity of the other provisions of the contract, unless the contract cannot reasonably be performed without the invalid provision.
 
-### Article 8 – Data protection
+**Article 8 – Data protection**
 
-Each party shall comply with applicable data protection laws, including Regulation (EU) 2016/679 (GDPR), when processing personal data in connection with a contract. Personal data shall be processed only for the purposes of concluding and performing the contract, and each party shall apply appropriate technical and organisational measures to protect it. Where one party processes personal data on behalf of the other, the parties shall conclude a separate data processing agreement before such processing begins.
+Each party shall comply with Regulation (EU) 2016/679 (GDPR) and other applicable data protection legislation when processing personal data in connection with a contract. Personal data shall be processed only for the purpose of concluding and performing the contract, and shall be kept no longer than necessary for that purpose. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure. Each party shall promptly inform the other of any personal data breach affecting such data.
 
-### Article 9 – Contract language
+**Article 9 – Packaging**
 
-These terms are drawn up in English. Where a translation of these terms or of any contract is provided, the English version shall prevail in the event of any inconsistency or discrepancy. All correspondence, drawings, test reports and operating manuals exchanged under a contract shall be in English unless the parties agree otherwise in writing. Headings are included for convenience only and do not affect the interpretation of any provision.
+Equipment shall be packed in a manner that protects it against moisture, mechanical impact and contamination during transport and handling. Each transport piece shall be clearly marked with its consignment number, gross mass and lifting points. Packing materials shall be selected with regard to environmental requirements. Packing shall be carried out in accordance with the packing instructions stated in the contract.
 
-### Article 10 – Packaging
+**Article 10 – Waiver**
 
-The Seller shall pack the goods in a manner that is suitable for transport and protects them against the usual risks of handling and weather during transport. Packing units, pallets and transport pieces shall be marked with the contract reference and the item number shown in the contract documents. Special handling instructions shall be shown on the packing list. Packing materials shall be disposed of in accordance with applicable environmental law.
+No failure or delay by a party in exercising any right under a contract shall operate as a waiver of that right. A waiver of any breach shall be effective only if given in writing and signed by the waiving party. A waiver of one breach shall not be deemed a waiver of any subsequent breach of the same or any other provision. The rights and remedies provided in these terms are cumulative and do not exclude any rights or remedies provided by law.
 
-### Article 11 – Force majeure
+**Article 11 – Records**
 
-A party is not in breach of its obligations to the extent that failure or delay in performance results from an event of force majeure beyond its reasonable control, including natural disasters, war, epidemics, governmental action and general shortages of transport. The affected party shall notify the other party without undue delay and use reasonable endeavours to limit its effects. Obligations are suspended for the duration of the event, and the parties shall consult in good faith on the consequences for the contract.
+Each party shall keep complete and accurate records relating to each contract for the period required by applicable law. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. Each party shall be entitled, on reasonable prior notice, to inspect the records of the other party that relate to the performance of a contract. Records shall be kept in a form that allows them to be readily retrieved.
 
-### Article 12 – Records
+**Article 12 – Code of conduct**
 
-Each party shall keep complete and accurate records of all documents, communications and approvals relating to a contract, including drawings, test records and inspection reports, in an orderly form. Records shall be retained for as long as required by applicable law and in any event for a reasonable period after the contract has ended. Each party may inspect the other party's relevant records on reasonable prior notice, during normal business hours, and only to verify compliance with the contract.
+Each party shall conduct its business in compliance with applicable law and with recognised standards of business integrity. Neither party shall offer, give, request or accept any bribe or other improper advantage in connection with a contract. Each party shall maintain internal procedures designed to prevent corruption, fraud and conflicts of interest, and shall require the same of its subcontractors. Each party shall report to the other any breach of this article that comes to its attention.
 
-### Article 13 – Code of conduct
+**Article 13 – Sanctions**
 
-Each party shall conduct its business honestly, lawfully and with integrity, and shall not offer, promise, give, request or accept any improper advantage in connection with a contract. Each party shall comply with applicable anti-corruption, anti-bribery and competition laws, and shall require its own personnel and subcontractors to do the same. A party that becomes aware of a breach of this Article shall inform the other party promptly in writing.
+Each party represents that neither it nor, to its knowledge, any of its owners or directors is a person or entity subject to sanctions imposed by the European Union, the United Nations or the United States of America. Each party shall comply with all applicable sanctions and shall not perform any obligation under a contract where such performance would breach sanctions. Either party may suspend performance where performance becomes unlawful under applicable sanctions.
 
-### Article 14 – Price basis
+**Article 14 – Headings and interpretation**
 
-This Article applies to each contract concluded under these General Terms. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. The provisions of this Article are to be read together with the other provisions of that contract, including the records requirements set out in Article 12.
+Headings in these terms are for convenience only and shall not affect their interpretation. Words in the singular include the plural and vice versa. The words including and in particular shall be construed without limitation. References to a statute include that statute as amended or re-enacted from time to time. In case of conflict between these terms and a contract, the contract shall prevail.
 
 ---
 
-## Annex C - About us
+# Annex C - About us
 
-Ostrava Trafo a.s. is a Czech manufacturer of power transformers for transmission and distribution networks. The company grew from a small workshop serving regional utilities into an established supplier of medium and high-voltage transformers for customers in Central Europe and beyond. Over the years it has built on its engineering experience, extending its product range and its testing capability while keeping close links with the utilities and industrial customers it serves.
+Ostrava Trafo a.s. is a Czech manufacturer of power and distribution transformers, based in the Moravian-Silesian region. The company traces its origins to a small workshop that repaired transformers for regional utilities and industrial plants. Over the following decades it grew into an independent manufacturer of transformers for high-voltage transmission and substation networks.
 
-Production takes place at the company's manufacturing site in the Ostrava area, where transformer tanks, core and winding assembly, drying and oil processing, and final testing are carried out in separate, controlled workshops. Each stage is planned so that the transformer can be followed from raw materials through to the finished unit.
+Today the company operates two production sites in Ostrava. The main factory houses core and winding workshops, tank fabrication, and a dedicated assembly hall with overhead cranes for heavy units. The second site is used for component manufacturing and finishing. Both factories are organised around clearly defined process steps, so that each transformer passes through the same controlled sequence of operations.
 
-The company operates a quality management system certified by an independent body in line with recognised international standards. Environmental and occupational health practices are also managed under certified systems. Employees receive regular training, and internal audits are carried out at planned intervals to confirm that procedures are followed and improved where needed.
+Quality management is central to how the company works. Its management system is certified in accordance with recognised international standards, and its environmental and occupational safety systems are maintained under independent audit. Engineering staff take part in regular training so that design practice keeps pace with developments in grid technology and insulation materials.
 
-Ostrava Trafo values long-term relationships with its customers and continues to invest in people, equipment and testing facilities so that it can respond to changing grid requirements.
+Ostrava Trafo a.s. works with utilities, engineering contractors and industrial customers across Central and Eastern Europe. Its long-term aim is to remain a dependable partner for customers who need well-engineered transformers and a clear, consistent way of working from first enquiry onwards.

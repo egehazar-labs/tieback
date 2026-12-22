@@ -129,108 +129,107 @@ Yours faithfully,
 
 ---
 
-## Annex A - Technical data sheet
+# Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Installation scope | Structured cabling and fibre backbone |
-| Copper cable category | Category 6A, shielded |
-| Indoor cable reaction to fire | Euroclass Dca-s2,d2,a1 |
-| Backbone fibre | OS2 single-mode, 864 fibres per route |
-| Trunk assembly | factory pre-terminated trunks with MPO-16 connectors |
-| Cabinet height and static load | 52U cabinets, 1,800 kg static load |
-| Cabinet lock type | electronic cabinet locks connected to access control |
-| Cabinet external width | 600 mm |
-| Cabinet external depth | 1,000 mm |
-| Cabinet weight, empty | 96 kg |
+| Product line | Structured cabling and fibre backbone |
+| Cabinet type | Floor-standing server cabinet |
+| Cabinet capacity | 52U |
+| Cabinet static load | 1,800 kg |
+| Cabinet width | 800 mm |
+| Cabinet depth | 1,000 mm |
+| Cabinet net weight | 118 kg |
+| Cabinet gross weight | 146 kg |
 | Cabinet paint colour | RAL 7035 light grey |
+| Cabinet finish | Powder-coated steel |
 | Cabinet cable entry side | Top and bottom |
-| Cabinet base | Plinth with levelling feet |
-| Front door type | Perforated steel door |
-| Removable gland plates | 2 on top, 2 on bottom |
-| Cabinet packing units | 1 cabinet per pallet |
-| Cabinet gross packed weight | 118 kg |
-| Number of transport pieces per cabinet | 1 |
-| Pallet size | 1,200 x 800 mm |
-| Patch panel mounting | 19-inch rack |
-| Patch panel height | 1U |
-| Patch panel weight | 2.4 kg |
+| Cabinet front door | Glazed, hinged left |
+| Cabinet side panels | Removable, two per cabinet |
+| Mounting rail width | 19 inch |
+| Lifting points | 4 per cabinet |
+| Cabinets per pallet | 1 |
+| Number of transport pieces per cabinet | 2 |
+| Packing material | Wooden pallet with stretch film |
+| Indoor cable fire classification | Euroclass Dca-s2,d2,a1 |
+| Fibre type | OS2 single-mode |
+| Fibres per route | 864 fibres per route |
+| Trunk termination | Factory pre-terminated trunks with MPO-16 connectors |
 | Trunk jacket colour | Yellow |
-| Trunk cable drum flange diameter | 600 mm |
-| Trunk packing unit | 1 drum per trunk |
-| Nameplate language | English and Turkish |
-| Drawing format | DWG and PDF |
+| Trunk packing unit | 1 trunk per box |
+| Copper cable category | Category 6A, shielded |
+| Cabinet lock | Electronic cabinet locks connected to access control |
+| Cable packing unit | 305 m box |
+| Drawing sheet size | A3 |
 
 ---
 
-## Annex B - General terms of sale
+# Annex B - General terms of sale
 
 **Article 1 – Governing law**
 
-These terms of sale and every contract concluded under them are governed by the laws of the Republic of Turkey. The application of conflict-of-laws rules that would lead to the law of another country is expressly excluded. The United Nations Convention on Contracts for the International Sale of Goods shall not apply. Where these terms are silent on a matter, the mandatory provisions of the applicable law shall prevail over any contrary clause agreed between the parties.
+These general terms of sale and every contract formed under them shall be governed by the laws of the Republic of Türkiye, without regard to its conflict of laws principles. The parties irrevocably agree that the courts of Istanbul shall have exclusive jurisdiction over any dispute arising out of or in connection with these terms or the contract to which they apply. Nothing in this article shall prevent a party from seeking urgent interim relief before any competent court.
 
 **Article 2 – Confidentiality**
 
-Each party shall keep confidential all technical, commercial and operational information received from the other party in connection with the contract. Such information shall be used solely for the purpose of performing the contract and shall not be disclosed to third parties without prior written consent. This obligation does not apply to information that is or becomes publicly available without breach, or that must be disclosed by law or by order of a competent authority. These obligations survive the contract.
+Each party shall keep confidential all non-public information received from the other party in connection with these terms, including drawings and specifications. Such information shall be used solely to perform the contract and shall not be disclosed to any third party without prior written consent. This obligation does not apply to information that is publicly available through no fault of the receiving party or that must be disclosed by law. These obligations survive the end of any contract.
 
 **Article 3 – Intellectual property**
 
-All drawings, specifications, software, documentation and other materials provided by the supplier remain the intellectual property of the supplier or its licensors. The buyer acquires no ownership rights in such materials by reason of their supply. The buyer may use them solely for the purposes of the contract and may not copy, modify or pass them on to third parties without prior written consent. Nothing in these terms transfers any patent, trademark, design right or know-how to the buyer.
+All drawings, designs, software and other intellectual property created by the seller in connection with these terms remain the seller's exclusive property. Nothing in these terms transfers any intellectual property right to the buyer, other than a non-exclusive right to use supplied items for their intended purpose. The buyer shall not copy, modify or reverse engineer any such material without the seller's prior written consent.
 
 **Article 4 – Export control**
 
-The buyer shall comply with all applicable export control and sanctions regulations relevant to the goods supplied. The buyer shall not export, re-export or transfer the goods to any destination, end user or end use that requires a licence or is prohibited under such regulations without first obtaining the necessary authorisation. The supplier may suspend performance where a required licence has not been granted. Each party shall provide the documents reasonably requested to verify compliance.
+Each party shall comply with applicable export control laws in relation to goods, software and technology supplied under these terms. The buyer shall not export, re-export or transfer any goods or technology without any licence or authorisation that the applicable law requires. The buyer shall provide end-use and end-user information reasonably requested by the seller.
 
 **Article 5 – Assignment**
 
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party. Consent shall not be unreasonably withheld where the assignment is made to a successor of the whole or substantially the whole of the assigning party's business. Any purported assignment made in breach of this article shall be void.
+Neither party may assign, transfer or otherwise dispose of any of its rights or obligations under these terms without the prior written consent of the other party. Consent shall not be unreasonably withheld for an assignment to a successor of substantially all of the assigning party's business. Any purported assignment in breach of this article shall be void. These terms shall bind and benefit the parties and their respective permitted successors and assigns.
 
 **Article 6 – Notices**
 
-Any notice under the contract shall be in writing and delivered by hand, by registered post or by e-mail to the address stated in the contract. A notice is effective on receipt at the recipient's address. Either party may change its notice address by giving written notice to the other party. Informal communications, including telephone calls and instant messages, do not constitute notice under these terms.
+Notices under these terms shall be in writing and delivered by hand, registered post or email to the address stated in the applicable contract. A notice is received when delivered to the correct address or, for email, when sent without an error message being returned. Either party may change its notice details by written notice to the other.
 
 **Article 7 – Severability**
 
-If any provision of these terms or of the contract is held to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the affected provision with a valid provision that comes as close as possible to the economic purpose of the original. The invalidity of one provision shall not, by itself, affect the validity of the contract as a whole.
+If any provision of these terms is found to be invalid, illegal or unenforceable by a competent court, that provision shall be deemed modified to the minimum extent necessary to make it valid and enforceable. The remaining provisions of these terms shall continue in full force and effect and shall not be affected by such finding. The parties shall in good faith replace any such provision with a valid one closest to its commercial purpose.
 
 **Article 8 – Data protection**
 
-Each party shall comply with the personal data protection legislation applicable to it, including the Law on the Protection of Personal Data No. 6698 of the Republic of Turkey. Where the supplier processes personal data on behalf of the buyer, the parties shall conclude a separate data processing agreement setting out the subject matter, duration and purpose of processing. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure.
+Each party shall process personal data received under these terms only for the purpose of performing the contract and in compliance with applicable data protection legislation. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure. Where personal data is processed on behalf of the other party, any additional written arrangement required by law shall be concluded.
 
-**Article 9 – Contract language**
+**Article 9 – Packaging**
 
-The contract and these terms are made in English. Where a translation is provided, the English text shall prevail in the event of any inconsistency or discrepancy. Technical documents, nameplates and drawings may be issued in the languages stated in the relevant annex, and such versions are binding only to the extent they match the English text. Correspondence between the parties may be conducted in English or Turkish.
+Goods shall be packed in a manner suitable for their nature and transport, protecting them against the usual risks of handling and weather. Each pallet, box or crate shall be marked with its contents, net and gross weight and the lifting points where applicable. The seller may use recyclable packing materials, and the packing shall comply with applicable environmental requirements for packaging.
 
-**Article 10 – Packaging**
+**Article 10 – Waiver**
 
-Goods shall be packed in a manner that protects them against the usual risks of handling and transport. Packaging shall be marked with the contract reference, the item description and the number of the package within the consignment. Cabinets, patch panels and trunk cables shall be packed in the packing units stated in Annex A. Packaging materials shall be handled in accordance with applicable environmental regulations.
+No failure or delay by a party in exercising any right or remedy under these terms shall operate as a waiver of that right or remedy. A single or partial exercise of any right or remedy shall not preclude any further exercise of it or of any other right. A waiver is effective only if it is given in writing and expressly refers to the right being waived. Waivers apply only to the specific instance for which they are given.
 
-**Article 11 – Force majeure**
+**Article 11 – Records**
 
-Neither party shall be in breach of the contract to the extent that performance is prevented by an event of force majeure beyond its reasonable control, including natural disasters, war, epidemic and governmental action. The affected party shall notify the other party in writing without undue delay and shall use reasonable efforts to mitigate the effects of the event. Where the event continues for an extended period, either party may terminate the affected part of the contract by written notice.
+Each party shall keep complete and accurate records of its activities under these terms for the period required by applicable law. Records relating to orders, dispatch and correspondence shall be kept in a form that allows them to be retrieved and reviewed. Each party shall, upon reasonable prior notice, allow the other party or its authorised representatives to inspect the relevant records during normal business hours, subject to confidentiality.
 
-**Article 12 – Records**
+**Article 12 – Code of conduct**
 
-Each party shall keep complete and accurate records of the contract, its amendments and the communications relating to its performance. Records shall be kept in a form that allows them to be retrieved and reviewed for the periods required by applicable law. On reasonable written request, a party shall make the relevant records available to the other party for inspection, subject to the confidentiality obligations in these terms.
+Each party shall conduct its business in accordance with applicable anti-corruption, labour and environmental laws and shall not offer or accept any improper advantage. Each party shall require its own personnel and subcontractors to respect equivalent standards of professional conduct. Concerns about a breach of this article shall be reported promptly to the other party in good faith, without detriment to the reporting person.
 
-**Article 13 – Code of conduct**
+**Article 13 – Sanctions**
 
-Each party shall conduct its business with integrity and in compliance with applicable anti-corruption, anti-bribery, labour and environmental laws. Neither party shall offer, give, request or accept any improper advantage in connection with the contract. Each party shall ensure that its personnel and subcontractors observe equivalent standards and shall respond promptly to reasonable enquiries about compliance with this article.
+Neither party shall perform any obligation under these terms where doing so would breach sanctions laws applicable to it. Neither party shall knowingly deal with any person subject to such restrictions. A party affected by a sanctions restriction shall notify the other promptly, and the parties shall cooperate in good faith to identify a lawful alternative.
 
-**Article 14 – Prices**
+**Article 14 – Headings and interpretation**
 
-This article forms part of the general terms of sale and shall be read together with the contract and its annexes. Under these terms, prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. Each party's rights under the contract shall be interpreted in good faith, and the contract and its annexes form a single agreement between the parties.
+Headings in these terms are for convenience only and do not affect their interpretation. Words in the singular include the plural, and the word including is not limiting. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch, and each price stated in an offer shall be read accordingly. References to articles are to the articles of these general terms of sale.
 
 ---
 
-## Annex C - About us
+# Annex C - About us
 
-Yıldız Altyapı Çözümleri A.Ş. is a Turkish company that designs and supplies infrastructure solutions for commercial, public and industrial buildings. Over the years the company has built its reputation on careful engineering, dependable materials and close cooperation with its customers from early planning through to completion.
+Yıldız Altyapı Çözümleri A.Ş. is a supplier of structured cabling and fibre backbone systems for commercial, industrial and public-sector buildings. The company was founded with a focus on the design and manufacture of passive network infrastructure and has grown steadily since its establishment, building long-standing relationships with installers, consultants and system integrators.
 
-The company began as a small team of installation specialists and has grown steadily into an organisation with its own engineering department, project management office and logistics operation. Its work spans structured cabling, fibre backbone networks, cable management and the related hardware that supports modern buildings.
+Our production is carried out at our own manufacturing facilities, where cabling, cabinets, patch panels and fibre assemblies are produced under controlled processes. Each facility is organised by product line, with dedicated areas for cable assembly, enclosure fabrication, surface finishing and final packing, so that materials can be traced from receipt to dispatch.
 
-Production is carried out at the company's own factories in Turkey, where cabinets, cable assemblies and pre-terminated fibre trunks are manufactured under controlled procedures. Each site works to documented process instructions, and finished products are inspected before they leave the factory.
+We maintain a management system certified to internationally recognised quality and environmental benchmarks, and our processes are reviewed regularly by independent auditors. Our commitment to responsible manufacturing extends to supplier selection, waste reduction and the careful use of materials.
 
-Quality, environmental and occupational health and safety management systems are operated in line with recognised international standards, and the company's processes are reviewed by independent certification bodies at regular intervals. These certifications reflect the company's commitment to consistent, traceable manufacturing.
-
-Customers value the company's transparent approach and its willingness to explain technical choices clearly. The company's aim is to remain a trusted partner for network infrastructure projects of every size.
+Our aim is to offer clear, dependable products and a straightforward working relationship, whatever the size of the project. We continue to invest in our factories and in the processes that support them, so that our customers can rely on consistent manufacturing from one project to the next.

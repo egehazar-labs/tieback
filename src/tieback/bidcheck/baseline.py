@@ -8,14 +8,25 @@ from __future__ import annotations
 
 from tieback.core.llm import LLM
 
-from .check import STATES
+STATES = ("met", "shortfall", "excluded", "option", "silent")
 
 CHAT_SYSTEM = "You are a helpful assistant for a procurement team."
 CHAT_SCHEMA = {
     "type": "object",
-    "properties": {"issues": {"type": "array", "items": {"type": "object", "properties": {
-        "clause": {"type": "string", "description": "clause number"}, "issue": {"type": "string"}, "passage": {"type": "string"}},
-        "required": ["clause", "issue"]}}},
+    "properties": {
+        "issues": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "clause": {"type": "string", "description": "clause number"},
+                    "issue": {"type": "string"},
+                    "passage": {"type": "string"},
+                },
+                "required": ["clause", "issue"],
+            },
+        }
+    },
     "required": ["issues"],
 }
 CHAT_PROMPT = """Here are our tender documents and a supplier's quote. List everything in the tender that the quote does not meet or does not cover, with the clause number.
@@ -28,11 +39,24 @@ SINGLE_SYSTEM = (
 )
 SINGLE_SCHEMA = {
     "type": "object",
-    "properties": {"rows": {"type": "array", "items": {"type": "object", "properties": {
-        "clause": {"type": "string"}, "verdict": {"enum": list(STATES)},
-        "passage": {"type": "string", "description": "copied word for word from the quote; empty when silent"},
-        "reason": {"type": "string", "description": "one short sentence"}},
-        "required": ["clause", "verdict", "passage", "reason"]}}},
+    "properties": {
+        "rows": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "clause": {"type": "string"},
+                    "verdict": {"enum": list(STATES)},
+                    "passage": {
+                        "type": "string",
+                        "description": "copied word for word from the quote; empty when silent",
+                    },
+                    "reason": {"type": "string", "description": "one short sentence"},
+                },
+                "required": ["clause", "verdict", "passage", "reason"],
+            },
+        }
+    },
     "required": ["rows"],
 }
 SINGLE_PROMPT = """Check the supplier's quote against the tender as revised by its addenda.
@@ -54,17 +78,30 @@ The quote may contradict itself: a data sheet or the terms of sale can take back
 
 def documents(tender: str, addenda: list[str], quote: str) -> str:
     parts = [f"<tender>\n{tender}\n</tender>"]
-    parts += [f"<addendum number=\"{i}\">\n{a}\n</addendum>" for i, a in enumerate(addenda, 1)]
+    parts += [f'<addendum number="{i}">\n{a}\n</addendum>' for i, a in enumerate(addenda, 1)]
     return "\n\n".join(parts + [f"<quote>\n{quote}\n</quote>"])
 
 
 def chat(llm: LLM, model: str, tender: str, addenda: list[str], quote: str) -> dict[str, dict]:
-    reply = llm.complete(tag="chat", model=model, system=CHAT_SYSTEM,
-                         user=CHAT_PROMPT.format(documents=documents(tender, addenda, quote)), schema=CHAT_SCHEMA)
-    return {i["clause"].replace("Clause", "").strip(): {"verdict": "gap", "passage": i.get("passage", "")} for i in reply["issues"]}
+    reply = llm.complete(
+        tag="chat",
+        model=model,
+        system=CHAT_SYSTEM,
+        user=CHAT_PROMPT.format(documents=documents(tender, addenda, quote)),
+        schema=CHAT_SCHEMA,
+    )
+    return {
+        i["clause"].replace("Clause", "").strip(): {"verdict": "gap", "passage": i.get("passage", "")}
+        for i in reply["issues"]
+    }
 
 
 def single(llm: LLM, model: str, tender: str, addenda: list[str], quote: str) -> dict[str, dict]:
-    reply = llm.complete(tag="single", model=model, system=SINGLE_SYSTEM,
-                         user=SINGLE_PROMPT.format(documents=documents(tender, addenda, quote)), schema=SINGLE_SCHEMA)
+    reply = llm.complete(
+        tag="single",
+        model=model,
+        system=SINGLE_SYSTEM,
+        user=SINGLE_PROMPT.format(documents=documents(tender, addenda, quote)),
+        schema=SINGLE_SCHEMA,
+    )
     return {r["clause"].strip("[] "): r for r in reply["rows"]}

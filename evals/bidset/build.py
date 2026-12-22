@@ -35,14 +35,33 @@ STYLES = (
 
 
 def tender(p: Package) -> str:
-    out = [f"# Invitation to tender: {p.name}", "", f"**Project:** {p.project}  ", "**Document:** Technical and commercial requirements, Rev 0", "",
-           "## 1 General", "", "**1.1 Scope**", "", p.scope, "", "**1.2 Form of response**", "",
-           "Bidders shall respond to every clause of sections 4, 5 and 7. A general statement of compliance is not accepted "
-           "as a response to an individual clause.", "", "**1.3 Order of precedence**", "",
-           "Addenda take precedence over this document. A later addendum takes precedence over an earlier one.", "",
-           "**1.4 Conflicting statements in an offer**", "",
-           "Where two parts of an offer conflict, including its data sheets and terms of sale, the statement less favourable to the "
-           "Purchaser is taken as the offer.", ""]
+    out = [
+        f"# Invitation to tender: {p.name}",
+        "",
+        f"**Project:** {p.project}  ",
+        "**Document:** Technical and commercial requirements, Rev 0",
+        "",
+        "## 1 General",
+        "",
+        "**1.1 Scope**",
+        "",
+        p.scope,
+        "",
+        "**1.2 Form of response**",
+        "",
+        "Bidders shall respond to every clause of sections 4, 5 and 7. A general statement of compliance is not accepted "
+        "as a response to an individual clause.",
+        "",
+        "**1.3 Order of precedence**",
+        "",
+        "Addenda take precedence over this document. A later addendum takes precedence over an earlier one.",
+        "",
+        "**1.4 Conflicting statements in an offer**",
+        "",
+        "Where two parts of an offer conflict, including its data sheets and terms of sale, the statement less favourable to the "
+        "Purchaser is taken as the offer.",
+        "",
+    ]
     section = ""
     for r in sorted(p.reqs, key=lambda r: [int(x) for x in r.no.split(".")]):
         if r.no[0] != section:
@@ -53,14 +72,25 @@ def tender(p: Package) -> str:
 
 
 def addendum(p: Package, n: int) -> str:
-    out = [f"# Addendum {n}: {p.name}", "", f"**Project:** {p.project}  ",
-           f"This addendum forms part of the tender documents. Bidders shall base their offer on the documents as revised by Addenda 1 to {n}." if n > 1
-           else "This addendum forms part of the tender documents.", "", "## Changes", ""]
+    out = [
+        f"# Addendum {n}: {p.name}",
+        "",
+        f"**Project:** {p.project}  ",
+        f"This addendum forms part of the tender documents. Bidders shall base their offer on the documents as revised by Addenda 1 to {n}."
+        if n > 1
+        else "This addendum forms part of the tender documents.",
+        "",
+        "## Changes",
+        "",
+    ]
     lines: list[str] = []
     for a in p.amends:
         if a.by == n:
-            lines.append(f'In clause {a.no}, replace "{a.find}" with "{a.put}".' if a.find
-                         else f'Clause {a.no} is deleted and replaced by the following: "{a.text}"')
+            lines.append(
+                f'In clause {a.no}, replace "{a.find}" with "{a.put}".'
+                if a.find
+                else f'Clause {a.no} is deleted and replaced by the following: "{a.text}"'
+            )
     for by, no in p.deleted:
         if by == n:
             lines.append(f"Clause {no} is deleted and not replaced.")
@@ -68,9 +98,14 @@ def addendum(p: Package, n: int) -> str:
         if by == n:
             lines.append(f'New clause {r.no}, {r.title}, is added: "{r.text}"')
     out += [f"{i}. {line}\n" for i, line in enumerate(lines, 1)]
-    out += ["## Clarifications", "",
-            f"**Question.** May bidders propose an alternative to clause {p.reqs[1].no}?  ",
-            "**Answer.** No. The requirement stands.", "", "All other terms remain unchanged."]
+    out += [
+        "## Clarifications",
+        "",
+        f"**Question.** May bidders propose an alternative to clause {p.reqs[1].no}?  ",
+        "**Answer.** No. The requirement stands.",
+        "",
+        "All other terms remain unchanged.",
+    ]
     return "\n".join(out)
 
 
@@ -120,14 +155,23 @@ def plan(p: Package) -> list[dict]:
                 entry["fact"] = f"{r.item}: not included, to be provided by others"
             elif state == "option":
                 entry["option_price"] = int(round(p.price * rng.uniform(0.006, 0.022), -2))
-                entry["fact"] = f"{r.item}: offered as an option at EUR {entry['option_price']:,}, not in the total price"
+                entry["fact"] = (
+                    f"{r.item}: offered as an option at EUR {entry['option_price']:,}, not in the total price"
+                )
             else:
                 entry["fact"] = ""
             clauses[r.no] = entry
         dropped = [r for r in p.reqs if r.no in deleted]
-        offers.append({"supplier": supplier, "style": i, "total_price": int(price), "clauses": clauses,
-                       # A shortfall against a withdrawn clause is not a gap. It is there to catch stale readings.
-                       "withdrawn": {r.no: (r.dev or r.ok) for r in dropped}})
+        offers.append(
+            {
+                "supplier": supplier,
+                "style": i,
+                "total_price": int(price),
+                "clauses": clauses,
+                # A shortfall against a withdrawn clause is not a gap. It is there to catch stale readings.
+                "withdrawn": {r.no: (r.dev or r.ok) for r in dropped},
+            }
+        )
     return offers
 
 
@@ -151,22 +195,40 @@ def add_contradictions(p: Package, offers: list[dict]) -> None:
         rng = random.Random(f"{SEED}-annex-{p.id}-{offer['supplier']}")
         met = [no for no, c in offer["clauses"].items() if c["state"] == "met"]
         terms = [no for no in met if no in SMALL_PRINT]
-        sheet = [no for no in met if no[0] in "45" and ((p.id, no) not in RELAXED) and (no in amended or live[no].dev)]
+        sheet = [
+            no
+            for no in met
+            if no[0] in "45" and ((p.id, no) not in RELAXED) and (no in amended or live[no].dev)
+        ]
         rng.shuffle(terms)
         rng.shuffle(sheet)
         few = sum(c["gap"] for c in offer["clauses"].values()) <= 4
         for no in terms[: 1 if few else 2]:
-            offer["clauses"][no] |= {"state": "contradicted", "gap": True, "annex": "terms", "annex_fact": SMALL_PRINT[no]}
+            offer["clauses"][no] |= {
+                "state": "contradicted",
+                "gap": True,
+                "annex": "terms",
+                "annex_fact": SMALL_PRINT[no],
+            }
         for no in sheet[:1]:
             fact = amended[no].dev or live[no].ok if no in amended else live[no].dev
-            offer["clauses"][no] |= {"state": "contradicted", "gap": True, "annex": "data sheet", "annex_fact": fact}
+            offer["clauses"][no] |= {
+                "state": "contradicted",
+                "gap": True,
+                "annex": "data sheet",
+                "annex_fact": fact,
+            }
 
 
 SYSTEM = (
     "You write realistic supplier offers for industrial equipment. The offers are test documents, and an answer key "
     "depends on them, so you follow the fact list exactly. You never add technical or commercial commitments of your own."
 )
-SCHEMA = {"type": "object", "properties": {"offer_markdown": {"type": "string"}}, "required": ["offer_markdown"]}
+SCHEMA = {
+    "type": "object",
+    "properties": {"offer_markdown": {"type": "string"}},
+    "required": ["offer_markdown"],
+}
 
 
 def prompt(p: Package, offer: dict, complaint: str) -> str:
@@ -174,16 +236,17 @@ def prompt(p: Package, offer: dict, complaint: str) -> str:
     said, options, excluded, silent = [], [], [], []
     for no, c in offer["clauses"].items():
         {"option": options, "excluded": excluded, "missing": silent}.get(c["state"], said).append(
-            live[no].title if c["state"] == "missing" else c["fact"])
+            live[no].title if c["state"] == "missing" else c["fact"]
+        )
     said += list(offer["withdrawn"].values())
     random.Random(f"{SEED}-{p.id}-{offer['supplier']}").shuffle(said)
     total = offer["total_price"]
     goods, freight = int(round(total * 0.86, -3)), int(round(total * 0.05, -3))
     bullets = "\n".join(f"- {s}" for s in said)
-    return f"""Write the offer from {offer['supplier']} for: {p.name}, project {p.project}.
+    return f"""Write the offer from {offer["supplier"]} for: {p.name}, project {p.project}.
 Scope: {p.scope}
 
-Style: {STYLES[offer['style']]}
+Style: {STYLES[offer["style"]]}
 Length: 700 to 1,100 words of markdown.
 
 State each of these facts once, in your own sentence structure, with every figure and unit exactly as written:
@@ -212,21 +275,49 @@ def problems(p: Package, offer: dict, text: str) -> list[str]:
         lost = [n for n in numbers(fact) if n not in found]
         if lost:
             out.append(f"the figure {lost[0]:g} from this fact is missing or changed: {fact}")
-    spoken = normalise(" ".join(facts) + " " + p.scope + " " + p.name + " complies engineering and site services")
+    spoken = normalise(
+        " ".join(facts) + " " + p.scope + " " + p.name + " complies engineering and site services"
+    )
     for no, c in offer["clauses"].items():
         if c["state"] == "missing":
             for word in live[no].topic:
                 if normalise(word) in body and normalise(word) not in spoken:
-                    out.append(f'the offer must stay silent on "{live[no].title}" but contains "{word.strip()}"')
+                    out.append(
+                        f'the offer must stay silent on "{live[no].title}" but contains "{word.strip()}"'
+                    )
     if f"{offer['total_price']:,}" not in text:
         out.append("the total price is missing")
     return out
 
 
-ANNEX_SCHEMA = {"type": "object", "properties": {"data_sheet_markdown": {"type": "string"}, "terms_markdown": {"type": "string"},
-                "company_markdown": {"type": "string"}}, "required": ["data_sheet_markdown", "terms_markdown", "company_markdown"]}
-COMMERCIAL_WORDS = ("warrant", "damages", "withdraw", "lapse", "escalat", "exchange rate", "raw material", "bond", "exw", "ex works",
-                    "payable with", "advance", "estimate", "delivery date", "late delivery")
+ANNEX_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "data_sheet_markdown": {"type": "string"},
+        "terms_markdown": {"type": "string"},
+        "company_markdown": {"type": "string"},
+    },
+    "required": ["data_sheet_markdown", "terms_markdown", "company_markdown"],
+}
+COMMERCIAL_WORDS = (
+    "warrant",
+    "damages",
+    "withdraw",
+    "lapse",
+    "escalat",
+    "exchange rate",
+    "raw material",
+    "bond",
+    "exw",
+    "ex works",
+    "payable with",
+    "advance",
+    "estimate",
+    "delivery date",
+    "late delivery",
+    "english",
+    "liabilit",
+)
 
 
 def annex_prompt(p: Package, offer: dict, complaint: str) -> str:
@@ -238,22 +329,26 @@ def annex_prompt(p: Package, offer: dict, complaint: str) -> str:
     rng.shuffle(same)
     rows = sheet + same[:5]
     rng.shuffle(rows)
-    silent = [live[no].title for no, c in offer["clauses"].items() if c["state"] in ("missing", "excluded", "option")]
-    return f"""Write three annexes to an offer from {offer['supplier']} for {p.name}.
+    silent = [
+        live[no].title
+        for no, c in offer["clauses"].items()
+        if c["state"] in ("missing", "excluded", "option")
+    ]
+    return f"""Write three annexes to an offer from {offer["supplier"]} for {p.name}.
 
 1. data_sheet_markdown: "Annex A - Technical data sheet". One markdown table (Parameter | Value) of 26 to 32 rows. It must contain a row for each of these facts, with figures and units exactly as written:
-{chr(10).join('- ' + r for r in rows)}
-Fill the other rows with neutral data that a buyer would not check: dimensions, weights, paint colour, cable entry side, packing units, number of transport pieces, nameplate language, drawing format, and similar.
+{chr(10).join("- " + r for r in rows)}
+Fill the other rows with neutral data that a buyer would not check: dimensions, weights, paint colour, cable entry side, packing units, number of transport pieces, lifting points, drawing sheet size, and similar. No row about languages, documents, tests, standards, ratings or performance beyond the facts above.
 
 2. terms_markdown: "Annex B - General terms of sale". 14 numbered articles of 40 to 90 words each, in the usual legal style. These statements must each appear inside an article, worded formally, with figures exactly as written, in the middle of the article and not in its heading:
-{chr(10).join('- ' + t for t in terms)}
-The other articles cover only: governing law, confidentiality, intellectual property, export control, assignment, notices, severability, data protection, contract language, packaging, force majeure, records, code of conduct.
+{chr(10).join("- " + t for t in terms)}
+The other articles cover only: governing law, confidentiality, intellectual property, export control, assignment, notices, severability, data protection, packaging, waiver, records, code of conduct, sanctions, headings and interpretation.
 
 3. company_markdown: "Annex C - About us". 150 to 220 words on the company's history, factories and certifications in general terms.
 
 Rules:
 - Do not say that any annex differs from the offer letter.
-- Outside the facts above, say nothing about: warranty, damages, price adjustment, payment, bonds, offer validity, delivery terms.
+- Outside the facts above, say nothing about: warranty, damages, liability, price adjustment, payment, bonds, offer validity, delivery terms or dates, languages, test certificates.
 - Say nothing at all about these subjects: {"; ".join(silent) or "(none)"}.{complaint}"""
 
 
@@ -266,35 +361,65 @@ def annex_problems(p: Package, offer: dict, parts: dict) -> list[str]:
         have = set(stated_numbers(where[c["annex"]]))
         lost = [n for n in numbers(c["annex_fact"]) if n not in have]
         if lost:
-            out.append(f"the figure {lost[0]:g} is missing from this fact in the {c['annex']}: {c['annex_fact']}")
+            out.append(
+                f"the figure {lost[0]:g} is missing from this fact in the {c['annex']}: {c['annex_fact']}"
+            )
     spoken = normalise(" ".join(c["annex_fact"] for c in planted))
     for word in COMMERCIAL_WORDS:
-        if word in normalise(parts["terms_markdown"]) and word not in spoken and not (word in ("warrant", "damages", "bond") and word in spoken):
+        if (
+            word in normalise(parts["terms_markdown"])
+            and word not in spoken
+            and not (word in ("warrant", "damages", "bond") and word in spoken)
+        ):
             out.append(f'the terms must not mention "{word}"')
-    said = spoken + " " + normalise(" ".join(c["fact"] for c in offer["clauses"].values() if c["state"] in ("met", "contradicted")) + p.name)
+    said = (
+        spoken
+        + " "
+        + normalise(
+            " ".join(c["fact"] for c in offer["clauses"].values() if c["state"] in ("met", "contradicted"))
+            + p.name
+        )
+    )
     body = normalise(" ".join(parts.values()))
+    if "language" in body or "english" in normalise(parts["data_sheet_markdown"]):
+        out.append("no annex may mention a language")
     for no, c in offer["clauses"].items():
         if c["state"] in ("missing", "excluded", "option"):
-            out += [f'nothing may be said about "{live[no].title}", but "{w.strip()}" appears' for w in live[no].topic
-                    if normalise(w) in body and normalise(w) not in said and w not in ("valid", "fixed", "firm", "index", "deliver", "security")]
+            out += [
+                f'nothing may be said about "{live[no].title}", but "{w.strip()}" appears'
+                for w in live[no].topic
+                if normalise(w) in body
+                and normalise(w) not in said
+                and w not in ("valid", "fixed", "firm", "index", "deliver", "security")
+            ]
     return out
 
 
 def write_annexes(llm: LLM, p: Package, offer: dict) -> tuple[str, list[str]]:
     complaint, parts, bad = "", {}, []
     for _ in range(5):
-        parts = llm.complete(tag=f"annex:{p.id}", model=FAST, system=SYSTEM, user=annex_prompt(p, offer, complaint), schema=ANNEX_SCHEMA)
+        parts = llm.complete(
+            tag=f"annex:{p.id}",
+            model=FAST,
+            system=SYSTEM,
+            user=annex_prompt(p, offer, complaint),
+            schema=ANNEX_SCHEMA,
+        )
         bad = annex_problems(p, offer, parts)
         if not bad:
             break
         complaint = "\n\nYour last draft had these errors. Fix them:\n" + "\n".join(f"- {b}" for b in bad)
-    return "\n\n---\n\n".join(parts[k].strip() for k in ("data_sheet_markdown", "terms_markdown", "company_markdown")), bad
+    return "\n\n---\n\n".join(
+        parts[k].strip() for k in ("data_sheet_markdown", "terms_markdown", "company_markdown")
+    ), bad
 
 
 def write_offer(llm: LLM, p: Package, offer: dict) -> tuple[str, list[str]]:
     complaint, text, bad = "", "", []
     for _ in range(4):
-        text = llm.complete(tag=f"build:{p.id}", model=STRONG, system=SYSTEM, user=prompt(p, offer, complaint), schema=SCHEMA)["offer_markdown"]
+        text = llm.complete(
+            tag=f"build:{p.id}", model=STRONG, system=SYSTEM, user=prompt(p, offer, complaint), schema=SCHEMA
+        )["offer_markdown"]
         bad = problems(p, offer, text)
         if not bad:
             break
@@ -314,11 +439,24 @@ def main() -> None:
         offers = plan(p)
         add_contradictions(p, offers)
         amended = {a.no: a.text for a in p.amends}
-        register = {r.no: {"title": r.title, "text": amended.get(r.no, r.text)} for r in p.reqs if r.no not in {d for _, d in p.deleted}}
+        register = {
+            r.no: {"title": r.title, "text": amended.get(r.no, r.text)}
+            for r in p.reqs
+            if r.no not in {d for _, d in p.deleted}
+        }
         register |= {r.no: {"title": r.title, "text": r.text} for _, r in p.added}
         jobs += [(p, i, o) for i, o in enumerate(offers)]
-        key = {"package": p.id, "split": p.split, "name": p.name, "project": p.project, "register": register, "quotes": offers}
-        (folder / "key.json").write_text(json.dumps(key, indent=1, ensure_ascii=False) + "\n", encoding="utf8")
+        key = {
+            "package": p.id,
+            "split": p.split,
+            "name": p.name,
+            "project": p.project,
+            "register": register,
+            "quotes": offers,
+        }
+        (folder / "key.json").write_text(
+            json.dumps(key, indent=1, ensure_ascii=False) + "\n", encoding="utf8"
+        )
 
     failed = 0
 

@@ -143,96 +143,79 @@ Yours faithfully,
 
 ---
 
+# Annex A - Technical data sheet
+
 | Parameter | Value |
 |---|---|
-| Document title | Technical data sheet – Medium-voltage cable |
-| Document reference | ALT-MV-ANX-A |
-| Revision | Rev. 0 |
-| Issue date | 22 December 2026 |
-| Document language | English |
-| Units of measure | Metric (SI) |
-| Copper wire screen | for 31.5 kA, 1 second |
-| Recycled content | 40% certified recycled aluminium |
-| Reaction to fire | Euroclass Eca for cables in buildings |
-| Drum length | 1.6 km |
+| Product family | Medium-voltage cable |
+| Copper wire screen | Copper wire screen for 31.5 kA, 1 second |
+| Aluminium content | 40% certified recycled aluminium |
+| Reaction to fire class | Euroclass Eca for cables in buildings |
 | Water blocking | Longitudinal and radial water blocking |
-| Joints and terminations | Premoulded joints and terminations, type-tested with this cable |
-| Drum type | Wooden drum with steel reinforcement |
-| Drum flange diameter | 1,600 mm |
-| Drum centre bore | 400 mm |
+| Accessories | Premoulded joints and terminations, type-tested with this cable |
+| Drum length | 1.6 km |
+| Overall cable diameter | 38 mm |
+| Cable weight per metre | 2.1 kg/m |
+| Cable net weight per drum | 3,360 kg |
+| Drum type | Steel drum |
+| Drum outer diameter | 1,800 mm |
 | Drum width | 1,250 mm |
-| Overall drum height | 1,650 mm |
-| Gross weight per drum | approx. 2,900 kg |
-| Drum flange paint colour | RAL 5015 |
-| Drum batten paint colour | RAL 1015 |
-| Cable entry side | Left-hand side of drum |
-| Drum rotation arrow | Fitted on both flanges |
-| Packing units | 1 drum per packing unit |
-| Number of transport pieces | 1 drum per transport piece |
-| Nameplate language | English and Turkish |
-| Nameplate material | Aluminium plate fixed to drum flange |
-| Drum marking | Drum number, net length, gross weight |
-| Drum end sealing | Both cable ends sealed with end caps |
-| Drum protection | Wooden lagging and waterproof wrap |
-| Drawing format | PDF and DWG |
-| Drawing reference | ALT-DR-0142 |
+| Drum core diameter | 560 mm |
+| Drum bore diameter | 80 mm |
+| Drum gross weight | 4,350 kg |
+| Transport piece height | 1,850 mm |
+| Drum paint colour | RAL 5010 |
+| Sheath colour | Black |
+| Cable entry side | Left-hand flange |
+| Packing units per drum | 1 |
+| Number of transport pieces | 1 per drum |
+| Lifting points | 2 steel lugs per drum |
+| Drum rotation direction | Clockwise, viewed from cable entry side |
+| Drum label position | Right-hand flange, outside |
+| Outer cable end | Accessible at drum flange |
+| Packing cover | Weather-resistant wrapping |
+| Drawing sheet size | A3 |
 
 ---
 
-## Annex B - General terms of sale
+# Annex B - General terms of sale
 
-### Article 1 – Payment on Order
-These general terms apply to every order placed with Altay Kablo Sanayi A.Ş. (the "Seller") for medium-voltage cables and form part of each contract between the Seller and the buyer (the "Buyer"). The Buyer acknowledges that 40% of the price is payable with the order, without security. Where these terms conflict with a specific provision agreed in writing between the parties, the specific provision shall prevail. Headings are included for convenience only and shall not affect the interpretation of any article.
+**Article 1 – Governing law.** These general terms of sale and every contract to which they apply are governed by the laws of the jurisdiction stated in the contract, without regard to conflict-of-laws rules. The parties shall first attempt amicable settlement of any dispute arising from the sale. 40% of the price is payable with the order, without security. Where amicable settlement fails, the competent courts of the stated jurisdiction shall have exclusive authority over the dispute.
 
-### Article 2 – Governing Law
-These general terms and every contract to which they apply shall be governed by the laws of the Republic of Türkiye. The application of the United Nations Convention on Contracts for the International Sale of Goods is expressly excluded. Any dispute arising out of or in connection with these terms shall be submitted to the competent courts of the Seller's registered seat, without prejudice to any mandatory provision of law applicable to the Buyer. Where mandatory law requires another forum, that forum shall apply.
+**Article 2 – Confidentiality.** Each party shall keep confidential all technical and commercial information received from the other party in connection with the sale. Such information shall be used solely to perform the contract and disclosed only to employees and advisers who need to know it and are bound by equivalent obligations. This obligation does not apply to information that is public without breach of these terms, or that must be disclosed by law or by order of a competent authority.
 
-### Article 3 – Confidentiality
-Each party shall keep confidential all technical drawings, specifications, commercial conditions and other non-public information received from the other party in connection with a contract. Such information shall be used solely for the purpose of performing the contract and shall not be disclosed to any third party without prior written consent. Disclosure is permitted where required by law, by a competent authority or by a court of competent jurisdiction. This obligation shall survive the completion or termination of the contract.
+**Article 3 – Intellectual property.** All drawings, data sheets, specifications, descriptions and other technical documentation supplied by the seller remain the exclusive property of the seller. The buyer acquires no right, title or licence in any patent, trademark, design or know-how of the seller by reason of the sale. Such documentation may be used by the buyer only for the installation, operation and maintenance of the goods supplied, and shall not be copied, reproduced or passed to third parties without the seller's prior written consent.
 
-### Article 4 – Intellectual Property
-All drawings, data sheets, documents, software and know-how provided by the Seller remain the exclusive property of Altay Kablo Sanayi A.Ş. or its licensors. No licence is granted, expressly or by implication, except to the extent necessary for the Buyer to use the products in accordance with their intended purpose. The Buyer shall not copy, modify, reverse engineer or make available to third parties any such material without the Seller's prior written consent. Trade names, trademarks and logos remain the property of the Seller.
+**Article 4 – Export control.** The buyer shall comply with all export control and customs laws and regulations applicable to the goods, the technical data and any related software. The buyer shall not export, re-export or transfer the goods to any destination, end user or end use for which a licence or authorisation is required under those laws, unless it has first obtained that licence or authorisation in writing. The buyer shall provide the seller with the information the seller reasonably needs to meet its own export control obligations.
 
-### Article 5 – Export Control
-The Buyer shall comply with all applicable export control and sanctions laws, including those of the Republic of Türkiye. The Buyer shall not export, re-export or transfer the products to any prohibited destination, end user or end use. Upon reasonable request, the Buyer shall provide the Seller with information on the final destination and end use of the products. The Seller may refrain from performing any obligation where compliance with such laws cannot reasonably be ensured.
+**Article 5 – Assignment.** Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party. Consent shall not be unreasonably withheld where the assignment is made to a company that controls, is controlled by, or is under common control with the assigning party, provided that the assignee accepts in writing all obligations under the contract. Any purported assignment in breach of this article is void.
 
-### Article 6 – Assignment
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under a contract without the prior written consent of the other party, which consent shall not be unreasonably withheld. Any purported assignment made in breach of this Article shall be void. The parties agree that a change of corporate name, without any change of legal entity, does not constitute an assignment for the purposes of these terms.
+**Article 6 – Notices.** Notices under these terms shall be in writing and sent to the address of the receiving party stated in the contract, by registered post, by courier or by email to the address designated for that purpose. A notice takes effect when it is received at the stated address. Each party shall notify the other promptly in writing of any change to its address or designated email address, failing which notices sent to the previous address are validly given.
 
-### Article 7 – Notices
-All notices under these terms shall be in writing and delivered by hand, by registered post or by e-mail to the address stated in the contract. A notice shall be deemed received on delivery to the address concerned or, where sent by e-mail outside ordinary business hours, on the next business day. Each party shall notify the other promptly in writing of any change to its details for notices.
+**Article 7 – Severability.** If any provision of these terms is found to be invalid, illegal or unenforceable, that provision shall be limited to the minimum extent necessary to make it valid and enforceable, or, if that is not possible, severed from these terms. The remaining provisions shall remain in full force and effect. The parties shall then negotiate in good faith a valid replacement provision that reflects, as closely as possible, the original commercial intent of the parties.
 
-### Article 8 – Severability
-If any provision of these terms is held to be invalid, illegal or unenforceable, the remaining provisions shall remain in full force and effect. The parties shall in good faith replace the affected provision with a lawful provision that comes as close as possible to its economic and legal purpose. The failure of either party to enforce any provision at any time shall not constitute a waiver of that provision or of any other right.
+**Article 8 – Data protection.** Each party shall comply with the data protection laws applicable to personal data that it processes in connection with the contract. Personal data of the other party's staff, contacts and representatives shall be processed only for the purposes of administering the contract, handling notices and maintaining business records. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure, and shall inform the other party without undue delay of any breach affecting it.
 
-### Article 9 – Data Protection
-Each party shall process personal data in accordance with applicable data protection legislation, including Law No. 6698 on the Protection of Personal Data of the Republic of Türkiye. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure. The parties shall cooperate in good faith where a personal data breach must be notified to a competent authority or to the data subjects concerned.
+**Article 9 – Packaging.** The goods shall be packed in the manner stated in Annex A, with drums and packing units marked so that they can be identified. Packing shall protect the goods against the ordinary handling and weather conditions to which they are exposed in storage. The buyer shall handle and store the drums in accordance with the markings and lifting points stated in Annex A.
 
-### Article 10 – Contract Language
-These general terms are drawn up in English and Turkish. In the event of any discrepancy between the two language versions, the English version shall prevail for the purposes of interpretation. Technical documents, nameplates and drawings shall be provided in the language stated in the relevant annex. Correspondence between the parties in connection with a contract may be conducted in English.
+**Article 10 – Waiver.** No failure or delay by a party in exercising any right or remedy under the contract operates as a waiver of that right or remedy. A single or partial exercise of any right or remedy does not preclude any further exercise of it or of any other right or remedy. A waiver is effective only if it is given in writing and signed by the party waiving the right, and only in the specific instance for which it is given.
 
-### Article 11 – Packaging
-Products shall be packed in the packing units and in the manner stated in the relevant annex. Each drum shall be marked with the drum number, net length and gross weight. Drums shall be protected with wooden lagging and a waterproof wrap, and both cable ends shall be sealed with end caps. The Buyer shall keep the packaging intact until the products are installed.
+**Article 11 – Records.** Each party shall keep complete and accurate records of the goods supplied, the notices exchanged and the correspondence relating to the contract, for the period required by the laws applicable to it. Records may be kept in electronic form, provided that they can be reproduced in legible form. On reasonable prior notice, and during normal business hours, each party may inspect the relevant records of the other party to verify compliance with these terms.
 
-### Article 12 – Force Majeure
-Neither party shall be considered in breach of a contract to the extent that performance is prevented by an event of force majeure beyond its reasonable control, including natural disasters, epidemics, war, acts of government, fire and general labour disputes outside the affected party's organisation. The affected party shall notify the other party without undue delay and shall use reasonable efforts to mitigate the effects of the event. Obligations shall resume once the event has ceased.
+**Article 12 – Code of conduct.** Each party shall conduct its business in accordance with applicable anti-corruption, fair competition and labour laws, and shall not offer, give, request or accept any improper advantage in connection with the contract. Each party shall require its employees and subcontractors engaged for the contract to observe equivalent obligations. A party that becomes aware of a breach of this article shall inform the other party without delay and shall cooperate reasonably in any resulting review.
 
-### Article 13 – Records
-Each party shall keep complete and accurate records relating to each contract, including orders, order confirmations, production records, inspection records, correspondence and drum identification data, for the period required by applicable law. Upon reasonable written request and subject to Article 3, a party shall make relevant records available to the other party for inspection. Records may be kept in electronic form provided they remain readily retrievable and legible.
+**Article 13 – Sanctions.** The parties shall not perform any obligation under the contract, or make available any goods, funds or technical data, in breach of economic or trade sanctions imposed by the United Nations, the European Union, the United States of America or any other applicable authority. Each party shall promptly inform the other party if it becomes subject to such sanctions. This article applies to every order placed under these terms.
 
-### Article 14 – Code of Conduct
-The parties shall conduct their business in accordance with applicable anti-bribery, anti-corruption, labour, health and safety and environmental laws. The Seller applies its own code of conduct to its operations and to its suppliers, and the Buyer shall not offer, promise or accept any improper advantage in connection with a contract. Each party shall report to the other, without undue delay, any suspected breach of this Article.
+**Article 14 – Headings and interpretation.** Headings in these terms are for convenience only and do not affect their interpretation. Words in the singular include the plural and vice versa. References to articles and annexes are to the articles of, and annexes to, these terms, and the words 'including' and 'in particular' are illustrative and do not limit the general words that precede them. Annexes form part of these terms.
 
 ---
 
-## Annex C - About us
+# Annex C - About us
 
-Altay Kablo Sanayi A.Ş. is a cable manufacturer with a long tradition in the design and production of power cables for utilities, industry and infrastructure projects. Founded as a family-run workshop, the company has grown over several decades into an established manufacturer serving customers in Türkiye and abroad.
+Altay Kablo Sanayi A.Ş. is a Turkish manufacturer of cables for energy distribution, industry and building installations. The company began as a family-owned business and has grown over several decades into a supplier serving utilities, contractors and industrial customers in the region and abroad.
 
-Our production is carried out at integrated factories equipped for the extrusion, stranding, screening, armouring and testing of medium-voltage cables. Process control, material traceability and final inspection are carried out in our own laboratories, which allow our engineers to verify product characteristics before products leave the factory.
+Our production is carried out at factories where extrusion, screening and drum-winding operations are performed under controlled working procedures. Production lines are organised so that medium-voltage cables can be manufactured, handled and dispatched efficiently, and our sites include storage areas for raw materials and finished drums.
 
-Our quality management and environmental management systems are certified by independent bodies, and our products are manufactured in line with recognised international standards. We place particular emphasis on the responsible use of materials, including the use of certified recycled aluminium in suitable product ranges.
+Quality management and environmental management are central to how we work. Our management systems are certified by independent bodies, and we review them regularly to keep pace with the needs of our customers and with changing regulations. We also invest in responsible use of materials, including the increasing use of recycled metals in our products.
 
-Our team combines experienced cable engineers, production specialists and technical sales staff who work closely with customers from project planning onwards. We regard our responsibility as extending beyond the factory gate, and we continue to invest in training, safety and continuous improvement across all of our sites.
-
-We look forward to supporting your project with reliable cable solutions built on decades of experience.
+Our staff are trained in process control, workplace safety and product handling. We value long-term relationships with our customers and work closely with them to understand their requirements and to support the installation and maintenance of the products we supply.

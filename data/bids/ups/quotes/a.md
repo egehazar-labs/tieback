@@ -153,103 +153,89 @@ Yours faithfully,
 
 | Parameter | Value |
 |---|---|
-| Product type | Free-standing modular UPS cabinet |
+| Product | Modular UPS system |
 | Manufacturer | Lindqvist Critical Power AB |
-| Rated active power | 1,000 kW per UPS at unity power factor and 35 °C |
-| Battery chemistry | lithium nickel manganese cobalt batteries tested to UL 9540A |
+| Output power | 1,000 kW per UPS at unity power factor and 35 °C |
+| Battery type | lithium nickel manganese cobalt batteries tested to UL 9540A |
 | Input current distortion | 2.5% at full load |
-| Static bypass | centralised static bypass, 100% continuous |
-| Power module replacement | power modules replaceable without transfer to bypass |
-| Enclosure dimensions (W × D × H) | 800 mm × 950 mm × 1,980 mm |
-| Weight, empty cabinet | 420 kg |
-| Weight, fully equipped | 610 kg |
-| Paint colour | RAL 7016 anthracite grey |
-| Enclosure material | Powder-coated steel sheet |
-| Cable entry side | Bottom, through removable gland plate |
-| Door hinge side | Left |
-| Earthing terminal location | Left-hand side at base |
-| Mounting | Floor-mounted, bolted to plinth |
-| Plinth height | 100 mm |
-| Lifting method | Forklift pockets at base |
-| Packing units | 1 crate per cabinet |
-| Number of transport pieces | 3 pieces per UPS |
-| Packing dimensions (W × D × H) | 1,000 mm × 1,100 mm × 2,100 mm |
-| Packing material | Plywood crate on fumigated wooden pallet |
-| Nameplate language | English and Swedish |
-| Label language | English |
-| Documentation language | English |
-| Drawing format | DWG and PDF |
-| Drawing numbering | Per Lindqvist drawing standard |
-| Manual format | PDF on USB stick |
+| Bypass | centralised static bypass, 100% continuous |
+| Power module service | power modules replaceable without transfer to bypass |
+| Cabinet dimensions (W × D × H) | 800 mm × 1,000 mm × 2,000 mm |
+| Cabinet weight, empty | 450 kg |
+| Cabinet weight, fully equipped | 1,150 kg |
+| Paint colour | RAL 7035 light grey |
+| Cable entry side | Bottom |
+| Cable entry plate material | Aluminium |
+| Lifting points | Four integrated lifting eyes on top frame |
+| Base frame height | 100 mm |
+| Cabinet material | Powder-coated sheet steel, 2 mm |
+| Front access | Hinged front door, left-hand opening |
+| Operator panel | Colour touchscreen, 10 inch |
+| Nameplate | Stainless steel, engraved |
+| Cabinets per UPS unit | 1 |
+| Transport pieces per UPS | 3 |
+| Packing unit | Wooden crate per transport piece |
+| Pallet type | Heat-treated wooden pallet |
+| Packing dimensions, largest piece | 1,200 mm × 800 mm × 2,150 mm |
+| Packed weight, largest piece | 620 kg |
+| Plinth cut-out | 600 mm × 500 mm |
+| Drawing sheet size | A1 |
+| Drawing scale | 1:20 |
 
 ---
 
 # Annex B - General terms of sale
 
-**Article 1 – Governing law**
+## Article 1 – Governing law
+These general terms of sale and every contract concluded under them shall be governed by the laws of Sweden, excluding its rules on conflict of laws. The parties agree that such laws shall determine the existence, interpretation and performance of each contract. Any dispute arising from a contract shall be resolved in accordance with the governing law stated in this article.
 
-These terms and any contract formed under them shall be governed by the laws of Sweden, without regard to its conflict of laws rules. The parties agree that the United Nations Convention on Contracts for the International Sale of Goods shall not apply. Any dispute arising from or in connection with a contract shall be resolved in accordance with the governing law stated in the relevant order confirmation, and each party waives any objection to the courts so designated.
+## Article 2 – Confidentiality
+Each party shall keep confidential all technical, commercial and financial information received from the other party in connection with a contract, and shall use such information solely for the purpose of performing that contract. Confidential information shall not be disclosed to any third party without the prior written consent of the disclosing party, except where disclosure is required by law or by a competent authority. This article shall survive the termination of any contract.
 
-**Article 2 – Confidentiality**
+## Article 3 – Intellectual property
+All drawings, software, documentation, specifications and other materials supplied by the seller remain the intellectual property of the seller or its licensors. No licence is granted to the buyer except to the extent necessary to use the supplied equipment as intended. The buyer shall not copy, modify, reverse engineer or disclose such materials to third parties without the seller's prior written consent. Nothing in these terms transfers ownership of any intellectual property right.
 
-Each party shall keep confidential all technical, commercial and operational information received from the other party in connection with a contract, and shall use such information solely for the purpose of performing that contract. Confidential information shall not be disclosed to third parties without the prior written consent of the disclosing party, save where disclosure is required by law or by a competent authority. This obligation shall continue after the termination of the contract.
+## Article 4 – Export control
+The buyer shall comply with all applicable export control and customs laws and regulations relating to the goods, software and technical data supplied under these terms. The buyer shall not export, re-export or transfer any goods or technical data without first obtaining each licence or authorisation required by such laws. The buyer shall provide the seller, on request, with information on the final destination and end use of the goods. The seller may suspend performance where a required export licence has not been granted.
 
-**Article 3 – Intellectual property**
+## Article 5 – Assignment
+Neither party may assign, transfer or otherwise dispose of its rights or obligations under a contract without the prior written consent of the other party. Such consent shall not be unreasonably withheld. Any purported assignment made in breach of this article shall be void as between the parties and shall not bind the non-consenting party.
 
-All drawings, software, documentation, specifications and other technical materials prepared by the Seller remain the intellectual property of the Seller. No licence to use such materials is granted to the Buyer except to the extent necessary to operate, maintain and install the equipment supplied under the contract. The Buyer shall not copy, modify, reverse engineer or pass to third parties any such materials without the Seller's prior written consent.
+## Article 6 – Notices
+Any notice under these terms shall be in writing and shall be delivered by hand, by registered post or by electronic mail to the address of the receiving party stated in the contract or in its most recent written notification. A notice is deemed received when it is delivered to that address. Each party shall promptly notify the other of any change in its details for notices. Notices given in any other manner shall not be effective.
 
-**Article 4 – Export control**
+## Article 7 – Severability
+If any provision of these terms is found to be invalid, illegal or unenforceable, that provision shall be deemed modified to the minimum extent necessary to make it valid and enforceable. The validity and enforceability of the remaining provisions shall not be affected. The parties shall negotiate in good faith a valid replacement provision that reflects, as closely as possible, the commercial intent of the invalid provision.
 
-Each party shall comply with all applicable export control and sanctions laws and regulations, including those of Sweden, the European Union and the United States, where applicable. The Buyer shall not re-export or transfer the equipment, software or technical information to any destination, end user or end use prohibited by such laws. The Seller may suspend its performance where required to comply with any such restriction, and shall notify the Buyer promptly of that suspension.
+## Article 8 – Data protection
+Each party shall process personal data received in connection with a contract in compliance with applicable data protection legislation, including Regulation (EU) 2016/679. Where the seller processes personal data on behalf of the buyer, the parties shall conclude a separate written data processing agreement before such processing begins. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access and loss.
 
-**Article 5 – Assignment**
+## Article 9 – Packaging
+Goods shall be packed in a manner suitable for transport and storage. Each transport piece shall be marked with its item reference and gross weight. The buyer shall inspect packaging on receipt and record any visible damage on the delivery note before signing for the goods. Packaging shall not be removed from the goods except as required for installation or inspection.
 
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under a contract without the prior written consent of the other party, such consent not to be unreasonably withheld. Notwithstanding the foregoing, the Seller may assign its rights to a company within its group of companies on written notice to the Buyer. Any purported assignment in breach of this article shall be void.
+## Article 10 – Waiver
+No failure or delay by a party in exercising any right under these terms shall operate as a waiver of that right. Accordingly, the seller accepts no damages for late delivery, whatever the cause, and the buyer shall not rely on any earlier conduct of the seller as a waiver of this article. A waiver is effective only if given in writing and signed by the waiving party. A single or partial exercise of a right shall not preclude any further exercise of it.
 
-**Article 6 – Notices**
+## Article 11 – Records
+Each party shall keep complete and accurate records relating to each contract for the period required by applicable law. For the purpose of applying any price adjustment, the seller shall keep records of the raw material cost and exchange rate data used, and prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. The buyer may inspect the relevant records on reasonable notice, subject to article 2.
 
-All notices under these terms shall be in writing, in the English language, and shall be delivered by hand, by registered post or by email to the address stated in the contract. A notice shall be deemed received when delivered to the address concerned or, in the case of email, when sent without any automated message of non-delivery. Either party may change its notice address by giving written notice to the other party.
+## Article 12 – Code of conduct
+Each party shall conduct its business in accordance with applicable anti-bribery, anti-corruption, competition and labour laws. Neither party shall offer, give or accept any improper payment, gift or advantage in connection with a contract. Each party shall promptly report to the other any breach of this article that comes to its attention, and the parties shall cooperate in any resulting investigation.
 
-**Article 7 – Severability**
+## Article 13 – Sanctions
+Each party represents that neither it nor any of its owners or controlling persons is the subject of sanctions imposed by the European Union, the United Nations, the United States or the United Kingdom. The buyer shall not deliver, re-sell or make available any goods to a person or destination subject to such sanctions. The seller may suspend performance of any contract where performance would breach applicable sanctions.
 
-If any provision of these terms is held to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall negotiate in good faith to replace the affected provision with a valid provision that comes as close as possible to the commercial intent of the original. The invalidity of one provision shall not affect the validity of any other provision of the contract.
-
-**Article 8 – Data protection**
-
-Each party shall comply with the applicable data protection legislation, including the General Data Protection Regulation, when processing personal data in connection with a contract. Where the Seller processes personal data on behalf of the Buyer, the parties shall conclude a separate data processing agreement before such processing begins. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access.
-
-**Article 9 – Contract language**
-
-These terms are drawn up in the English language, and the English version shall prevail over any translation. Technical documentation, nameplates and operating instructions may be provided in the language stated in the contract, and any such translation shall be for convenience only. Correspondence relating to a contract shall be conducted in English unless the parties agree otherwise in writing.
-
-**Article 10 – Packaging**
-
-The Seller shall pack the equipment in a manner suitable for transport and handling by road, sea or air, using materials customary for equipment of this type. Packing units and the number of transport pieces shall be as stated in the contract documentation. The Seller shall mark each package with its contents, handling instructions and weight. The Buyer shall dispose of packaging materials in accordance with applicable environmental legislation.
-
-**Article 11 – Force majeure**
-
-Neither party shall be liable for failure or delay in performing its obligations under a contract to the extent caused by an event beyond its reasonable control, including natural disaster, war, epidemic, governmental action or failure of public utilities. The affected party shall notify the other party without undue delay and shall use reasonable efforts to mitigate the effect of the event. If the event continues for an extended period, either party may terminate the affected part of the contract by written notice.
-
-**Article 12 – Records**
-
-Each party shall keep complete and accurate records relating to the performance of a contract, including technical records, test results, correspondence and records of changes made to the equipment. Such records shall be kept for the period required by applicable law or reasonably necessary for the purposes of the contract. Each party shall make relevant records available to the other party on reasonable request, subject to article 2.
-
-**Article 13 – Code of conduct**
-
-Each party shall conduct its business in accordance with applicable anti-corruption, anti-bribery and anti-money-laundering legislation and with recognised principles of human rights and fair labour practices. Neither party shall offer, promise or accept any improper advantage in connection with a contract. Each party shall promptly report to the other any breach of this article that comes to its attention and shall cooperate reasonably in any resulting review.
-
-**Article 14 – Late delivery and price changes**
-
-This article applies to every contract concluded under these terms. The Seller accepts no damages for late delivery, whatever the cause. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. The rights of each party under this article shall be interpreted in accordance with the governing law stated in article 1.
+## Article 14 – Headings and interpretation
+Headings in these terms are for convenience only and do not affect their interpretation. Words in the singular include the plural and vice versa. The words including and in particular are illustrative and shall not limit the generality of the preceding words. References to articles are to articles of these terms, and references to laws include amendments and replacements of those laws. In case of conflict between these terms and a contract, the contract prevails.
 
 ---
 
 # Annex C - About us
 
-Lindqvist Critical Power AB is a Swedish manufacturer of uninterruptible power supply systems for data centres, hospitals, industrial plants and other sites where a loss of electrical supply carries high cost or risk. The company was founded in the Stockholm region by a group of power electronics engineers who set out to build protection equipment that could be installed, maintained and understood by local technicians. Over the following decades the product range grew from single-unit systems to modular, high-capacity installations.
+Lindqvist Critical Power AB is a Swedish manufacturer of uninterruptible power supply systems for data centres, industrial sites and other facilities where continuity of electrical supply is essential. The company was established several decades ago by engineers who wanted to bring modular power protection design to a wider market. Over the years it has grown from a small workshop into an established supplier with customers in Europe and beyond.
 
-Production is carried out at two factories in Sweden. The main plant assembles power modules, control cabinets and system frames, while the second site concentrates on testing, configuration and integration of complete systems before they leave the factory. Both facilities operate clean assembly areas, calibrated test equipment and documented work instructions, and they are staffed by engineers and technicians who receive regular training.
+Production takes place at two factories in Sweden, where assembly, mechanical preparation and final inspection of power modules and cabinets are carried out. Both sites follow the same documented routines, so that a product built at either factory follows an identical process.
 
-Quality and environmental management systems at both sites are certified by an accredited third-party body against internationally recognised standards. Our engineering team works from a documented product development process, and changes to designs are recorded and traceable.
+Lindqvist Critical Power AB operates a quality management system certified by an independent body, and its environmental management is certified to recognised international standards. Our staff include engineers, technicians and project managers who support customers from early design through installation and handover.
 
-Lindqvist Critical Power AB continues to invest in research and development, in particular in energy storage integration and in the digital monitoring of power systems. We see our role as a long-term partner for customers who depend on continuous power.
+We regard reliability as a matter of both product and process, and we invest continuously in training and in the modernisation of our facilities. Our aim is to remain a dependable partner for organisations that cannot accept an interruption to their critical loads.

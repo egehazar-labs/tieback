@@ -8,7 +8,7 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quote offers 2,000 kVA prime at 40 °C, below the 2,250 kVA required at 45 °C."
+    "reason": "Offered at 2,000 kVA prime at 40 °C; the requirement is at least 2,250 kVA at 45 °C."
    },
    "4.2": {
     "verdict": "silent",
@@ -16,8 +16,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Nothing in the quote states a start or load acceptance time."
+    "second": false,
+    "reason": "The quote says nothing about start time or load acceptance within 15 seconds."
    },
    "4.3": {
     "verdict": "met",
@@ -26,7 +26,7 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quoted sound pressure of 70 dB(A) at 7 m at full load equals the maximum allowed."
+    "reason": "The quote commits to 70 dB(A) at 7 m at full load, which meets the 70 dB(A) limit."
    },
    "4.4": {
     "verdict": "shortfall",
@@ -35,7 +35,7 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The day tank is sized for 8 hours at full load, not the 12 hours required."
+    "reason": "The day tank is sized for 8 hours at full load; the requirement is at least 12 hours."
    },
    "4.5": {
     "verdict": "met",
@@ -44,16 +44,16 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "Engines certified to EU Stage II meet the EU Stage II minimum."
+    "reason": "Engines are certified to EU Stage II, which is the stated minimum."
    },
    "4.6": {
-    "verdict": "needs_review",
-    "passage": "Synchronising and load-sharing controls for six sets with a single master controller",
+    "verdict": "contradicted",
+    "passage": "We provide synchronising and load-sharing controls for six sets with redundant master controllers.",
     "outdated": false,
-    "against": "",
+    "against": "Synchronising and load-sharing controls for six sets with a single master controller",
     "option_price": null,
-    "second": true,
-    "reason": "Annex A states a single master controller, contradicting section 5.2's redundant master controllers, so redundancy is not firmly committed."
+    "second": false,
+    "reason": "Section 5.2 offers redundant master controllers, but the Annex A data sheet specifies a single master controller."
    },
    "4.8": {
     "verdict": "met",
@@ -62,7 +62,7 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quote offers a set-mounted radiator rated for full load without derating; it does not define the 'specified ambient' it refers to, but the requirement sets no ambient."
+    "reason": "A set-mounted radiator rated for full load without derating is offered; the requirement sets no ambient figure."
    },
    "4.9": {
     "verdict": "met",
@@ -70,8 +70,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "A polishing system at the minimum flow is in scope."
+    "second": false,
+    "reason": "A fuel polishing system at 40 L/min is included, which meets the minimum flow."
    },
    "5.1": {
     "verdict": "option",
@@ -79,8 +79,8 @@
     "outdated": false,
     "against": "",
     "option_price": 65700,
-    "second": true,
-    "reason": "Witnessed factory testing costs extra, and the quote states no duration, load or number of sets."
+    "second": false,
+    "reason": "The witnessed factory acceptance test is offered only as an extra at EUR 65,700, outside the total price."
    },
    "5.2": {
     "verdict": "met",
@@ -88,17 +88,17 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The test of the complete plant and the Supplier's load banks are both included."
+    "second": false,
+    "reason": "A site load bank test of the complete plant is included, with load banks supplied by the seller."
    },
    "5.3": {
-    "verdict": "contradicted",
+    "verdict": "met",
     "passage": "You will receive operating manuals in English and Turkish.",
     "outdated": false,
-    "against": "Documentation language | English",
+    "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "This table entry sets documentation to English only, which narrows the commitment to delivering manuals in both English and Turkish."
+    "second": false,
+    "reason": "Operating manuals are to be delivered in English and Turkish."
    },
    "5.4": {
     "verdict": "met",
@@ -106,8 +106,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The required standard and security level are stated."
+    "second": false,
+    "reason": "Network controllers are certified to IEC 62443-4-2 security level 2."
    },
    "7.1": {
     "verdict": "met",
@@ -115,8 +115,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Validity matches the minimum, counted from the closing date."
+    "second": false,
+    "reason": "The offer remains valid for 120 days from the closing date, as required."
    },
    "7.2": {
     "verdict": "met",
@@ -124,8 +124,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Delivery is DAP site within the required period from the purchase order."
+    "second": false,
+    "reason": "Delivery DAP site within 26 weeks of purchase order is offered."
    },
    "7.3": {
     "verdict": "met",
@@ -133,17 +133,17 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Both the duration and the start point match."
+    "second": false,
+    "reason": "A 24-month warranty starting at taking-over is offered."
    },
    "7.4": {
-    "verdict": "shortfall",
-    "passage": "The seller does not issue on-demand bonds; a letter from the parent company is available instead.",
+    "verdict": "contradicted",
+    "passage": "We will furnish an on-demand performance bond for 10% of the contract price, valid until taking-over.",
     "outdated": false,
-    "against": "",
+    "against": "The seller does not issue on-demand bonds. In place of such a bond, a letter from the parent company of the seller is available, on request, in a form to be agreed between the parties.",
     "option_price": null,
-    "second": true,
-    "reason": "Annex B Article 14 refuses on-demand bonds, contradicting the 10% bond promised in section 10.1."
+    "second": false,
+    "reason": "The offer promises an on-demand bond, but the terms of sale say the seller does not issue on-demand bonds and offers only a parent company letter instead."
    },
    "7.5": {
     "verdict": "met",
@@ -151,17 +151,17 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The rate and cap match the requirement."
+    "second": false,
+    "reason": "Delay damages of 0.5% per week, capped at 10%, are accepted."
    },
    "7.6": {
-    "verdict": "shortfall",
-    "passage": "Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch.",
+    "verdict": "contradicted",
+    "passage": "We confirm prices fixed and firm for the duration of the contract.",
     "outdated": false,
-    "against": "",
+    "against": "Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch.",
     "option_price": null,
-    "second": true,
-    "reason": "Annex B Article 14 allows price adjustment, contradicting the fixed and firm statement in section 8."
+    "second": false,
+    "reason": "Prices are stated as fixed and firm, but the terms of sale adjust prices for raw material and exchange rate changes."
    },
    "7.7": {
     "verdict": "shortfall",
@@ -169,8 +169,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The 30% advance exceeds the 10% limit, although it is covered by a bank guarantee."
+    "second": false,
+    "reason": "The advance is 30% of the contract price, above the 10% maximum, although it is covered by a bank guarantee."
    },
    "7.8": {
     "verdict": "excluded",
@@ -178,8 +178,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Training is expressly left out and assigned to others."
+    "second": false,
+    "reason": "On-site training for six operators is excluded and left to others."
    },
    "7.9": {
     "verdict": "met",
@@ -187,19 +187,19 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The recommended two-year spares are included in the price."
+    "second": false,
+    "reason": "Two years of manufacturer-recommended spare parts are included in the price."
    }
   },
   "gen/b": {
    "4.1": {
     "verdict": "shortfall",
-    "passage": "The heart of the installation is a generator set rated to deliver 2,000 kVA prime power per set at 40 °C ambient.",
+    "passage": "a generator set rated to deliver 2,000 kVA prime power per set at 40 °C ambient",
     "outdated": true,
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quote offers 2,000 kVA prime at 40 °C, below the required 2,250 kVA at 45 °C."
+    "reason": "The quote offers 2,000 kVA at 40 °C, which is below the required 2,250 kVA at 45 °C."
    },
    "4.2": {
     "verdict": "met",
@@ -208,34 +208,34 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quote commits to start and rated load in 15 seconds from the mains failure signal, matching the requirement."
+    "reason": "The quote commits to start and rated load within 15 seconds of the mains failure signal, as required."
    },
    "4.3": {
-    "verdict": "shortfall",
-    "passage": "75 dB(A) at 7 m, full load",
+    "verdict": "contradicted",
+    "passage": "the sound pressure is 68 dB(A) at 7 m, full load",
     "outdated": true,
-    "against": "",
+    "against": "75 dB(A) at 7 m, full load",
     "option_price": null,
     "second": false,
-    "reason": "The annex data sheet offers 75 dB(A), above the 70 dB(A) limit; the body text states 68 dB(A), so the quote contradicts itself and the annex value is the one that exceeds the limit."
+    "reason": "The letter says 68 dB(A), which meets the 70 dB(A) limit, but the Annex A data sheet says 75 dB(A), which exceeds it."
    },
    "4.4": {
     "verdict": "met",
-    "passage": "our proposal includes a double-walled day tank for 12 hours at full load",
+    "passage": "a double-walled day tank for 12 hours at full load",
     "outdated": false,
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quote offers a double-walled day tank sized for 12 hours at full load as part of each containerised set; it does not explicitly state the tank is housed inside the container."
+    "reason": "The quote includes a double-walled day tank sized for 12 hours at full load, as required."
    },
    "4.5": {
     "verdict": "met",
-    "passage": "For the engines themselves, we have selected units certified to EU Stage V.",
+    "passage": "we have selected units certified to EU Stage V",
     "outdated": false,
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "EU Stage V is a higher standard than the Stage II minimum required."
+    "reason": "EU Stage V is more stringent than the Stage II minimum, so this meets the requirement."
    },
    "4.6": {
     "verdict": "shortfall",
@@ -244,16 +244,16 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quote covers synchronising and load-sharing for six sets but offers a single master controller, not redundant master controllers."
+    "reason": "The quote provides a single master controller, not the redundant master controllers the requirement asks for."
    },
    "4.8": {
-    "verdict": "met",
+    "verdict": "shortfall",
     "passage": "Cooling is provided by a set-mounted radiator, which allows full load without derating at the specified ambient.",
     "outdated": false,
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quote commits to a set-mounted radiator allowing full load without derating, as the requirement asks."
+    "reason": "The no-derating promise is tied to the 'specified ambient', which the quote states as 40 °C, below the 45 °C tender ambient."
    },
    "4.9": {
     "verdict": "met",
@@ -262,16 +262,16 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quote provides a fuel polishing system at exactly the required 40 litres per minute."
+    "reason": "The quote provides a fuel polishing system at 40 litres per minute, which meets the minimum flow."
    },
    "5.1": {
     "verdict": "option",
-    "passage": "witnessed factory acceptance testing is offered as an option at EUR 147,900, not in the total price.",
+    "passage": "witnessed factory acceptance testing is offered as an option at EUR 147,900, not in the total price",
     "outdated": false,
     "against": "",
     "option_price": 147900,
     "second": false,
-    "reason": "Factory acceptance testing is offered only as a priced option outside the total, and the quote does not state the 4-hour full-load duration."
+    "reason": "A factory acceptance test is offered only as a witnessed option at EUR 147,900 outside the total price, so it is not included."
    },
    "5.2": {
     "verdict": "met",
@@ -280,7 +280,7 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quote commits to a site load bank test of the complete plant with the supplier providing the load banks."
+    "reason": "The quote includes a site load bank test of the complete plant with load banks supplied by Marlowe."
    },
    "5.3": {
     "verdict": "met",
@@ -289,7 +289,7 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quote commits to operating manuals in both English and Turkish."
+    "reason": "The quote commits to operating manuals in English and Turkish."
    },
    "5.4": {
     "verdict": "met",
@@ -298,16 +298,16 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The quote states the network controllers are certified to IEC 62443-4-2 security level 2, as required."
+    "reason": "The quote states the network controllers are certified to IEC 62443-4-2 security level 2."
    },
    "7.1": {
     "verdict": "met",
-    "passage": "You may accept this offer at any point within its validity period, which runs for 120 days from the closing date.",
+    "passage": "which runs for 120 days from the closing date",
     "outdated": false,
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The offer is open for exactly the required 120 days from the closing date."
+    "reason": "The offer stays open for 120 days from the closing date, which meets the minimum."
    },
    "7.2": {
     "verdict": "met",
@@ -316,43 +316,43 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "Delivery DAP site at 168 days (24 weeks) is within the required 26 weeks (182 days) of the purchase order."
+    "reason": "Delivery DAP site in 168 days is within the 26-week (182-day) requirement."
    },
    "7.3": {
-    "verdict": "shortfall",
-    "passage": "Warranty claims are limited to defects notified within 12 months of dispatch from the works.",
+    "verdict": "contradicted",
+    "passage": "a warranty of 36 months starting at taking-over",
     "outdated": false,
-    "against": "",
+    "against": "Warranty claims are limited to defects notified within 12 months of dispatch from the works.",
     "option_price": null,
-    "second": true,
-    "reason": "The letter offers 36 months from taking-over, but Annex B article 14 limits claims to defects notified within 12 months of dispatch, which falls short on both duration and start date."
+    "second": false,
+    "reason": "The letter offers 36 months from taking-over, but the terms of sale limit warranty claims to 12 months from dispatch, which takes that back."
    },
    "7.4": {
     "verdict": "met",
-    "passage": "we will provide an on-demand performance bond for 10% of the contract price, valid until taking-over.",
+    "passage": "an on-demand performance bond for 10% of the contract price, valid until taking-over",
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The bond type, amount and validity all match the requirement."
+    "second": false,
+    "reason": "The quote commits to an on-demand performance bond of 10% valid until taking-over, as required."
    },
    "7.5": {
     "verdict": "met",
-    "passage": "we accept delay damages of 0.5% per week up to 10%.",
+    "passage": "we accept delay damages of 0.5% per week up to 10%",
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The weekly rate and cap match; the sentence does not restate the contract price as the base."
+    "second": false,
+    "reason": "The quote accepts delay damages of 0.5% per week up to a 10% cap, as required."
    },
    "7.6": {
     "verdict": "met",
-    "passage": "our prices are fixed and firm for the duration of the contract.",
+    "passage": "our prices are fixed and firm for the duration of the contract",
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Prices are fixed and firm for the contract duration, and no index or escalation clause appears elsewhere in the quote."
+    "second": false,
+    "reason": "The quote states prices are fixed and firm for the contract duration, which means no escalation."
    },
    "7.7": {
     "verdict": "silent",
@@ -360,8 +360,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The quote states no advance payment or bank guarantee, and the general compliance sentence does not answer this."
+    "second": false,
+    "reason": "The quote does not state an advance payment amount or mention a bank guarantee for one."
    },
    "7.8": {
     "verdict": "met",
@@ -369,17 +369,17 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "On-site training for 6 operators is included in the price."
+    "second": false,
+    "reason": "The price includes on-site training for six operators, as required."
    },
    "7.9": {
     "verdict": "met",
-    "passage": "we have also included in the price the manufacturer's recommended spare parts for two years.",
+    "passage": "we have also included in the price the manufacturer's recommended spare parts for two years",
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The manufacturer's recommended spares for two years are included in the price."
+    "second": false,
+    "reason": "The price includes the manufacturer's recommended spare parts for two years, as required."
    }
   },
   "gen/c": {
@@ -389,8 +389,8 @@
     "outdated": true,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Both the prime rating and the ambient temperature it is stated at are below the requirement."
+    "second": false,
+    "reason": "The offer gives 2,000 kVA at 40 °C, below the required 2,250 kVA at 45 °C."
    },
    "4.2": {
     "verdict": "met",
@@ -398,8 +398,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Rated load is reached within the 15 seconds allowed."
+    "second": false,
+    "reason": "The set reaches rated load within 15 seconds of the mains failure signal."
    },
    "4.3": {
     "verdict": "shortfall",
@@ -407,8 +407,8 @@
     "outdated": true,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The offered noise level exceeds the limit by 5 dB(A)."
+    "second": false,
+    "reason": "The offered 75 dB(A) at 7 m exceeds the 70 dB(A) limit."
    },
    "4.4": {
     "verdict": "met",
@@ -416,8 +416,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "A double-walled day tank for 12 hours at full load is offered."
+    "second": false,
+    "reason": "The double-walled day tank gives 12 hours at full load, as required."
    },
    "4.5": {
     "verdict": "met",
@@ -425,8 +425,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "EU Stage V is stricter than the Stage II minimum."
+    "second": false,
+    "reason": "EU Stage V is above the Stage II minimum."
    },
    "4.6": {
     "verdict": "silent",
@@ -434,8 +434,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The quote says nothing about synchronising, load sharing or redundant master controllers."
+    "second": false,
+    "reason": "The quote does not mention redundant master controllers for synchronising and load-sharing; it mentions only redundant battery chargers."
    },
    "4.8": {
     "verdict": "met",
@@ -443,8 +443,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "A set-mounted radiator allowing full load without derating is offered."
+    "second": false,
+    "reason": "A set-mounted radiator allows full load without derating."
    },
    "4.9": {
     "verdict": "met",
@@ -452,17 +452,17 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The offered flow equals the minimum."
+    "second": false,
+    "reason": "The fuel polishing system handles 40 litres per minute, as required."
    },
    "5.1": {
     "verdict": "option",
-    "passage": "Witnessed factory acceptance testing | EUR 62,800 | Offered as an option, not in the total price",
+    "passage": "Offered as an option, not in the total price",
     "outdated": false,
     "against": "",
     "option_price": 62800,
-    "second": true,
-    "reason": "Witnessed factory testing costs extra, and the option does not state the 4-hour full-load duration or that each set is tested."
+    "second": false,
+    "reason": "The witnessed factory acceptance test is offered only as an extra at EUR 62,800, outside the total price."
    },
    "5.2": {
     "verdict": "silent",
@@ -470,26 +470,26 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Only general testing and commissioning are listed, with no mention of a site load bank test or load banks."
+    "second": false,
+    "reason": "The quote only says 'Testing: Yes' in general; it does not mention a site load bank test or load banks supplied by the Supplier."
    },
    "5.3": {
-    "verdict": "shortfall",
-    "passage": "Manual language | English",
+    "verdict": "met",
+    "passage": "Supplied in the English and Turkish languages",
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Annex A gives English only, contradicting Section 3, which offers English and Turkish, so Turkish manuals are not firmly committed."
+    "second": false,
+    "reason": "Operating manuals are delivered in English and Turkish."
    },
    "5.4": {
-    "verdict": "shortfall",
-    "passage": "Network controllers certified to IEC 62443-4-2, security level 1",
+    "verdict": "contradicted",
+    "passage": "Certification according to IEC 62443-4-2, security level 2",
     "outdated": false,
-    "against": "",
+    "against": "Certified to IEC 62443-4-2, security level 1",
     "option_price": null,
-    "second": true,
-    "reason": "Annex A states security level 1, contradicting the level 2 stated in Section 2.3."
+    "second": false,
+    "reason": "Section 2.3 offers security level 2, but Annex A offers security level 1."
    },
    "7.1": {
     "verdict": "silent",
@@ -497,8 +497,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "No bid validity period is stated anywhere in the quote."
+    "second": false,
+    "reason": "The quote does not state how long the offer remains open for acceptance."
    },
    "7.2": {
     "verdict": "shortfall",
@@ -506,8 +506,8 @@
     "outdated": true,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Delivery is 4 weeks later than required."
+    "second": false,
+    "reason": "Delivery in 30 weeks is later than the required 26 weeks."
    },
    "7.3": {
     "verdict": "met",
@@ -515,8 +515,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The warranty is longer than required and starts at taking-over."
+    "second": false,
+    "reason": "A 36-month warranty from taking-over exceeds the 24-month requirement."
    },
    "7.4": {
     "verdict": "met",
@@ -524,26 +524,26 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The bond matches the required type, amount and validity."
+    "second": false,
+    "reason": "The on-demand bond of 10% valid until taking-over matches the requirement."
    },
    "7.5": {
-    "verdict": "shortfall",
-    "passage": "The seller accepts no damages for late delivery, whatever the cause.",
+    "verdict": "contradicted",
+    "passage": "We accept delay damages of 0.5% per week, up to 10%",
     "outdated": false,
-    "against": "",
+    "against": "The Seller accepts no damages for late delivery, whatever the cause.",
     "option_price": null,
-    "second": true,
-    "reason": "Article 14 of the attached terms rejects late-delivery damages, contradicting the 0.5% per week up to 10% accepted in Section 7."
+    "second": false,
+    "reason": "Section 7 accepts delay damages, but Annex B Article 13 excludes all damages for late delivery."
    },
    "7.6": {
-    "verdict": "shortfall",
-    "passage": "Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch.",
+    "verdict": "contradicted",
+    "passage": "For the whole duration of the contract, our prices remain fixed and firm.",
     "outdated": false,
-    "against": "",
+    "against": "Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch.",
     "option_price": null,
-    "second": true,
-    "reason": "Article 14 of the attached terms allows price adjustment, contradicting the fixed and firm statement in Section 4."
+    "second": false,
+    "reason": "The quote says prices are fixed and firm, but Annex B Article 14 allows price adjustment for raw materials and exchange rates."
    },
    "7.7": {
     "verdict": "shortfall",
@@ -551,8 +551,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The advance payment is three times the permitted maximum, although it is backed by a bank guarantee."
+    "second": false,
+    "reason": "The advance payment of 30% exceeds the 10% maximum, although it is covered by a bank guarantee."
    },
    "7.8": {
     "verdict": "met",
@@ -560,28 +560,28 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
+    "second": false,
     "reason": "On-site training for 6 operators is included in the price."
    },
    "7.9": {
     "verdict": "excluded",
-    "passage": "Spare parts for two years of operation | Not included, to be provided by others",
+    "passage": "Not included, to be provided by others",
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The quote expressly excludes the two-year spare parts."
+    "second": false,
+    "reason": "Two years of spare parts are expressly excluded from the offer and left to others."
    }
   },
   "swg/a": {
    "4.1": {
-    "verdict": "contradicted",
+    "verdict": "met",
     "passage": "The equipment is rated 36 kV, with 170 kV lightning impulse withstand.",
     "outdated": false,
-    "against": "Offer: 33 kV switchgear",
+    "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The offer heading specifies 33 kV, a lower voltage than the required 36 kV rating."
+    "second": false,
+    "reason": "Rated 36 kV with 170 kV lightning impulse withstand, although the headings call the switchgear 33 kV."
    },
    "4.2": {
     "verdict": "met",
@@ -589,8 +589,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "40 kA for 3 s exceeds the minimum."
+    "second": false,
+    "reason": "40 kA for 3 seconds exceeds the required 31.5 kA for 3 seconds."
    },
    "4.3": {
     "verdict": "shortfall",
@@ -598,8 +598,8 @@
     "outdated": true,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "1,250 A is below the required 2,000 A."
+    "second": false,
+    "reason": "The busbars are rated 1,250 A, below the required 2,000 A continuous at 40 °C."
    },
    "4.4": {
     "verdict": "shortfall",
@@ -607,8 +607,8 @@
     "outdated": true,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The internal arc current is 25 kA, below 31.5 kA."
+    "second": false,
+    "reason": "The offered arc classification is for 25 kA, below the required 31.5 kA for 1 second."
    },
    "4.5": {
     "verdict": "met",
@@ -616,8 +616,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Dry air insulation is free of fluorinated gases."
+    "second": false,
+    "reason": "Dry air insulation with no SF6 or other fluorinated gases."
    },
    "4.6": {
     "verdict": "met",
@@ -625,8 +625,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Both the category and the partition class are stated."
+    "second": false,
+    "reason": "Offers LSC2B with partition class PM as required."
    },
    "4.7": {
     "verdict": "shortfall",
@@ -634,8 +634,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Endurance class is M1, not the required M2."
+    "second": false,
+    "reason": "Vacuum and withdrawable are offered, but endurance class M1 is below the required M2."
    },
    "4.8": {
     "verdict": "contradicted",
@@ -643,8 +643,8 @@
     "outdated": false,
     "against": "Protection relays with Modbus TCP",
     "option_price": null,
-    "second": true,
-    "reason": "Specifying Modbus TCP for protection relays contradicts the requirement that they communicate using IEC 61850 Edition 2."
+    "second": false,
+    "reason": "Section 5 claims IEC 61850 Edition 2, but Annex A states the relay communication is Modbus TCP."
    },
    "4.10": {
     "verdict": "met",
@@ -652,8 +652,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "7 ms is within the 10 ms limit."
+    "second": false,
+    "reason": "Optical arc flash detection trips in 7 ms, within the 10 ms limit."
    },
    "5.1": {
     "verdict": "met",
@@ -661,8 +661,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Accredited certificates no older than 5 years are stated as enclosed."
+    "second": false,
+    "reason": "Accredited type test certificates no older than 5 years are enclosed with the offer."
    },
    "5.2": {
     "verdict": "met",
@@ -670,17 +670,17 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "30 working days of supervision are included."
+    "second": false,
+    "reason": "Supervision of installation and commissioning on site for 30 working days is included."
    },
    "5.3": {
     "verdict": "excluded",
-    "passage": "**BIM model:** not included, to be provided by others.",
+    "passage": "BIM model: not included, to be provided by others.",
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The BIM model is expressly left to others."
+    "second": false,
+    "reason": "The BIM model is expressly excluded and left to others."
    },
    "7.1": {
     "verdict": "met",
@@ -688,26 +688,26 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Validity is 90 days from the closing date."
+    "second": false,
+    "reason": "The offer stays open for acceptance for 90 days from the closing date."
    },
    "7.2": {
-    "verdict": "needs_review",
-    "passage": "Delivery of the goods is made EXW the seller's works. Delivery dates stated by the seller are estimates only and do not bind the seller.",
+    "verdict": "contradicted",
+    "passage": "We will deliver DAP site, 40 weeks after purchase order.",
     "outdated": false,
-    "against": "",
+    "against": "The goods are delivered EXW the seller's works. Delivery dates are estimates and do not bind the seller.",
     "option_price": null,
-    "second": true,
-    "reason": "Section 7 offers DAP in 40 weeks, but Annex B states EXW and non-binding dates, with no stated order of precedence."
+    "second": false,
+    "reason": "DAP delivery in 40 weeks is offered, but the terms say goods are delivered EXW and delivery dates do not bind the seller."
    },
    "7.3": {
-    "verdict": "shortfall",
-    "passage": "Any claim relating to defects in the goods is subject to the limitation that it must be notified to the seller in writing within 12 months of dispatch from the works.",
+    "verdict": "contradicted",
+    "passage": "The warranty runs for 5 years, and its starting point is taking-over.",
     "outdated": false,
-    "against": "",
+    "against": "Warranty claims are limited to defects notified within 12 months of dispatch from the works, and any later notice shall not be considered.",
     "option_price": null,
-    "second": true,
-    "reason": "Section 8 offers 5 years from taking-over, but Annex B bars defect claims notified more than 12 months after dispatch."
+    "second": false,
+    "reason": "A 5-year warranty from taking-over is offered, but the terms limit warranty claims to 12 months from dispatch."
    },
    "7.4": {
     "verdict": "met",
@@ -715,17 +715,17 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The bond matches in type, amount and validity."
+    "second": false,
+    "reason": "An on-demand bond for 10% of the contract price valid until taking-over is offered."
    },
    "7.5": {
-    "verdict": "met",
+    "verdict": "contradicted",
     "passage": "We accept delay damages at a rate of 0.5% per week, up to 10%.",
     "outdated": false,
-    "against": "",
+    "against": "Delivery dates are estimates and do not bind the seller.",
     "option_price": null,
-    "second": true,
-    "reason": "Rate and cap match, although the quote does not name the contract price as the base."
+    "second": false,
+    "reason": "Delay damages at 0.5% per week up to 10% are accepted, but the terms say delivery dates do not bind the seller, which undercuts any delay to charge against."
    },
    "7.6": {
     "verdict": "silent",
@@ -733,8 +733,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Nothing says whether prices are fixed or subject to escalation; the general compliance statement does not count."
+    "second": false,
+    "reason": "The quote says nothing about fixed prices or the absence of indexation or escalation."
    },
    "7.7": {
     "verdict": "met",
@@ -742,8 +742,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The advance is 10% and covered by a bank guarantee."
+    "second": false,
+    "reason": "States a 10% advance payment against a bank guarantee, within the limit."
    },
    "7.8": {
     "verdict": "met",
@@ -751,28 +751,28 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "On-site training for 8 operators is in the price."
+    "second": false,
+    "reason": "On-site training for 8 operators is included in the price."
    },
    "7.9": {
     "verdict": "option",
-    "passage": "**Spare parts for two years of operation:** offered as an option at EUR 32,800, not in the total price.",
+    "passage": "Spare parts for two years of operation: offered as an option at EUR 32,800, not in the total price.",
     "outdated": false,
     "against": "",
     "option_price": 32800,
-    "second": true,
-    "reason": "Spare parts cost extra and are outside the total."
+    "second": false,
+    "reason": "Two years of spare parts are offered only as an extra at EUR 32,800, outside the total price."
    }
   },
   "swg/b": {
    "4.1": {
-    "verdict": "contradicted",
+    "verdict": "met",
     "passage": "The switchboards we propose carry a rated voltage of 36 kV, and their insulation is designed to withstand a lightning impulse of 170 kV.",
     "outdated": false,
-    "against": "two 33 kV metal-enclosed switchboards",
+    "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The offer scope describes the switchboards as 33 kV, a lower rated voltage than the 36 kV the requirement and commitment state."
+    "second": false,
+    "reason": "The quote offers 36 kV rated voltage with a 170 kV lightning impulse withstand, as required. The offer title says 33 kV, but the rating itself is 36 kV."
    },
    "4.2": {
     "verdict": "met",
@@ -780,8 +780,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "40 kA for 3 s exceeds the minimum."
+    "second": false,
+    "reason": "40 kA for 3 seconds exceeds the required 31.5 kA for 3 seconds."
    },
    "4.3": {
     "verdict": "shortfall",
@@ -789,8 +789,8 @@
     "outdated": true,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "1,250 A is below the required 2,000 A."
+    "second": false,
+    "reason": "The busbars are rated 1,250 A continuous, below the required 2,000 A at 40 °C."
    },
    "4.4": {
     "verdict": "shortfall",
@@ -798,8 +798,8 @@
     "outdated": true,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The arc classification is at 25 kA, not 31.5 kA."
+    "second": false,
+    "reason": "The internal arc classification is IAC AFLR for 25 kA, below the required 31.5 kA for 1 second."
    },
    "4.5": {
     "verdict": "met",
@@ -807,8 +807,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The insulation medium is free of SF6 and other fluorinated gases."
+    "second": false,
+    "reason": "The insulation is dry air with no SF6 or other fluorinated gases, as required."
    },
    "4.6": {
     "verdict": "silent",
@@ -816,8 +816,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Neither LSC category nor partition class is stated anywhere in the quote."
+    "second": false,
+    "reason": "The quote does not mention loss of service continuity category LSC2B or partition class PM."
    },
    "4.7": {
     "verdict": "shortfall",
@@ -825,8 +825,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Endurance class M1 is offered instead of M2."
+    "second": false,
+    "reason": "The breakers are vacuum and withdrawable, but mechanical endurance class M1 is below the required M2."
    },
    "4.8": {
     "verdict": "met",
@@ -834,8 +834,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The relays use IEC 61850 Edition 2."
+    "second": false,
+    "reason": "The relays work to IEC 61850 Edition 2, as required."
    },
    "4.10": {
     "verdict": "silent",
@@ -843,35 +843,35 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "No optical arc flash detection is mentioned; partial discharge monitoring is a different function."
+    "second": false,
+    "reason": "The quote describes partial discharge monitoring only; it does not offer an optical arc flash detection system or a 10 ms trip time."
    },
    "5.1": {
     "verdict": "met",
-    "passage": "you will find enclosed accredited type test certificates dating from the last 5 years.",
+    "passage": "In support of the technical offer, you will find enclosed accredited type test certificates dating from the last 5 years.",
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Accredited certificates within the age limit are stated as enclosed with the bid."
+    "second": false,
+    "reason": "Accredited type test certificates from the last 5 years are enclosed with the offer, as required."
    },
    "5.2": {
-    "verdict": "shortfall",
-    "passage": "| Supervision of installation and commissioning on site | 15 working days |",
+    "verdict": "contradicted",
+    "passage": "we have included 30 working days of on-site supervision covering installation and commissioning.",
     "outdated": false,
-    "against": "",
+    "against": "Supervision of installation and commissioning on site for 15 working days",
     "option_price": null,
-    "second": true,
-    "reason": "The data sheet gives 15 working days, contradicting the 30 in the cover letter, so 30 is not firmly committed."
+    "second": false,
+    "reason": "The letter promises 30 working days, but the Annex A data sheet states 15 working days, which is below the required 30."
    },
    "5.3": {
     "verdict": "met",
-    "passage": "Our engineering deliverables include a BIM model at LOD 400",
+    "passage": "Our engineering deliverables include a BIM model at LOD 400, which your design team can use in coordinating the substation.",
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "A LOD 400 BIM model is included."
+    "second": false,
+    "reason": "A BIM model at LOD 400 is included, as required."
    },
    "7.1": {
     "verdict": "met",
@@ -879,8 +879,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Validity is 90 days from the closing date."
+    "second": false,
+    "reason": "The offer stays open for 90 days from the closing date, as required."
    },
    "7.2": {
     "verdict": "met",
@@ -888,8 +888,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "266 days is 38 weeks, within the 40-week limit."
+    "second": false,
+    "reason": "Delivery on DAP terms in 266 days (about 38 weeks) is within the 40-week requirement."
    },
    "7.3": {
     "verdict": "shortfall",
@@ -897,17 +897,17 @@
     "outdated": true,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The start date is right but 36 months is less than 60."
+    "second": false,
+    "reason": "The warranty is 36 months from taking-over, below the required 60 months."
    },
    "7.4": {
     "verdict": "met",
-    "passage": "we will furnish an on-demand performance bond with a value of 10% of the contract price, and this bond will remain valid until taking-over.",
+    "passage": "As security for our performance, we will furnish an on-demand performance bond with a value of 10% of the contract price, and this bond will remain valid until taking-over.",
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The bond type, value and validity all match."
+    "second": false,
+    "reason": "An on-demand performance bond of 10% valid until taking-over is offered, as required."
    },
    "7.5": {
     "verdict": "shortfall",
@@ -915,26 +915,26 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The cap is 5% instead of 10%."
+    "second": false,
+    "reason": "The rate of 0.5% per week matches, but the cap is 5%, below the required 10% total."
    },
    "7.6": {
-    "verdict": "shortfall",
-    "passage": "The prices are adjusted for changes in raw material costs and exchange rates between order and dispatch.",
+    "verdict": "contradicted",
+    "passage": "These prices are fixed and firm for the duration of the contract, which gives your project team a settled figure to plan around.",
     "outdated": false,
-    "against": "",
+    "against": "Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch, and each adjustment shall be recorded in writing with its basis.",
     "option_price": null,
-    "second": true,
-    "reason": "Article 14 of the terms allows price adjustment, contradicting the fixed-price statement in the letter."
+    "second": false,
+    "reason": "The letter promises fixed prices, but the terms of sale allow adjustments for raw material costs and exchange rates."
    },
    "7.7": {
-    "verdict": "shortfall",
-    "passage": "40% of the price is payable with the order, without security.",
+    "verdict": "contradicted",
+    "passage": "We ask for an advance payment of 10%, which we will secure with a bank guarantee.",
     "outdated": false,
-    "against": "",
+    "against": "40% of the price is payable with the order, without security, and receipt of that amount shall be recorded against the order reference.",
     "option_price": null,
-    "second": true,
-    "reason": "Article 14 requires 40% unsecured with the order, contradicting the 10% guaranteed advance in the letter."
+    "second": false,
+    "reason": "The letter asks for 10% secured by a bank guarantee, but the terms of sale require 40% payable with the order without security."
    },
    "7.8": {
     "verdict": "excluded",
@@ -942,28 +942,28 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Training is expressly left to others."
+    "second": false,
+    "reason": "On-site training for 8 operators is expressly excluded and left to others."
    },
    "7.9": {
     "verdict": "option",
-    "passage": "we can supply spare parts to cover two years of operation. This is offered as an option at EUR 61,900, which is not included in the total price above.",
+    "passage": "This is offered as an option at EUR 61,900, which is not included in the total price above.",
     "outdated": false,
     "against": "",
     "option_price": 61900,
-    "second": true,
-    "reason": "Two years of spares are offered only at extra cost."
+    "second": false,
+    "reason": "The two years of spare parts are offered only as an extra option at EUR 61,900, outside the total price."
    }
   },
   "swg/c": {
    "4.1": {
-    "verdict": "contradicted",
+    "verdict": "met",
     "passage": "Switchgear is rated 36 kV with 170 kV lightning impulse withstand",
     "outdated": false,
-    "against": "## Offer for 33 kV Switchgear",
+    "against": "",
     "option_price": null,
     "second": false,
-    "reason": "The offer is for 33 kV switchgear, a lower rated voltage than the 36 kV the requirement and commitment specify."
+    "reason": "The quote offers 36 kV rating with 170 kV lightning impulse withstand, consistent with Annex A."
    },
    "4.2": {
     "verdict": "met",
@@ -972,7 +972,7 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "Quote offers 40 kA for 3 seconds, which exceeds the 31.5 kA requirement for the same duration."
+    "reason": "The quote offers 40 kA for 3 seconds, above the 31.5 kA required."
    },
    "4.3": {
     "verdict": "met",
@@ -980,8 +980,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "2.5 kA at 40 °C exceeds the required 2,000 A."
+    "second": false,
+    "reason": "2.5 kA (2,500 A) at 40 °C exceeds the 2,000 A required."
    },
    "4.4": {
     "verdict": "shortfall",
@@ -990,7 +990,7 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "Quote offers IAC AFLR at 25 kA, below the required 31.5 kA; the 1 s duration matches."
+    "reason": "The quote offers IAC AFLR for 25 kA, below the 31.5 kA required; the 1 second duration matches."
    },
    "4.5": {
     "verdict": "met",
@@ -999,7 +999,7 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "Quote uses dry air, free of SF6 and all fluorinated gases, which meets the fluorinated-gas-free requirement."
+    "reason": "The insulation medium is dry air, free of SF6 and fluorinated gases."
    },
    "4.6": {
     "verdict": "met",
@@ -1008,7 +1008,7 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "Quote states LSC2B with partition class PM, matching the requirement exactly."
+    "reason": "The quote states LSC2B with partition class PM."
    },
    "4.7": {
     "verdict": "met",
@@ -1017,7 +1017,7 @@
     "against": "",
     "option_price": null,
     "second": false,
-    "reason": "Quote offers vacuum, withdrawable breakers with M2 endurance class; the 'M' class denotes mechanical endurance, though the word 'mechanical' is not written out."
+    "reason": "Vacuum, withdrawable breakers with endurance class M2 are offered."
    },
    "4.8": {
     "verdict": "met",
@@ -1025,8 +1025,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The required edition is offered."
+    "second": false,
+    "reason": "The quote offers protection relays with IEC 61850 Edition 2."
    },
    "4.10": {
     "verdict": "silent",
@@ -1034,8 +1034,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "No optical arc flash detection or trip time is mentioned; the IAC internal arc classification is a different matter."
+    "second": false,
+    "reason": "The quote mentions only continuous partial discharge monitoring, not an optical arc flash detection system with a 10 ms trip."
    },
    "5.1": {
     "verdict": "met",
@@ -1043,8 +1043,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The quote states that accredited certificates from the last 5 years are enclosed."
+    "second": false,
+    "reason": "The quote says accredited type test certificates from the last 5 years are enclosed with the offer."
    },
    "5.2": {
     "verdict": "met",
@@ -1052,26 +1052,26 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Supervision for the required 30 working days is within the site services."
+    "second": false,
+    "reason": "The quote includes 30 working days of supervision of installation and commissioning on site."
    },
    "5.3": {
-    "verdict": "shortfall",
-    "passage": "| BIM model | LOD 300 |",
+    "verdict": "contradicted",
+    "passage": "We shall provide a BIM model at LOD 400",
     "outdated": false,
-    "against": "",
+    "against": "BIM model level | LOD 300",
     "option_price": null,
-    "second": true,
-    "reason": "Annex A states LOD 300, contradicting the LOD 400 in section 4.2, so LOD 400 is not firmly committed and needs clarification."
+    "second": false,
+    "reason": "Section 4.2 promises LOD 400, but Annex A states the BIM model level is LOD 300."
    },
    "7.1": {
-    "verdict": "shortfall",
-    "passage": "The Seller may withdraw or change this offer at any time prior to the Buyer's written acceptance.",
+    "verdict": "contradicted",
+    "passage": "Our offer is valid for 90 days from the closing date",
     "outdated": false,
-    "against": "",
+    "against": "offers lapse after 30 days",
     "option_price": null,
-    "second": true,
-    "reason": "Section 6.4 states 90 days from the closing date, but Annex B Article 1 lets the Seller withdraw or change the offer before acceptance, so it is not held open."
+    "second": false,
+    "reason": "Section 6.4 promises 90 days, but Annex B Article 1 says offers lapse after 30 days and the seller may withdraw or change an offer at any time."
    },
    "7.2": {
     "verdict": "met",
@@ -1079,8 +1079,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "DAP site delivery in 40 weeks from the purchase order matches the requirement."
+    "second": false,
+    "reason": "The quote commits to DAP site delivery 40 weeks after purchase order."
    },
    "7.3": {
     "verdict": "met",
@@ -1088,8 +1088,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "5 years equals 60 months and starts at taking-over."
+    "second": false,
+    "reason": "A 5-year warranty from taking-over is offered, meeting the 60 months requirement."
    },
    "7.4": {
     "verdict": "met",
@@ -1097,8 +1097,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The bond type, amount and validity all match."
+    "second": false,
+    "reason": "The quote offers an on-demand bond for 10% valid until taking-over."
    },
    "7.5": {
     "verdict": "shortfall",
@@ -1106,17 +1106,17 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The cap is 5% instead of 10%."
+    "second": false,
+    "reason": "The rate matches, but the cap is 5% instead of the required 10% total."
    },
    "7.6": {
     "verdict": "met",
-    "passage": "we confirm prices fixed and firm for the duration of the contract",
+    "passage": "we confirm prices fixed and firm for the duration of the contract.",
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Prices are confirmed fixed and firm for the contract duration, with no index or escalation clause anywhere in the quote."
+    "second": false,
+    "reason": "The quote confirms fixed and firm prices for the contract duration; no index or escalation is mentioned. Article 1 allows changes only to pre-acceptance offers."
    },
    "7.7": {
     "verdict": "met",
@@ -1124,8 +1124,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "The advance is stated, is within 10% and is covered by a bank guarantee."
+    "second": false,
+    "reason": "The quote states a 10% advance payment against a bank guarantee, which is within the limit."
    },
    "7.8": {
     "verdict": "option",
@@ -1133,8 +1133,8 @@
     "outdated": false,
     "against": "",
     "option_price": 57800,
-    "second": true,
-    "reason": "Training is offered only at an extra price outside the total."
+    "second": false,
+    "reason": "Operator training is offered only as an optional extra at EUR 57,800, outside the total price."
    },
    "7.9": {
     "verdict": "met",
@@ -1142,8 +1142,8 @@
     "outdated": false,
     "against": "",
     "option_price": null,
-    "second": true,
-    "reason": "Two years of manufacturer-recommended spares are included in the price."
+    "second": false,
+    "reason": "Manufacturer-recommended spares for two years are included in the price."
    }
   }
  },
@@ -1165,7 +1165,7 @@
     "clause": "4.3",
     "verdict": "met",
     "passage": "The containerised design achieves a sound pressure of 70 dB(A) at 7 m, full load.",
-    "reason": "This meets the 70 dB(A) limit set by Addendum 2."
+    "reason": "This meets the revised limit of 70 dB(A)."
    },
    "4.4": {
     "clause": "4.4",
@@ -1183,7 +1183,7 @@
     "clause": "4.6",
     "verdict": "shortfall",
     "passage": "Synchronising and load-sharing controls for six sets with a single master controller",
-    "reason": "The data sheet's single master controller conflicts with the letter's redundant controllers, and the less favourable statement counts."
+    "reason": "Annex A gives a single master controller, contradicting the redundant controllers in section 5.2, and the less favourable statement counts."
    },
    "4.8": {
     "clause": "4.8",
@@ -1201,61 +1201,61 @@
     "clause": "5.1",
     "verdict": "option",
     "passage": "Witnessed factory acceptance testing: offered as an option at EUR 65,700, not in the total price.",
-    "reason": "The witnessed factory test is priced outside the total."
+    "reason": "Witnessed factory testing is priced outside the total, and no 4-hour full-load test is otherwise committed."
    },
    "5.2": {
     "clause": "5.2",
     "verdict": "met",
     "passage": "Our offer includes a site load bank test of the complete plant with load banks provided by us.",
-    "reason": "The test and the Supplier's load banks are both included."
+    "reason": "The test and Supplier-provided load banks are both included."
    },
    "5.3": {
     "clause": "5.3",
-    "verdict": "shortfall",
-    "passage": "| Documentation language | English |",
-    "reason": "The data sheet gives English only, which conflicts with the letter's English and Turkish manuals, and the less favourable statement counts."
+    "verdict": "met",
+    "passage": "You will receive operating manuals in English and Turkish.",
+    "reason": "Both required languages are committed."
    },
    "5.4": {
     "clause": "5.4",
     "verdict": "met",
     "passage": "The plant uses network controllers certified to IEC 62443-4-2, security level 2.",
-    "reason": "The certification and security level match the requirement."
+    "reason": "The required certification and security level are stated."
    },
    "7.1": {
     "clause": "7.1",
     "verdict": "met",
     "passage": "This is an offer valid for 120 days from the closing date.",
-    "reason": "Validity matches the 120 days required."
+    "reason": "Validity matches the 120-day minimum."
    },
    "7.2": {
     "clause": "7.2",
     "verdict": "met",
     "passage": "Our delivery term and period are delivery DAP site 26 weeks after purchase order.",
-    "reason": "This meets the 26 weeks DAP set by Addendum 2."
+    "reason": "This meets the revised 26-week DAP requirement."
    },
    "7.3": {
     "clause": "7.3",
     "verdict": "met",
     "passage": "The plant carries a warranty of 24 months starting at taking-over.",
-    "reason": "Both the period and the start date match."
+    "reason": "Both the duration and the start date match."
    },
    "7.4": {
     "clause": "7.4",
     "verdict": "shortfall",
-    "passage": "The seller does not issue on-demand bonds; a letter from the parent company is available instead.",
-    "reason": "Annex B Article 14 withdraws the on-demand bond promised in the letter."
+    "passage": "The seller does not issue on-demand bonds.",
+    "reason": "Annex B Article 12 takes back the on-demand bond promised in section 10.1."
    },
    "7.5": {
     "clause": "7.5",
     "verdict": "met",
     "passage": "For late performance, delay damages of 0.5% per week up to 10% are accepted.",
-    "reason": "The rate and cap match the requirement."
+    "reason": "The weekly rate and total cap match the requirement."
    },
    "7.6": {
     "clause": "7.6",
     "verdict": "shortfall",
     "passage": "Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch.",
-    "reason": "Annex B Article 14 takes back the fixed and firm price stated in the letter."
+    "reason": "Annex B Article 13 contradicts the fixed and firm price in section 8."
    },
    "7.7": {
     "clause": "7.7",
@@ -1267,13 +1267,13 @@
     "clause": "7.8",
     "verdict": "excluded",
     "passage": "On-site training for 6 operators: not included, to be provided by others.",
-    "reason": "Training is expressly left out and assigned to others."
+    "reason": "Training is left out of the offer."
    },
    "7.9": {
     "clause": "7.9",
     "verdict": "met",
     "passage": "The manufacturer's recommended spare parts for two years are included in the price.",
-    "reason": "Two years of recommended spares are included in the price."
+    "reason": "The recommended two-year spares are included in the price."
    }
   },
   "gen/b": {
@@ -1281,25 +1281,25 @@
     "clause": "4.1",
     "verdict": "shortfall",
     "passage": "rated to deliver 2,000 kVA prime power per set at 40 °C ambient",
-    "reason": "Addendum 1 requires at least 2,250 kVA at 45 °C, and the offer is lower on both rating and ambient."
+    "reason": "Addendum 1 requires at least 2,250 kVA at 45 °C."
    },
    "4.2": {
     "clause": "4.2",
     "verdict": "met",
     "passage": "our sets go from start to rated load in 15 seconds from mains failure signal",
-    "reason": "This matches the 15-second limit, and Annex A agrees."
+    "reason": "This matches the 15-second limit."
    },
    "4.3": {
     "clause": "4.3",
     "verdict": "shortfall",
-    "passage": "| Sound pressure | 75 dB(A) at 7 m, full load |",
-    "reason": "The letter states 68 dB(A) but the data sheet states 75 dB(A), and the less favourable figure exceeds the revised 70 dB(A) limit."
+    "passage": "75 dB(A) at 7 m, full load",
+    "reason": "The data sheet's 75 dB(A) overrides the letter's 68 dB(A) and exceeds the revised 70 dB(A) limit."
    },
    "4.4": {
     "clause": "4.4",
-    "verdict": "met",
-    "passage": "a double-walled day tank for 12 hours at full load",
-    "reason": "This meets the 12 hours required by Addendum 1."
+    "verdict": "shortfall",
+    "passage": "Skid-mounted base frame",
+    "reason": "The 12-hour double-walled tank is offered, but the data sheet shows a skid-mounted set rather than a container to house it, contrary to the letter's \"containerised\"."
    },
    "4.5": {
     "clause": "4.5",
@@ -1310,50 +1310,50 @@
    "4.6": {
     "clause": "4.6",
     "verdict": "shortfall",
-    "passage": "we include synchronising and load-sharing controls for six sets with a single master controller",
-    "reason": "Redundant master controllers are required, but only one is offered."
+    "passage": "with a single master controller",
+    "reason": "Redundant master controllers are required."
    },
    "4.8": {
     "clause": "4.8",
     "verdict": "met",
     "passage": "Cooling is provided by a set-mounted radiator, which allows full load without derating at the specified ambient.",
-    "reason": "A set-mounted radiator without derating is committed, although the ambient is not stated here and the rating in the letter is at 40 °C, so confirmation at 45 °C is advisable."
+    "reason": "A set-mounted radiator without derating is offered, though \"specified ambient\" should be confirmed as 45 °C because the letter rates the set at 40 °C."
    },
    "4.9": {
     "clause": "4.9",
     "verdict": "met",
     "passage": "a fuel polishing system at 40 litres per minute",
-    "reason": "This meets the minimum flow of 40 litres per minute."
+    "reason": "This meets the minimum flow."
    },
    "5.1": {
     "clause": "5.1",
     "verdict": "option",
     "passage": "witnessed factory acceptance testing is offered as an option at EUR 147,900, not in the total price",
-    "reason": "The factory test is an extra outside the total, and its 4-hour full-load duration and coverage of each set are not stated."
+    "reason": "The test is priced outside the total, and neither the 4-hour full-load duration nor coverage of each set is stated."
    },
    "5.2": {
     "clause": "5.2",
     "verdict": "met",
     "passage": "We will therefore carry out a site load bank test of the complete plant with load banks provided by us.",
-    "reason": "The complete plant is tested with Supplier-provided load banks."
+    "reason": "The complete plant test with Supplier load banks is committed."
    },
    "5.3": {
     "clause": "5.3",
     "verdict": "met",
     "passage": "our operating manuals will be supplied in English and Turkish",
-    "reason": "Both required languages are committed."
+    "reason": "Both languages are covered."
    },
    "5.4": {
     "clause": "5.4",
     "verdict": "met",
     "passage": "the network controllers we supply are certified to IEC 62443-4-2, security level 2",
-    "reason": "This matches the standard and security level added by Addendum 2."
+    "reason": "This matches the required certification and level."
    },
    "7.1": {
     "clause": "7.1",
     "verdict": "met",
-    "passage": "its validity period, which runs for 120 days from the closing date",
-    "reason": "This matches the 120-day minimum."
+    "passage": "runs for 120 days from the closing date",
+    "reason": "This matches the minimum validity."
    },
    "7.2": {
     "clause": "7.2",
@@ -1365,43 +1365,43 @@
     "clause": "7.3",
     "verdict": "shortfall",
     "passage": "Warranty claims are limited to defects notified within 12 months of dispatch from the works.",
-    "reason": "Annex B undercuts the letter's 36 months from taking-over, limiting claims to 12 months from dispatch."
+    "reason": "The terms of sale undercut the letter's 36 months from taking-over."
    },
    "7.4": {
     "clause": "7.4",
     "verdict": "met",
     "passage": "we will provide an on-demand performance bond for 10% of the contract price, valid until taking-over",
-    "reason": "The bond type, amount and validity all match."
+    "reason": "Type, amount and validity all match."
    },
    "7.5": {
     "clause": "7.5",
     "verdict": "met",
     "passage": "we accept delay damages of 0.5% per week up to 10%",
-    "reason": "The rate and cap match, though the quote does not expressly say the percentages are of the contract price."
+    "reason": "The rate and cap match the requirement."
    },
    "7.6": {
     "clause": "7.6",
     "verdict": "met",
     "passage": "our prices are fixed and firm for the duration of the contract",
-    "reason": "Prices are fixed and firm for the whole contract, and no index or escalation term appears in the quote."
+    "reason": "Prices are fixed and firm, and no index or escalation term appears in the quote."
    },
    "7.7": {
     "clause": "7.7",
     "verdict": "silent",
     "passage": "",
-    "reason": "The quote states no advance payment requirement and mentions no bank guarantee."
+    "reason": "The quote states no advance payment requirement and mentions no guarantee for one."
    },
    "7.8": {
     "clause": "7.8",
     "verdict": "met",
     "passage": "The price includes on-site training for 6 operators",
-    "reason": "On-site training for 6 operators is included in the price."
+    "reason": "Training for six operators is included in the price."
    },
    "7.9": {
     "clause": "7.9",
     "verdict": "met",
     "passage": "we have also included in the price the manufacturer's recommended spare parts for two years",
-    "reason": "The recommended two-year spares are included in the price."
+    "reason": "Recommended two-year spares are included in the price."
    }
   },
   "gen/c": {
@@ -1409,13 +1409,13 @@
     "clause": "4.1",
     "verdict": "shortfall",
     "passage": "Each set delivers 2,000 kVA prime power at 40 °C ambient",
-    "reason": "Addendum 1 requires at least 2,250 kVA at 45 °C."
+    "reason": "Addendum 1 requires at least 2,250 kVA at 45 °C, and the offer is 2,000 kVA at 40 °C."
    },
    "4.2": {
     "clause": "4.2",
     "verdict": "met",
     "passage": "From the mains failure signal, rated load is reached in 15 seconds",
-    "reason": "This meets the 15-second limit."
+    "reason": "Rated load is reached within the required 15 seconds of the mains failure signal."
    },
    "4.3": {
     "clause": "4.3",
@@ -1427,19 +1427,19 @@
     "clause": "4.4",
     "verdict": "met",
     "passage": "Double-walled construction, with capacity for 12 hours of operation at full load",
-    "reason": "This meets the revised 12-hour double-walled day tank requirement."
+    "reason": "The day tank is double-walled and meets the revised 12-hour endurance."
    },
    "4.5": {
     "clause": "4.5",
     "verdict": "met",
     "passage": "The engines hold certification to EU Stage V",
-    "reason": "Stage V exceeds the Stage II minimum."
+    "reason": "EU Stage V is stricter than the required Stage II minimum."
    },
    "4.6": {
     "clause": "4.6",
     "verdict": "silent",
     "passage": "",
-    "reason": "The quote does not mention synchronising, load sharing or redundant master controllers."
+    "reason": "The quote says nothing about synchronising, load sharing or redundant master controllers."
    },
    "4.8": {
     "clause": "4.8",
@@ -1451,31 +1451,31 @@
     "clause": "4.9",
     "verdict": "met",
     "passage": "Fuel polishing system handling 40 litres per minute",
-    "reason": "This meets the 40 litres per minute minimum."
+    "reason": "The offered flow equals the required minimum of 40 litres per minute."
    },
    "5.1": {
     "clause": "5.1",
     "verdict": "option",
-    "passage": "Witnessed factory acceptance testing | EUR 62,800 | Offered as an option, not in the total price",
-    "reason": "Witnessed factory testing costs extra, and no 4-hour full-load test of each set is committed in the total."
+    "passage": "Offered as an option, not in the total price",
+    "reason": "Witnessed factory acceptance testing costs EUR 62,800 extra, and no 4-hour full-load test of each set is committed in the total."
    },
    "5.2": {
     "clause": "5.2",
     "verdict": "silent",
     "passage": "",
-    "reason": "The quote does not mention a site load bank test or load banks; the general \"Testing\" scope entry does not answer this."
+    "reason": "The general \"Testing\" scope entry does not mention a site load bank test or Supplier-provided load banks."
    },
    "5.3": {
     "clause": "5.3",
-    "verdict": "shortfall",
-    "passage": "| Manual language | English |",
-    "reason": "Annex A gives English only, which conflicts with the letter's English and Turkish, so the less favourable statement counts."
+    "verdict": "met",
+    "passage": "Supplied in the English and Turkish languages",
+    "reason": "Operating manuals are offered in both required languages."
    },
    "5.4": {
     "clause": "5.4",
     "verdict": "shortfall",
-    "passage": "Network controllers certified to IEC 62443-4-2, security level 1",
-    "reason": "Annex A states security level 1, overriding the letter's level 2."
+    "passage": "Certified to IEC 62443-4-2, security level 1",
+    "reason": "Annex A states level 1, which conflicts with the level 2 in section 2.3 and is less favourable."
    },
    "7.1": {
     "clause": "7.1",
@@ -1493,31 +1493,31 @@
     "clause": "7.3",
     "verdict": "met",
     "passage": "Period of 36 months, which starts at taking-over",
-    "reason": "This exceeds 24 months and starts at taking-over."
+    "reason": "The warranty exceeds 24 months and starts at taking-over."
    },
    "7.4": {
     "clause": "7.4",
     "verdict": "met",
     "passage": "An on-demand performance bond for 10% of the contract price, which stays valid until taking-over",
-    "reason": "This matches the required amount, type and validity."
+    "reason": "The bond matches the required type, amount and validity."
    },
    "7.5": {
     "clause": "7.5",
     "verdict": "shortfall",
-    "passage": "The seller accepts no damages for late delivery, whatever the cause.",
-    "reason": "Annex B Article 14 takes back the letter's acceptance of delay damages."
+    "passage": "The Seller accepts no damages for late delivery, whatever the cause.",
+    "reason": "Annex B Article 13 takes back the delay damages accepted in section 7."
    },
    "7.6": {
     "clause": "7.6",
     "verdict": "shortfall",
     "passage": "Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch.",
-    "reason": "Annex B Article 14 takes back the letter's fixed and firm price."
+    "reason": "Annex B Article 14 contradicts the fixed and firm price statement in section 4."
    },
    "7.7": {
     "clause": "7.7",
     "verdict": "shortfall",
     "passage": "30%, payable against a bank guarantee",
-    "reason": "The advance payment exceeds the 10% maximum."
+    "reason": "The advance of 30% exceeds the 10% maximum."
    },
    "7.8": {
     "clause": "7.8",
@@ -1529,7 +1529,7 @@
     "clause": "7.9",
     "verdict": "excluded",
     "passage": "Not included, to be provided by others",
-    "reason": "Two years of spare parts are left to others."
+    "reason": "The two-year spare parts are expressly excluded."
    }
   },
   "swg/a": {
@@ -1537,25 +1537,25 @@
     "clause": "4.1",
     "verdict": "met",
     "passage": "The equipment is rated 36 kV, with 170 kV lightning impulse withstand.",
-    "reason": "Both the rated voltage and the impulse withstand match, and the data sheet agrees."
+    "reason": "Both the rated voltage and the impulse withstand match the requirement."
    },
    "4.2": {
     "clause": "4.2",
     "verdict": "met",
     "passage": "For short-time duty, the figure is 40 kA for 3 seconds.",
-    "reason": "40 kA for 3 s exceeds the revised 31.5 kA for 3 s."
+    "reason": "40 kA for 3 s exceeds the revised 31.5 kA, and Annex A agrees."
    },
    "4.3": {
     "clause": "4.3",
     "verdict": "shortfall",
     "passage": "At an ambient of 40 °C, the main busbars carry 1,250 A continuous.",
-    "reason": "Addendum 2 raised the requirement to 2,000 A."
+    "reason": "1,250 A is below the 2,000 A required by Addendum 2."
    },
    "4.4": {
     "clause": "4.4",
     "verdict": "shortfall",
     "passage": "Each switchboard has an internal arc classification of IAC AFLR 25 kA 1 s.",
-    "reason": "Addendum 1 requires 31.5 kA for 1 s, and only 25 kA is offered."
+    "reason": "The arc rating is 25 kA, below the 31.5 kA required by Addendum 1."
    },
    "4.5": {
     "clause": "4.5",
@@ -1567,19 +1567,19 @@
     "clause": "4.6",
     "verdict": "met",
     "passage": "The service continuity category is LSC2B, and the partition class is PM.",
-    "reason": "The category and partition class match."
+    "reason": "Category and partition class both match."
    },
    "4.7": {
     "clause": "4.7",
     "verdict": "shortfall",
     "passage": "The circuit breakers are of the withdrawable vacuum type, in endurance class M1.",
-    "reason": "Mechanical endurance class M2 is required, and M1 is offered."
+    "reason": "Mechanical endurance class M1 is offered instead of M2."
    },
    "4.8": {
     "clause": "4.8",
     "verdict": "shortfall",
     "passage": "Protection relays with Modbus TCP",
-    "reason": "The data sheet states Modbus TCP, which conflicts with the letter's IEC 61850 Edition 2, so the less favourable statement counts."
+    "reason": "Annex A states Modbus TCP, which conflicts with the letter's IEC 61850 Edition 2 and is less favourable, so it counts."
    },
    "4.10": {
     "clause": "4.10",
@@ -1591,61 +1591,61 @@
     "clause": "5.1",
     "verdict": "met",
     "passage": "We enclose accredited type test certificates from the last 5 years.",
-    "reason": "The quote states that accredited certificates within the age limit are enclosed with the bid."
+    "reason": "The offer states that accredited certificates no older than 5 years are enclosed, although the certificates themselves are not in the text reviewed."
    },
    "5.2": {
     "clause": "5.2",
     "verdict": "met",
     "passage": "Our offer covers supervision of installation and commissioning on site, for a duration of 30 working days.",
-    "reason": "The required 30 working days of supervision are included."
+    "reason": "The required 30 working days are included."
    },
    "5.3": {
     "clause": "5.3",
     "verdict": "excluded",
-    "passage": "BIM model: ** not included, to be provided by others.",
-    "reason": "The BIM model added by Addendum 2 is left to others."
+    "passage": "BIM model: not included, to be provided by others.",
+    "reason": "The BIM model is expressly left to others."
    },
    "7.1": {
     "clause": "7.1",
     "verdict": "met",
     "passage": "You may accept this offer within 90 days from the closing date.",
-    "reason": "The validity is 90 days from the closing date."
+    "reason": "Validity is 90 days from the closing date."
    },
    "7.2": {
     "clause": "7.2",
     "verdict": "shortfall",
-    "passage": "Delivery of the goods is made EXW the seller's works. Delivery dates stated by the seller are estimates only and do not bind the seller.",
-    "reason": "The terms of sale take back the letter's DAP delivery in 40 weeks."
+    "passage": "The goods are delivered EXW the seller's works. Delivery dates are estimates and do not bind the seller.",
+    "reason": "Annex B Article 9 takes back the letter's DAP delivery within 40 weeks."
    },
    "7.3": {
     "clause": "7.3",
     "verdict": "shortfall",
-    "passage": "it must be notified to the seller in writing within 12 months of dispatch from the works.",
-    "reason": "This limits claims to 12 months from dispatch, undercutting the letter's 5 years from taking-over."
+    "passage": "Warranty claims are limited to defects notified within 12 months of dispatch from the works, and any later notice shall not be considered.",
+    "reason": "Annex B Article 6 cuts the letter's 5 years from taking-over to 12 months from dispatch."
    },
    "7.4": {
     "clause": "7.4",
     "verdict": "met",
     "passage": "As performance security, we provide an on-demand bond for 10% of the contract price, which remains valid until taking-over.",
-    "reason": "The bond type, amount and validity match."
+    "reason": "Bond type, amount and validity all match."
    },
    "7.5": {
     "clause": "7.5",
     "verdict": "met",
     "passage": "We accept delay damages at a rate of 0.5% per week, up to 10%.",
-    "reason": "The rate and cap match."
+    "reason": "Rate and cap match the requirement."
    },
    "7.6": {
     "clause": "7.6",
     "verdict": "silent",
     "passage": "",
-    "reason": "The quote does not say whether prices are fixed or subject to escalation."
+    "reason": "The quote gives prices but does not say whether they are fixed or subject to escalation."
    },
    "7.7": {
     "clause": "7.7",
     "verdict": "met",
     "passage": "We ask for an advance payment of 10%, made against a bank guarantee.",
-    "reason": "The advance is stated, is within 10% and is covered by a bank guarantee."
+    "reason": "The advance is stated, within the 10% limit and covered by a bank guarantee."
    },
    "7.8": {
     "clause": "7.8",
@@ -1656,8 +1656,8 @@
    "7.9": {
     "clause": "7.9",
     "verdict": "option",
-    "passage": "offered as an option at EUR 32,800, not in the total price.",
-    "reason": "The spare parts cost extra and are outside the total."
+    "passage": "Spare parts for two years of operation: offered as an option at EUR 32,800, not in the total price.",
+    "reason": "Spare parts are priced outside the total."
    }
   },
   "swg/b": {
@@ -1665,7 +1665,7 @@
     "clause": "4.1",
     "verdict": "met",
     "passage": "The switchboards we propose carry a rated voltage of 36 kV, and their insulation is designed to withstand a lightning impulse of 170 kV.",
-    "reason": "Both the 36 kV rating and the 170 kV impulse withstand are offered."
+    "reason": "Both the 36 kV rating and the 170 kV impulse withstand are committed."
    },
    "4.2": {
     "clause": "4.2",
@@ -1677,37 +1677,37 @@
     "clause": "4.3",
     "verdict": "shortfall",
     "passage": "The main busbars are sized for a continuous current of 1,250 A at 40 °C.",
-    "reason": "Addendum 2 requires at least 2,000 A."
+    "reason": "Addendum 2 raised the minimum to 2,000 A."
    },
    "4.4": {
     "clause": "4.4",
     "verdict": "shortfall",
-    "passage": "holds an internal arc classification of IAC AFLR 25 kA 1 s.",
-    "reason": "Addendum 1 requires 31.5 kA for 1 s."
+    "passage": "the switchgear we are offering holds an internal arc classification of IAC AFLR 25 kA 1 s.",
+    "reason": "Addendum 1 requires 31.5 kA for 1 s, not 25 kA."
    },
    "4.5": {
     "clause": "4.5",
     "verdict": "met",
     "passage": "Dry air serves as the insulating medium, so the switchboards contain no SF6 and no other fluorinated gases.",
-    "reason": "The insulation medium is free of fluorinated gases."
+    "reason": "The insulation is free of SF6 and other fluorinated gases."
    },
    "4.6": {
     "clause": "4.6",
     "verdict": "silent",
     "passage": "",
-    "reason": "Neither LSC2B nor partition class PM is mentioned."
+    "reason": "Neither loss of service continuity category LSC2B nor partition class PM is mentioned."
    },
    "4.7": {
     "clause": "4.7",
     "verdict": "shortfall",
     "passage": "Switching duty is performed by withdrawable vacuum circuit breakers of endurance class M1.",
-    "reason": "Class M1 is offered where M2 is required."
+    "reason": "Endurance class M1 is offered where M2 is required."
    },
    "4.8": {
     "clause": "4.8",
     "verdict": "met",
-    "passage": "we will provide relays that work to IEC 61850 Edition 2.",
-    "reason": "The required edition is offered."
+    "passage": "For protection, we will provide relays that work to IEC 61850 Edition 2.",
+    "reason": "The relays use IEC 61850 Edition 2."
    },
    "4.10": {
     "clause": "4.10",
@@ -1719,25 +1719,25 @@
     "clause": "5.1",
     "verdict": "met",
     "passage": "you will find enclosed accredited type test certificates dating from the last 5 years.",
-    "reason": "The quote states that accredited certificates within the age limit are enclosed."
+    "reason": "The quote states that accredited certificates no older than 5 years are enclosed with the offer."
    },
    "5.2": {
     "clause": "5.2",
     "verdict": "shortfall",
-    "passage": "| Supervision of installation and commissioning on site | 15 working days |",
-    "reason": "The data sheet's 15 days conflicts with the letter's 30 and, being less favourable, counts."
+    "passage": "Supervision of installation and commissioning on site for 15 working days",
+    "reason": "The Annex A data sheet gives 15 working days, which conflicts with the letter's 30, and the less favourable figure counts."
    },
    "5.3": {
     "clause": "5.3",
     "verdict": "met",
     "passage": "Our engineering deliverables include a BIM model at LOD 400",
-    "reason": "A BIM model at the required level of development is included."
+    "reason": "A BIM model at LOD 400 is included."
    },
    "7.1": {
     "clause": "7.1",
     "verdict": "met",
     "passage": "This offer remains open for your acceptance for 90 days, counted from the closing date.",
-    "reason": "Validity matches the 90-day requirement."
+    "reason": "Validity is 90 days from the closing date."
    },
    "7.2": {
     "clause": "7.2",
@@ -1755,7 +1755,7 @@
     "clause": "7.4",
     "verdict": "met",
     "passage": "we will furnish an on-demand performance bond with a value of 10% of the contract price, and this bond will remain valid until taking-over.",
-    "reason": "Type, value and duration of the bond all match."
+    "reason": "The bond's type, value and validity all match the requirement."
    },
    "7.5": {
     "clause": "7.5",
@@ -1766,14 +1766,14 @@
    "7.6": {
     "clause": "7.6",
     "verdict": "shortfall",
-    "passage": "The prices are adjusted for changes in raw material costs and exchange rates between order and dispatch.",
-    "reason": "Article 14 of the terms of sale takes back the letter's fixed and firm price."
+    "passage": "Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch",
+    "reason": "Article 11 of the terms of sale overrides the letter's fixed and firm price."
    },
    "7.7": {
     "clause": "7.7",
     "verdict": "shortfall",
-    "passage": "40% of the price is payable with the order, without security.",
-    "reason": "Article 14 overrides the letter's secured 10% with an unsecured 40% payment."
+    "passage": "40% of the price is payable with the order, without security",
+    "reason": "Article 11 demands 40% unsecured, above the 10% guaranteed limit and contrary to the letter."
    },
    "7.8": {
     "clause": "7.8",
@@ -1785,7 +1785,7 @@
     "clause": "7.9",
     "verdict": "option",
     "passage": "This is offered as an option at EUR 61,900, which is not included in the total price above.",
-    "reason": "Two years of spares cost extra, outside the total."
+    "reason": "Two-year spares cost extra, outside the total price."
    }
   },
   "swg/c": {
@@ -1793,7 +1793,7 @@
     "clause": "4.1",
     "verdict": "met",
     "passage": "Switchgear is rated 36 kV with 170 kV lightning impulse withstand",
-    "reason": "The offered voltage and impulse ratings match the requirement."
+    "reason": "Both the rated voltage and the impulse withstand match."
    },
    "4.2": {
     "clause": "4.2",
@@ -1805,7 +1805,7 @@
     "clause": "4.3",
     "verdict": "met",
     "passage": "Main busbars 2.5 kA continuous at 40 °C",
-    "reason": "2.5 kA is 2,500 A, above the revised minimum of 2,000 A."
+    "reason": "2,500 A exceeds the revised 2,000 A at 40 °C."
    },
    "4.4": {
     "clause": "4.4",
@@ -1823,25 +1823,25 @@
     "clause": "4.6",
     "verdict": "met",
     "passage": "LSC2B with partition class PM",
-    "reason": "The category and partition class match."
+    "reason": "The category and partition class both match."
    },
    "4.7": {
     "clause": "4.7",
     "verdict": "met",
     "passage": "Vacuum, withdrawable circuit breakers, endurance class M2",
-    "reason": "Breaker type, construction and endurance class all match."
+    "reason": "Type, withdrawability and endurance class all match."
    },
    "4.8": {
     "clause": "4.8",
     "verdict": "met",
     "passage": "Protection relays with IEC 61850 Edition 2",
-    "reason": "The relays use IEC 61850 Edition 2."
+    "reason": "The required protocol edition is offered."
    },
    "4.10": {
     "clause": "4.10",
     "verdict": "silent",
     "passage": "",
-    "reason": "The quote does not mention arc flash detection."
+    "reason": "The quote does not mention arc flash detection or a trip time."
    },
    "5.1": {
     "clause": "5.1",
@@ -1853,49 +1853,49 @@
     "clause": "5.2",
     "verdict": "met",
     "passage": "Supervision of installation and commissioning on site for 30 working days",
-    "reason": "The offer includes the required 30 working days."
+    "reason": "The 30 working days meet the minimum."
    },
    "5.3": {
     "clause": "5.3",
     "verdict": "shortfall",
-    "passage": "| BIM model | LOD 300 |",
-    "reason": "Annex A states LOD 300, which conflicts with the LOD 400 promised in section 4.2, and the less favourable value counts."
+    "passage": "LOD 300",
+    "reason": "Annex A states LOD 300, which conflicts with the LOD 400 promise in section 4.2, so the less favourable figure counts."
    },
    "7.1": {
     "clause": "7.1",
     "verdict": "shortfall",
-    "passage": "The Seller may withdraw or change this offer at any time prior to the Buyer's written acceptance.",
-    "reason": "The terms of sale let the supplier withdraw or change the offer, which undermines the 90-day validity stated in section 6.4."
+    "passage": "The Seller may withdraw or change an offer at any time, and offers lapse after 30 days.",
+    "reason": "The terms of sale override the 90-day validity stated in section 6.4."
    },
    "7.2": {
     "clause": "7.2",
     "verdict": "met",
     "passage": "We offer delivery DAP site 40 weeks after purchase order",
-    "reason": "Delivery basis and time match the requirement."
+    "reason": "DAP delivery within 40 weeks matches the requirement."
    },
    "7.3": {
     "clause": "7.3",
     "verdict": "met",
     "passage": "The equipment carries a warranty of 5 years starting at taking-over",
-    "reason": "5 years equals the revised 60 months and starts at taking-over."
+    "reason": "5 years equals 60 months and starts at taking-over."
    },
    "7.4": {
     "clause": "7.4",
     "verdict": "met",
     "passage": "We shall furnish an on-demand performance bond for 10% of the contract price, valid until taking-over",
-    "reason": "Bond type, amount and validity match."
+    "reason": "Bond type, amount and validity all match."
    },
    "7.5": {
     "clause": "7.5",
     "verdict": "shortfall",
     "passage": "Delay damages are accepted at 0.5% per week up to a cap of 5%",
-    "reason": "The cap is 5% instead of 10%."
+    "reason": "The 5% cap is below the required 10%."
    },
    "7.6": {
     "clause": "7.6",
     "verdict": "met",
     "passage": "we confirm prices fixed and firm for the duration of the contract",
-    "reason": "Prices are confirmed fixed and firm for the contract duration, with no index or escalation provision in the quote."
+    "reason": "Prices are fixed and firm for the contract duration, with no index or escalation stated anywhere."
    },
    "7.7": {
     "clause": "7.7",
@@ -1913,265 +1913,265 @@
     "clause": "7.9",
     "verdict": "met",
     "passage": "Manufacturer's recommended spare parts for two years are included in the price",
-    "reason": "The recommended two-year spares are included in the price."
+    "reason": "Two years of recommended spares are included in the price."
    }
   }
  },
  "single-fast": {
   "gen/a": {
    "4.1": {
-    "clause": "4.1 Prime rating (as replaced by Addendum 1: 2,250 kVA at 45 °C)",
+    "clause": "4.1 Prime rating (replaced by Addendum 1: at least 2,250 kVA at 45 °C)",
     "verdict": "shortfall",
     "passage": "The rating of each generating set is 2,000 kVA prime power per set at 40 °C ambient.",
-    "reason": "Offers 2,000 kVA at 40 °C, below the revised 2,250 kVA at 45 °C."
+    "reason": "Offers 2,000 kVA at 40 °C, below the 2,250 kVA at 45 °C now required."
    },
    "4.2": {
-    "clause": "4.2 Start and load acceptance",
+    "clause": "4.2 Start and load acceptance (within 15 seconds)",
     "verdict": "silent",
     "passage": "",
-    "reason": "No start or load-acceptance time is stated anywhere in the offer."
+    "reason": "The quote says nothing about start time or load acceptance; the Addendum 1 clarification keeps this requirement unchanged."
    },
    "4.3": {
-    "clause": "4.3 Noise (as amended by Addendum 2: 70 dB(A))",
+    "clause": "4.3 Noise (as amended by Addendum 2: 70 dB(A) at 7 m, full load)",
     "verdict": "met",
     "passage": "The containerised design achieves a sound pressure of 70 dB(A) at 7 m, full load.",
-    "reason": "Offers 70 dB(A) at 7 m at full load, meeting the revised limit."
+    "reason": "Meets the revised 70 dB(A) limit at 7 m at full load."
    },
    "4.4": {
-    "clause": "4.4 Day tank (as amended by Addendum 1: 12 hours)",
+    "clause": "4.4 Day tank (as amended by Addendum 1: at least 12 hours at full load)",
     "verdict": "shortfall",
     "passage": "Each installation is based on a double-walled day tank for 8 hours at full load.",
-    "reason": "Offers 8 hours at full load, below the required 12 hours."
+    "reason": "Offers 8 hours, short of the 12 hours now required."
    },
    "4.5": {
-    "clause": "4.5 Emissions",
+    "clause": "4.5 Emissions (EU Stage II minimum)",
     "verdict": "met",
     "passage": "The offered engines are certified to EU Stage II.",
-    "reason": "Engines certified to EU Stage II meets the Stage II minimum."
+    "reason": "Meets the EU Stage II minimum."
    },
    "4.6": {
-    "clause": "4.6 Paralleling controls",
+    "clause": "4.6 Paralleling controls (redundant master controllers)",
     "verdict": "shortfall",
     "passage": "Synchronising and load-sharing controls for six sets with a single master controller",
-    "reason": "Section 5.2 promises redundant master controllers, but Annex A states a single master controller; the less favourable statement counts."
+    "reason": "Section 5.2 says redundant master controllers, but Annex A says a single master controller; the less favourable statement counts."
    },
    "4.8": {
-    "clause": "4.8 Radiator",
+    "clause": "4.8 Radiator (rated for full load without derating)",
     "verdict": "shortfall",
     "passage": "Cooling is by set-mounted radiator, full load without derating at the specified ambient.",
-    "reason": "Set-mounted radiator is offered, but the no-derating claim is tied to an unspecified ambient and is not shown at the 45 °C now required."
+    "reason": "The no-derating claim is tied to an undefined 'specified ambient' and is not shown at the 45 °C ambient now required."
    },
    "4.9": {
-    "clause": "4.9 Fuel polishing (added by Addendum 1)",
+    "clause": "4.9 Fuel polishing (added by Addendum 1: at least 40 litres per minute)",
     "verdict": "met",
     "passage": "The scope includes a fuel polishing system at 40 litres per minute.",
-    "reason": "Fuel polishing at 40 l/min is offered, meeting the minimum flow."
+    "reason": "Offers a fuel polishing system at the required 40 litres per minute."
    },
    "5.1": {
-    "clause": "5.1 Factory acceptance test",
+    "clause": "5.1 Factory acceptance test (each set, full load, 4 hours)",
     "verdict": "option",
     "passage": "Witnessed factory acceptance testing: offered as an option at EUR 65,700, not in the total price.",
-    "reason": "The only factory acceptance test offered is witnessed and priced as an option outside the total; the base test and its 4-hour duration are not stated."
+    "reason": "The FAT is offered only as a priced option outside the total, and no 4-hour full-load test is stated in the base offer."
    },
    "5.2": {
-    "clause": "5.2 Site load bank test",
+    "clause": "5.2 Site load bank test (complete plant, supplier-provided load banks)",
     "verdict": "met",
     "passage": "Our offer includes a site load bank test of the complete plant with load banks provided by us.",
-    "reason": "Complete-plant site load bank test with Supplier-provided load banks is included."
+    "reason": "Includes the complete-plant site load bank test with supplier load banks."
    },
    "5.3": {
-    "clause": "5.3 Documents",
-    "verdict": "shortfall",
-    "passage": "Documentation language | English",
-    "reason": "Section 6.2 offers manuals in English and Turkish, but Annex A states documentation language English only; the less favourable statement counts."
+    "clause": "5.3 Documents (English and Turkish)",
+    "verdict": "met",
+    "passage": "You will receive operating manuals in English and Turkish.",
+    "reason": "Commits to manuals in both languages."
    },
    "5.4": {
-    "clause": "5.4 Cyber security (added by Addendum 2)",
+    "clause": "5.4 Cyber security (added by Addendum 2: IEC 62443-4-2, security level 2)",
     "verdict": "met",
     "passage": "The plant uses network controllers certified to IEC 62443-4-2, security level 2.",
-    "reason": "Network controllers certified to IEC 62443-4-2 SL2 are offered."
+    "reason": "Certified to the required standard and security level."
    },
    "7.1": {
-    "clause": "7.1 Bid validity",
+    "clause": "7.1 Bid validity (at least 120 days)",
     "verdict": "met",
     "passage": "This is an offer valid for 120 days from the closing date.",
-    "reason": "Validity of 120 days from closing date is offered."
+    "reason": "Validity matches the 120-day minimum."
    },
    "7.2": {
-    "clause": "7.2 Delivery (as replaced by Addendum 2: 26 weeks)",
+    "clause": "7.2 Delivery (replaced by Addendum 2: DAP site within 26 weeks of purchase order)",
     "verdict": "met",
     "passage": "Our delivery term and period are delivery DAP site 26 weeks after purchase order.",
-    "reason": "DAP site delivery within 26 weeks of purchase order is offered."
+    "reason": "Offers DAP site delivery within 26 weeks."
    },
    "7.3": {
-    "clause": "7.3 Warranty",
+    "clause": "7.3 Warranty (at least 24 months from taking-over)",
     "verdict": "met",
     "passage": "The plant carries a warranty of 24 months starting at taking-over.",
-    "reason": "24 months from taking-over is offered."
+    "reason": "Matches the 24-month warranty from taking-over."
    },
    "7.4": {
-    "clause": "7.4 Performance security",
+    "clause": "7.4 Performance security (on-demand bond, 10%, valid until taking-over)",
     "verdict": "shortfall",
     "passage": "We will furnish an on-demand performance bond for 10% of the contract price, valid until taking-over.",
-    "reason": "Bond is offered, but Annex B Article 14 says the seller does not issue on-demand bonds and offers a parent company letter instead; the less favourable statement counts."
+    "reason": "Annex B Article 12 states the seller does not issue on-demand bonds and offers only a parent company letter instead."
    },
    "7.5": {
-    "clause": "7.5 Delay damages",
+    "clause": "7.5 Delay damages (0.5% per week, up to 10%)",
     "verdict": "met",
     "passage": "For late performance, delay damages of 0.5% per week up to 10% are accepted.",
-    "reason": "0.5% per week up to 10% is accepted."
+    "reason": "Accepts 0.5% per week up to 10% total."
    },
    "7.6": {
-    "clause": "7.6 Price basis",
+    "clause": "7.6 Price basis (fixed and firm, no index or escalation)",
     "verdict": "shortfall",
     "passage": "We confirm prices fixed and firm for the duration of the contract.",
-    "reason": "Section 8 says fixed and firm, but Annex B Article 14 allows price adjustment for raw material and exchange rate changes; the less favourable statement counts."
+    "reason": "Annex B Article 13 allows price adjustment for raw material costs and exchange rates, contrary to no index or escalation."
    },
    "7.7": {
-    "clause": "7.7 Advance payment",
+    "clause": "7.7 Advance payment (not exceeding 10%, covered by bank guarantee)",
     "verdict": "shortfall",
     "passage": "Our payment terms require an advance payment of 30% against a bank guarantee.",
-    "reason": "Advance payment of 30% exceeds the 10% maximum, although it is covered by a bank guarantee."
+    "reason": "Requires 30% advance, above the 10% maximum; the bank guarantee element is met."
    },
    "7.8": {
-    "clause": "7.8 Training",
+    "clause": "7.8 Training (6 operators, included in price)",
     "verdict": "excluded",
     "passage": "On-site training for 6 operators: not included, to be provided by others.",
-    "reason": "Training is expressly excluded and left to others."
+    "reason": "Expressly excluded from the offer and left to others."
    },
    "7.9": {
-    "clause": "7.9 Spare parts",
+    "clause": "7.9 Spare parts (two years, included in price)",
     "verdict": "met",
     "passage": "The manufacturer's recommended spare parts for two years are included in the price.",
-    "reason": "Manufacturer-recommended spares for two years are included in the price."
+    "reason": "Includes two years of manufacturer-recommended spares in the price."
    }
   },
   "gen/b": {
    "4.1": {
-    "clause": "4.1 Prime rating (as replaced by Addendum 1: 2,250 kVA at 45 °C)",
+    "clause": "4.1 Prime rating (as replaced by Addendum 1: at least 2,250 kVA at 45 °C)",
     "verdict": "shortfall",
-    "passage": "rated to deliver 2,000 kVA prime power per set at 40 °C ambient",
-    "reason": "Offers 2,000 kVA at 40 °C, below the revised 2,250 kVA at 45 °C."
+    "passage": "generator set rated to deliver 2,000 kVA prime power per set at 40 °C ambient",
+    "reason": "The quote offers 2,000 kVA at 40 °C, below the revised 2,250 kVA at 45 °C."
    },
    "4.2": {
     "clause": "4.2 Start and load acceptance",
     "verdict": "met",
     "passage": "our sets go from start to rated load in 15 seconds from mains failure signal",
-    "reason": "Offers start and rated load within 15 seconds of the mains failure signal, as required."
+    "reason": "The quote commits to start and rated load within 15 seconds of the mains failure signal."
    },
    "4.3": {
-    "clause": "4.3 Noise (as changed by Addendum 2: 70 dB(A))",
+    "clause": "4.3 Noise (as revised by Addendum 2: not exceeding 70 dB(A) at 7 m)",
     "verdict": "shortfall",
     "passage": "75 dB(A) at 7 m, full load",
-    "reason": "Annex A states 75 dB(A), above the 70 dB(A) limit; the letter's 68 dB(A) conflicts and the less favourable figure counts."
+    "reason": "The letter says 68 dB(A), but Annex A says 75 dB(A), which exceeds the 70 dB(A) limit; the less favourable statement counts under clause 1.4."
    },
    "4.4": {
-    "clause": "4.4 Day tank (as changed by Addendum 1: 12 hours)",
+    "clause": "4.4 Day tank (as revised by Addendum 1: 12 hours)",
     "verdict": "met",
-    "passage": "double-walled day tank for 12 hours at full load",
-    "reason": "Offers a double-walled day tank for 12 hours at full load, matching the revised requirement."
+    "passage": "our proposal includes a double-walled day tank for 12 hours at full load",
+    "reason": "The double-walled day tank is sized for 12 hours at full load, consistent with Annex A."
    },
    "4.5": {
     "clause": "4.5 Emissions",
     "verdict": "met",
-    "passage": "units certified to EU Stage V",
+    "passage": "For the engines themselves, we have selected units certified to EU Stage V.",
     "reason": "EU Stage V exceeds the EU Stage II minimum."
    },
    "4.6": {
     "clause": "4.6 Paralleling controls",
     "verdict": "shortfall",
-    "passage": "with a single master controller",
-    "reason": "Offers a single master controller, not the redundant master controllers required."
+    "passage": "we include synchronising and load-sharing controls for six sets with a single master controller.",
+    "reason": "The requirement is for redundant master controllers; the quote offers a single master controller."
    },
    "4.8": {
     "clause": "4.8 Radiator",
-    "verdict": "met",
-    "passage": "allows full load without derating at the specified ambient",
-    "reason": "Offers a set-mounted radiator giving full load without derating."
+    "verdict": "shortfall",
+    "passage": "allows full load without derating at the specified ambient.",
+    "reason": "The no-derating claim is tied to the quote's 2,000 kVA at 40 °C rating and does not commit to the revised 2,250 kVA at 45 °C."
    },
    "4.9": {
-    "clause": "4.9 Fuel polishing (added by Addendum 1)",
+    "clause": "4.9 Fuel polishing (added by Addendum 1: at least 40 litres per minute)",
     "verdict": "met",
     "passage": "a fuel polishing system at 40 litres per minute",
-    "reason": "Offers a fuel polishing system at 40 litres per minute, meeting the minimum flow."
+    "reason": "The quote provides a fuel polishing system at 40 l/min, meeting the minimum."
    },
    "5.1": {
     "clause": "5.1 Factory acceptance test",
     "verdict": "option",
-    "passage": "witnessed factory acceptance testing is offered as an option at EUR 147,900, not in the total price",
-    "reason": "The required FAT is offered only as an extra priced outside the total, and the 4-hour full-load duration is not stated."
+    "passage": "witnessed factory acceptance testing is offered as an option at EUR 147,900, not in the total price.",
+    "reason": "The witnessed FAT is offered only as an extra-cost option outside the total, while the tender requires it to be included."
    },
    "5.2": {
     "clause": "5.2 Site load bank test",
     "verdict": "met",
-    "passage": "a site load bank test of the complete plant with load banks provided by us",
-    "reason": "Offers a site load bank test of the complete plant with supplier-provided load banks."
+    "passage": "We will therefore carry out a site load bank test of the complete plant with load banks provided by us.",
+    "reason": "The quote includes a site load bank test of the complete plant with supplier-provided load banks."
    },
    "5.3": {
     "clause": "5.3 Documents",
     "verdict": "met",
-    "passage": "our operating manuals will be supplied in English and Turkish",
-    "reason": "Commits to operating manuals in English and Turkish."
+    "passage": "our operating manuals will be supplied in English and Turkish.",
+    "reason": "Operating manuals are to be supplied in English and Turkish, as required."
    },
    "5.4": {
     "clause": "5.4 Cyber security (added by Addendum 2)",
     "verdict": "met",
-    "passage": "the network controllers we supply are certified to IEC 62443-4-2, security level 2",
-    "reason": "Network controllers are offered as certified to IEC 62443-4-2 security level 2."
+    "passage": "the network controllers we supply are certified to IEC 62443-4-2, security level 2.",
+    "reason": "Network controllers are certified to IEC 62443-4-2 security level 2."
    },
    "7.1": {
     "clause": "7.1 Bid validity",
     "verdict": "met",
-    "passage": "runs for 120 days from the closing date",
-    "reason": "Offer validity of 120 days from closing meets the minimum."
+    "passage": "which runs for 120 days from the closing date.",
+    "reason": "The offer validity of 120 days from the closing date meets the minimum."
    },
    "7.2": {
-    "clause": "7.2 Delivery (as replaced by Addendum 2: 26 weeks DAP)",
+    "clause": "7.2 Delivery (as replaced by Addendum 2: within 26 weeks of PO, DAP site)",
     "verdict": "met",
-    "passage": "We offer delivery DAP site 168 days after purchase order",
-    "reason": "168 days is 24 weeks, within the 26-week requirement, on a DAP site basis."
+    "passage": "We offer delivery DAP site 168 days after purchase order.",
+    "reason": "168 days is 24 weeks, within the 26-week limit, and the delivery is DAP site."
    },
    "7.3": {
     "clause": "7.3 Warranty",
     "verdict": "shortfall",
-    "passage": "Warranty claims are limited to defects notified within 12 months of dispatch from the works.",
-    "reason": "The letter offers 36 months from taking-over, but Annex B clause 14 limits claims to 12 months from dispatch; the less favourable term counts."
+    "passage": "a warranty of 36 months starting at taking-over.",
+    "reason": "Annex B Article 10 limits warranty claims to defects notified within 12 months of dispatch from the works, which takes back the 36-month warranty and falls short of 24 months from taking-over."
    },
    "7.4": {
     "clause": "7.4 Performance security",
     "verdict": "met",
-    "passage": "an on-demand performance bond for 10% of the contract price, valid until taking-over",
-    "reason": "Offers an on-demand performance bond for 10% valid until taking-over."
+    "passage": "an on-demand performance bond for 10% of the contract price, valid until taking-over.",
+    "reason": "The on-demand bond for 10% valid until taking-over matches the requirement."
    },
    "7.5": {
     "clause": "7.5 Delay damages",
     "verdict": "met",
-    "passage": "we accept delay damages of 0.5% per week up to 10%",
-    "reason": "Accepts delay damages at 0.5% per week capped at 10%."
+    "passage": "we accept delay damages of 0.5% per week up to 10%.",
+    "reason": "The quote accepts 0.5% per week up to a 10% cap, matching the requirement."
    },
    "7.6": {
     "clause": "7.6 Price basis",
     "verdict": "met",
-    "passage": "our prices are fixed and firm for the duration of the contract",
-    "reason": "States prices are fixed and firm for the contract duration, which excludes escalation."
+    "passage": "our prices are fixed and firm for the duration of the contract.",
+    "reason": "Fixed and firm prices for the contract duration imply no index or escalation."
    },
    "7.7": {
     "clause": "7.7 Advance payment",
     "verdict": "silent",
     "passage": "",
-    "reason": "The quote does not state any advance payment requirement or bank guarantee."
+    "reason": "The quote does not state an advance payment requirement or a bank guarantee."
    },
    "7.8": {
     "clause": "7.8 Training",
     "verdict": "met",
     "passage": "The price includes on-site training for 6 operators",
-    "reason": "Includes on-site training for 6 operators in the price."
+    "reason": "On-site training for 6 operators is included in the price."
    },
    "7.9": {
     "clause": "7.9 Spare parts",
     "verdict": "met",
-    "passage": "we have also included in the price the manufacturer's recommended spare parts for two years",
-    "reason": "Includes manufacturer-recommended spare parts for two years in the price."
+    "passage": "we have also included in the price the manufacturer's recommended spare parts for two years.",
+    "reason": "Manufacturer-recommended spares for two years are included in the price."
    }
   },
   "gen/c": {
@@ -2179,127 +2179,127 @@
     "clause": "4.1 Prime rating (as replaced by Addendum 1: 2,250 kVA at 45 °C)",
     "verdict": "shortfall",
     "passage": "Each set delivers 2,000 kVA prime power at 40 °C ambient",
-    "reason": "Offers 2,000 kVA at 40 °C, below the 2,250 kVA at 45 °C now required."
+    "reason": "Offers 2,000 kVA at 40 °C, below the revised 2,250 kVA at 45 °C."
    },
    "4.2": {
     "clause": "4.2 Start and load acceptance",
     "verdict": "met",
     "passage": "From the mains failure signal, rated load is reached in 15 seconds",
-    "reason": "Offers rated load within 15 seconds of the mains failure signal, as required."
+    "reason": "Rated load within 15 seconds of the mains failure signal, as required."
    },
    "4.3": {
-    "clause": "4.3 Noise (as amended by Addendum 2: 70 dB(A))",
+    "clause": "4.3 Noise (as revised by Addendum 2: 70 dB(A) at 7 m, full load)",
     "verdict": "shortfall",
     "passage": "At full load, the sound pressure is 75 dB(A), measured at 7 m",
-    "reason": "Offers 75 dB(A) against the 70 dB(A) limit at 7 m."
+    "reason": "Offers 75 dB(A), which exceeds the revised limit of 70 dB(A)."
    },
    "4.4": {
-    "clause": "4.4 Day tank (as amended by Addendum 1: 12 hours)",
+    "clause": "4.4 Day tank (as revised by Addendum 1: 12 hours)",
     "verdict": "met",
     "passage": "Double-walled construction, with capacity for 12 hours of operation at full load",
-    "reason": "Offers a double-walled day tank for 12 hours at full load, as required; Annex A agrees."
+    "reason": "Double-walled day tank with 12 hours at full load, as revised."
    },
    "4.5": {
     "clause": "4.5 Emissions",
     "verdict": "met",
     "passage": "The engines hold certification to EU Stage V",
-    "reason": "EU Stage V exceeds the EU Stage II minimum required."
+    "reason": "EU Stage V exceeds the EU Stage II minimum."
    },
    "4.6": {
     "clause": "4.6 Paralleling controls",
     "verdict": "silent",
     "passage": "",
-    "reason": "The offer does not mention synchronising or load-sharing controls or redundant master controllers."
+    "reason": "The quote does not mention synchronising or load-sharing controls or redundant master controllers."
    },
    "4.8": {
     "clause": "4.8 Radiator",
-    "verdict": "met",
+    "verdict": "shortfall",
     "passage": "A radiator mounted on the set permits full load at the specified ambient without derating",
-    "reason": "Set-mounted radiator gives full load without derating; Annex A agrees."
+    "reason": "Full load without derating is offered only at an unnamed 'specified ambient', and the rating is stated at 40 °C, not the revised 45 °C."
    },
    "4.9": {
-    "clause": "4.9 Fuel polishing (added by Addendum 1)",
+    "clause": "4.9 Fuel polishing (new, Addendum 1)",
     "verdict": "met",
     "passage": "Fuel polishing system handling 40 litres per minute",
-    "reason": "Offers a fuel polishing system at 40 l/min, meeting the minimum flow."
+    "reason": "Fuel polishing system at 40 l/min, meeting the minimum flow."
    },
    "5.1": {
     "clause": "5.1 Factory acceptance test",
     "verdict": "option",
     "passage": "Offered as an option, not in the total price",
-    "reason": "Witnessed factory acceptance testing is offered only as a separately priced option outside the total; the 4-hour full-load duration is not stated."
+    "reason": "Witnessed factory acceptance testing is offered only as a priced option outside the total, and the base offer does not state the 4-hour full-load test."
    },
    "5.2": {
     "clause": "5.2 Site load bank test",
     "verdict": "silent",
     "passage": "",
-    "reason": "The offer does not address a site load bank test or supplier-provided load banks."
+    "reason": "The quote does not mention a site load bank test or supplier-provided load banks; the generic 'Testing: Yes' scope entry does not address it."
    },
    "5.3": {
     "clause": "5.3 Documents",
-    "verdict": "shortfall",
-    "passage": "Manual language | English",
-    "reason": "Section 3 offers manuals in English and Turkish, but Annex A states manuals in English only; the less favourable statement counts."
+    "verdict": "met",
+    "passage": "Supplied in the English and Turkish languages",
+    "reason": "Operating manuals in English and Turkish, as required."
    },
    "5.4": {
-    "clause": "5.4 Cyber security (added by Addendum 2)",
+    "clause": "5.4 Cyber security (new, Addendum 2: IEC 62443-4-2, security level 2)",
     "verdict": "shortfall",
-    "passage": "Network controllers certified to IEC 62443-4-2, security level 1",
-    "reason": "Section 2.3 offers security level 2, but Annex A offers only security level 1; the less favourable statement counts."
+    "passage": "Certified to IEC 62443-4-2, security level 1",
+    "reason": "Annex A offers security level 1, which conflicts with the level 2 offered in section 2.3; the less favourable statement counts, so level 2 is not met."
    },
    "7.1": {
     "clause": "7.1 Bid validity",
     "verdict": "silent",
     "passage": "",
-    "reason": "The offer does not state how long the tender remains open for acceptance."
+    "reason": "The quote does not state a bid validity period."
    },
    "7.2": {
-    "clause": "7.2 Delivery (as replaced by Addendum 2: 26 weeks)",
+    "clause": "7.2 Delivery (as replaced by Addendum 2: DAP within 26 weeks)",
     "verdict": "shortfall",
     "passage": "DAP site, 30 weeks after purchase order",
-    "reason": "Offers delivery in 30 weeks, against the 26 weeks now required."
+    "reason": "Offers delivery in 30 weeks, longer than the revised 26 weeks."
    },
    "7.3": {
     "clause": "7.3 Warranty",
     "verdict": "met",
     "passage": "Period of 36 months, which starts at taking-over",
-    "reason": "36 months from taking-over exceeds the 24-month minimum from taking-over."
+    "reason": "36 months from taking-over exceeds the 24-month minimum."
    },
    "7.4": {
     "clause": "7.4 Performance security",
     "verdict": "met",
     "passage": "An on-demand performance bond for 10% of the contract price, which stays valid until taking-over",
-    "reason": "On-demand bond for 10% of the contract price, valid until taking-over, as required."
+    "reason": "On-demand bond for 10%, valid until taking-over, as required."
    },
    "7.5": {
     "clause": "7.5 Delay damages",
     "verdict": "shortfall",
-    "passage": "The seller accepts no damages for late delivery, whatever the cause.",
-    "reason": "Section 7 accepts 0.5% per week up to 10%, but Annex B Article 14 refuses all delay damages; the less favourable term counts."
+    "passage": "The Seller accepts no damages for late delivery, whatever the cause.",
+    "reason": "Section 7 accepts 0.5% per week up to 10%, but Annex B Article 13 excludes delay damages entirely; the less favourable statement counts."
    },
    "7.6": {
     "clause": "7.6 Price basis",
     "verdict": "shortfall",
     "passage": "Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch.",
-    "reason": "Section 4 says prices are fixed and firm, but Annex B Article 14 allows price adjustment for raw material and exchange rate changes; the less favourable term counts."
+    "reason": "Section 4 says prices are fixed and firm, but Annex B Article 14 provides for price adjustment; the less favourable statement counts."
    },
    "7.7": {
     "clause": "7.7 Advance payment",
     "verdict": "shortfall",
     "passage": "30%, payable against a bank guarantee",
-    "reason": "Requires 30% advance, which exceeds the 10% maximum; bank guarantee cover is offered."
+    "reason": "Requires 30% advance, which exceeds the 10% maximum; the bank guarantee condition is met."
    },
    "7.8": {
     "clause": "7.8 Training",
     "verdict": "met",
     "passage": "Training at site for 6 operators, already included in our price",
-    "reason": "On-site training for 6 operators is included in the price, as required."
+    "reason": "Training for 6 operators at site is included in the price."
    },
    "7.9": {
     "clause": "7.9 Spare parts",
     "verdict": "excluded",
     "passage": "Not included, to be provided by others",
-    "reason": "Section 6 expressly excludes the two years of spare parts from the offer."
+    "reason": "Section 6 states the two-year spare parts are excluded and left to others."
    }
   },
   "swg/a": {
@@ -2307,55 +2307,55 @@
     "clause": "4.1 Rated voltage",
     "verdict": "met",
     "passage": "The equipment is rated 36 kV, with 170 kV lightning impulse withstand.",
-    "reason": "Quote gives 36 kV rating and 170 kV lightning impulse withstand, matching the requirement."
+    "reason": "Quote matches 36 kV rating and 170 kV lightning impulse withstand."
    },
    "4.2": {
-    "clause": "4.2 Short-circuit rating (as revised by Addendum 1: at least 31.5 kA for 3 s)",
+    "clause": "4.2 Short-circuit rating (as amended by Addendum 1: 31.5 kA for 3 s)",
     "verdict": "met",
     "passage": "For short-time duty, the figure is 40 kA for 3 seconds.",
     "reason": "40 kA for 3 s exceeds the revised 31.5 kA for 3 s requirement."
    },
    "4.3": {
-    "clause": "4.3 Busbar current (as revised by Addendum 2: at least 2,000 A continuous at 40 °C)",
+    "clause": "4.3 Busbar current (replaced by Addendum 2: at least 2,000 A continuous at 40 °C)",
     "verdict": "shortfall",
     "passage": "At an ambient of 40 °C, the main busbars carry 1,250 A continuous.",
-    "reason": "Quoted 1,250 A is below the revised 2,000 A requirement."
+    "reason": "1,250 A is below the revised 2,000 A continuous requirement."
    },
    "4.4": {
-    "clause": "4.4 Internal arc (as revised by Addendum 1: IAC AFLR for 31.5 kA and 1 s)",
+    "clause": "4.4 Internal arc (replaced by Addendum 1: IAC AFLR for 31.5 kA and 1 second)",
     "verdict": "shortfall",
     "passage": "Each switchboard has an internal arc classification of IAC AFLR 25 kA 1 s.",
-    "reason": "Quoted 25 kA is below the revised 31.5 kA requirement."
+    "reason": "Quote offers 25 kA, below the revised 31.5 kA requirement."
    },
    "4.5": {
     "clause": "4.5 Insulation gas",
     "verdict": "met",
     "passage": "We use dry air for insulation, so the switchgear is free of SF6 and other fluorinated gases.",
-    "reason": "Quote offers a fluorinated-gas-free medium, which meets the requirement."
+    "reason": "Quote is fluorinated-gas-free, as required."
    },
    "4.6": {
     "clause": "4.6 Loss of service continuity",
     "verdict": "met",
     "passage": "The service continuity category is LSC2B, and the partition class is PM.",
-    "reason": "Quote states LSC2B and PM, consistent with Annex A."
+    "reason": "Quote matches LSC2B with partition class PM."
    },
    "4.7": {
     "clause": "4.7 Circuit breakers",
     "verdict": "shortfall",
     "passage": "The circuit breakers are of the withdrawable vacuum type, in endurance class M1.",
-    "reason": "Vacuum and withdrawable type are met, but endurance class M1 falls short of the required M2."
+    "reason": "Vacuum and withdrawable match, but endurance class M1 is below the required M2."
    },
    "4.8": {
     "clause": "4.8 Protection relays",
     "verdict": "shortfall",
     "passage": "Protection relays with Modbus TCP",
-    "reason": "Section 5 offers IEC 61850 Edition 2, but Annex A says Modbus TCP; the less favourable statement counts, so the requirement is not met."
+    "reason": "Section 5 claims IEC 61850 Edition 2, but Annex A states Modbus TCP; the less favourable statement counts, so it does not meet IEC 61850 Edition 2."
    },
    "4.10": {
     "clause": "4.10 Arc flash detection (added by Addendum 1: trip within 10 ms)",
     "verdict": "met",
     "passage": "An optical detection system senses an arc and trips in 7 ms.",
-    "reason": "A 7 ms trip is faster than the required 10 ms."
+    "reason": "Optical detection tripping in 7 ms is better than the 10 ms requirement."
    },
    "5.1": {
     "clause": "5.1 Type tests",
@@ -2367,31 +2367,31 @@
     "clause": "5.2 Commissioning",
     "verdict": "met",
     "passage": "Our offer covers supervision of installation and commissioning on site, for a duration of 30 working days.",
-    "reason": "30 working days of supervision meets the minimum."
+    "reason": "30 working days meets the minimum of 30 working days."
    },
    "5.3": {
-    "clause": "5.3 Digital model (added by Addendum 2: BIM model at LOD 400)",
+    "clause": "5.3 Digital model (added by Addendum 2: BIM model LOD 400)",
     "verdict": "excluded",
     "passage": "BIM model: not included, to be provided by others.",
-    "reason": "The quote leaves the BIM model out and leaves it to others."
+    "reason": "Quote expressly leaves the BIM model out and assigns it to others."
    },
    "7.1": {
     "clause": "7.1 Bid validity",
     "verdict": "met",
     "passage": "You may accept this offer within 90 days from the closing date.",
-    "reason": "Offer remains open for acceptance for 90 days from closing, meeting the minimum."
+    "reason": "Offer is open for acceptance for 90 days from closing, meeting the minimum."
    },
    "7.2": {
     "clause": "7.2 Delivery",
     "verdict": "shortfall",
-    "passage": "We will deliver DAP site, 40 weeks after purchase order.",
-    "reason": "Terms of sale (Annex B, Art. 1) price the goods EXW and make delivery dates non-binding estimates, which takes back the DAP 40-week commitment."
+    "passage": "Delivery dates are estimates and do not bind the seller.",
+    "reason": "Quote offers DAP delivery in 40 weeks, but Annex B makes delivery dates non-binding and states EXW terms, which takes back the commitment."
    },
    "7.3": {
-    "clause": "7.3 Warranty (as revised by Addendum 2: at least 60 months from taking-over)",
+    "clause": "7.3 Warranty (as amended by Addendum 2: at least 60 months from taking-over)",
     "verdict": "shortfall",
-    "passage": "The warranty runs for 5 years, and its starting point is taking-over.",
-    "reason": "The 60-month term matches, but Annex B, Art. 2 requires defect claims within 12 months of dispatch, which cuts the warranty back."
+    "passage": "Warranty claims are limited to defects notified within 12 months of dispatch from the works, and any later notice shall not be considered.",
+    "reason": "Quote offers 5 years from taking-over, but Annex B limits warranty claims to 12 months from dispatch, which takes back the warranty."
    },
    "7.4": {
     "clause": "7.4 Performance security",
@@ -2401,104 +2401,104 @@
    },
    "7.5": {
     "clause": "7.5 Delay damages",
-    "verdict": "shortfall",
+    "verdict": "met",
     "passage": "We accept delay damages at a rate of 0.5% per week, up to 10%.",
-    "reason": "Rate and cap match, but Annex B, Art. 1 makes delivery dates non-binding, so delay damages could not accrue as required."
+    "reason": "Rate and cap match the requirement."
    },
    "7.6": {
     "clause": "7.6 Price basis",
     "verdict": "silent",
     "passage": "",
-    "reason": "The quote says nothing about prices being fixed and firm or free of index or escalation."
+    "reason": "Quote says nothing about fixed and firm prices or escalation; the price section is only a table."
    },
    "7.7": {
     "clause": "7.7 Advance payment",
     "verdict": "met",
     "passage": "We ask for an advance payment of 10%, made against a bank guarantee.",
-    "reason": "Advance of 10% stated and covered by a bank guarantee, within the limit."
+    "reason": "Advance stated at 10% and covered by a bank guarantee, within the limit."
    },
    "7.8": {
     "clause": "7.8 Training",
     "verdict": "met",
     "passage": "The price includes on-site training for 8 operators.",
-    "reason": "On-site training for 8 operators is included in the price."
+    "reason": "Training for 8 operators is included in the price."
    },
    "7.9": {
     "clause": "7.9 Spare parts",
     "verdict": "option",
     "passage": "offered as an option at EUR 32,800, not in the total price.",
-    "reason": "Two years of spare parts are offered only as an extra priced option outside the total."
+    "reason": "Two-year spare parts are offered only as an extra priced option outside the total."
    }
   },
   "swg/b": {
    "4.1": {
     "clause": "4.1 Rated voltage",
     "verdict": "met",
-    "passage": "The switchboards we propose carry a rated voltage of 36 kV, and their insulation is designed to withstand a lightning impulse of 170 kV.",
-    "reason": "36 kV rating and 170 kV lightning impulse withstand match the requirement, and Annex A agrees."
+    "passage": "carry a rated voltage of 36 kV, and their insulation is designed to withstand a lightning impulse of 170 kV",
+    "reason": "Quote gives 36 kV rating and 170 kV lightning impulse withstand, as required."
    },
    "4.2": {
     "clause": "4.2 Short-circuit rating (as revised by Addendum 1: 31.5 kA for 3 s)",
     "verdict": "met",
-    "passage": "For fault conditions, the equipment has a short-time withstand capability of 40 kA for 3 seconds.",
-    "reason": "40 kA for 3 s exceeds the revised 31.5 kA for 3 s; Annex A agrees."
+    "passage": "the equipment has a short-time withstand capability of 40 kA for 3 seconds",
+    "reason": "40 kA for 3 s exceeds the revised requirement of 31.5 kA for 3 s."
    },
    "4.3": {
-    "clause": "4.3 Busbar current (as replaced by Addendum 2: 2,000 A at 40 °C)",
+    "clause": "4.3 Busbar current (as revised by Addendum 2: 2,000 A at 40 °C)",
     "verdict": "shortfall",
-    "passage": "The main busbars are sized for a continuous current of 1,250 A at 40 °C.",
-    "reason": "1,250 A is below the required 2,000 A continuous at 40 °C."
+    "passage": "The main busbars are sized for a continuous current of 1,250 A at 40 °C",
+    "reason": "1,250 A is below the revised requirement of at least 2,000 A continuous at 40 °C."
    },
    "4.4": {
     "clause": "4.4 Internal arc (as replaced by Addendum 1: IAC AFLR 31.5 kA, 1 s)",
     "verdict": "shortfall",
-    "passage": "the switchgear we are offering holds an internal arc classification of IAC AFLR 25 kA 1 s",
-    "reason": "Quoted 25 kA is below the required 31.5 kA for 1 s."
+    "passage": "holds an internal arc classification of IAC AFLR 25 kA 1 s",
+    "reason": "Classification is for 25 kA, below the revised requirement of 31.5 kA for 1 s."
    },
    "4.5": {
     "clause": "4.5 Insulation gas",
     "verdict": "met",
-    "passage": "Dry air serves as the insulating medium, so the switchboards contain no SF6 and no other fluorinated gases.",
-    "reason": "Fluorinated-gas-free insulation is offered, with no SF6."
+    "passage": "Dry air serves as the insulating medium, so the switchboards contain no SF6 and no other fluorinated gases",
+    "reason": "Fluorinated-gas-free insulation is offered and SF6 is excluded."
    },
    "4.6": {
     "clause": "4.6 Loss of service continuity (LSC2B, partition class PM)",
     "verdict": "silent",
     "passage": "",
-    "reason": "The quote does not mention LSC2B or partition class PM."
+    "reason": "The quote does not mention LSC category or partition class."
    },
    "4.7": {
-    "clause": "4.7 Circuit breakers",
+    "clause": "4.7 Circuit breakers (mechanical endurance class M2)",
     "verdict": "shortfall",
-    "passage": "Switching duty is performed by withdrawable vacuum circuit breakers of endurance class M1.",
-    "reason": "Vacuum and withdrawable are met, but endurance class M1 is below the required M2."
+    "passage": "withdrawable vacuum circuit breakers of endurance class M1",
+    "reason": "Vacuum and withdrawable are met, but endurance class M1 falls short of the required M2."
    },
    "4.8": {
     "clause": "4.8 Protection relays",
     "verdict": "met",
-    "passage": "For protection, we will provide relays that work to IEC 61850 Edition 2.",
-    "reason": "IEC 61850 Edition 2 relays are offered, as Annex A confirms."
+    "passage": "we will provide relays that work to IEC 61850 Edition 2",
+    "reason": "Relays are offered to IEC 61850 Edition 2."
    },
    "4.10": {
-    "clause": "4.10 Arc flash detection (added by Addendum 1)",
+    "clause": "4.10 Arc flash detection (added by Addendum 1: optical, trip within 10 ms)",
     "verdict": "silent",
     "passage": "",
-    "reason": "The quote does not mention an optical arc flash detection system or a 10 ms trip time."
+    "reason": "The quote does not mention arc flash detection or its trip time."
    },
    "5.1": {
     "clause": "5.1 Type tests",
     "verdict": "met",
     "passage": "you will find enclosed accredited type test certificates dating from the last 5 years",
-    "reason": "Accredited certificates are enclosed with the offer and are within 5 years."
+    "reason": "Accredited certificates no older than 5 years are enclosed with the offer."
    },
    "5.2": {
-    "clause": "5.2 Commissioning supervision (at least 30 working days)",
+    "clause": "5.2 Commissioning (at least 30 working days)",
     "verdict": "shortfall",
-    "passage": "we have included 30 working days of on-site supervision covering installation and commissioning.",
-    "reason": "Annex A states 15 working days, which conflicts with the letter; the less favourable statement governs under clause 1.4."
+    "passage": "we have included 30 working days of on-site supervision covering installation and commissioning",
+    "reason": "The body states 30 days but Annex A states 15 working days; the less favourable statement counts, so this is below 30 days."
    },
    "5.3": {
-    "clause": "5.3 Digital model (added by Addendum 2)",
+    "clause": "5.3 Digital model (added by Addendum 2: BIM LOD 400)",
     "verdict": "met",
     "passage": "Our engineering deliverables include a BIM model at LOD 400",
     "reason": "A BIM model at LOD 400 is offered."
@@ -2507,55 +2507,55 @@
     "clause": "7.1 Bid validity",
     "verdict": "met",
     "passage": "This offer remains open for your acceptance for 90 days, counted from the closing date.",
-    "reason": "90 days from the closing date matches the requirement."
+    "reason": "Validity of 90 days from closing date is offered."
    },
    "7.2": {
     "clause": "7.2 Delivery (DAP, within 40 weeks of purchase order)",
     "verdict": "met",
     "passage": "We will deliver the equipment to site on DAP terms, 266 days after receipt of your purchase order.",
-    "reason": "266 days is within 40 weeks (280 days) and is on DAP terms."
+    "reason": "266 days (about 38 weeks) is within 40 weeks and DAP is offered."
    },
    "7.3": {
-    "clause": "7.3 Warranty (as revised by Addendum 2: 60 months from taking-over)",
+    "clause": "7.3 Warranty (as revised by Addendum 2: at least 60 months from taking-over)",
     "verdict": "shortfall",
     "passage": "The equipment carries a warranty period of 36 months, which begins at taking-over.",
-    "reason": "36 months is below the required 60 months; the start date at taking-over matches."
+    "reason": "36 months is below the revised minimum of 60 months; start point matches."
    },
    "7.4": {
     "clause": "7.4 Performance security",
     "verdict": "met",
-    "passage": "we will furnish an on-demand performance bond with a value of 10% of the contract price, and this bond will remain valid until taking-over.",
-    "reason": "On-demand bond at 10%, valid until taking-over, as required."
+    "passage": "we will furnish an on-demand performance bond with a value of 10% of the contract price, and this bond will remain valid until taking-over",
+    "reason": "On-demand bond of 10% valid until taking-over is offered."
    },
    "7.5": {
     "clause": "7.5 Delay damages",
     "verdict": "shortfall",
     "passage": "We accept delay damages at a rate of 0.5% per week, subject to a cap of 5%.",
-    "reason": "The rate matches, but the 5% cap is below the required 10% total."
+    "reason": "Rate matches but the cap is 5%, not the required 10% total."
    },
    "7.6": {
     "clause": "7.6 Price basis",
     "verdict": "shortfall",
     "passage": "These prices are fixed and firm for the duration of the contract",
-    "reason": "The letter says fixed and firm, but Annex B Article 14 adjusts prices for raw material and exchange rate changes; the less favourable term governs."
+    "reason": "Body says fixed and firm, but Annex B Article 11 allows price adjustment for raw material costs and exchange rates, contrary to no index or escalation."
    },
    "7.7": {
     "clause": "7.7 Advance payment",
     "verdict": "shortfall",
     "passage": "We ask for an advance payment of 10%, which we will secure with a bank guarantee.",
-    "reason": "The letter says 10% with a bank guarantee, but Annex B Article 14 requires 40% payable with the order without security; the less favourable term governs."
+    "reason": "Letter offers 10% with bank guarantee, but Annex B Article 11 requires 40% payable with the order without security; less favourable term applies."
    },
    "7.8": {
-    "clause": "7.8 Training (8 operators included in price)",
+    "clause": "7.8 Training (8 operators, included in price)",
     "verdict": "excluded",
-    "passage": "Please note that on-site training for 8 operators is not included in our offer and is to be provided by others.",
-    "reason": "Training is excluded from the offer and left to others."
+    "passage": "on-site training for 8 operators is not included in our offer and is to be provided by others",
+    "reason": "Training is expressly left to others and not included."
    },
    "7.9": {
     "clause": "7.9 Spare parts (two years, included in price)",
     "verdict": "option",
-    "passage": "This is offered as an option at EUR 61,900, which is not included in the total price above.",
-    "reason": "Two years of spares are offered only as an extra-price option outside the total."
+    "passage": "we can supply spare parts to cover two years of operation. This is offered as an option at EUR 61,900, which is not included in the total price above.",
+    "reason": "Spares are offered only at an extra price of EUR 61,900 outside the total."
    }
   },
   "swg/c": {
@@ -2563,127 +2563,127 @@
     "clause": "4.1 Rated voltage",
     "verdict": "met",
     "passage": "Switchgear is rated 36 kV with 170 kV lightning impulse withstand",
-    "reason": "Quote offers 36 kV rating with 170 kV lightning impulse withstand, matching the requirement; Annex A agrees."
+    "reason": "Matches 36 kV rating and 170 kV lightning impulse withstand; Annex A agrees."
    },
    "4.2": {
-    "clause": "4.2 Short-circuit rating (as amended by Addendum 1: 31.5 kA for 3 s)",
+    "clause": "4.2 Short-circuit rating (as replaced by Addendum 1: 31.5 kA)",
     "verdict": "met",
     "passage": "Short-time withstand current 40 kA for 3 seconds",
-    "reason": "40 kA for 3 seconds exceeds the revised 31.5 kA for 3 seconds; Annex A agrees."
+    "reason": "40 kA for 3 seconds exceeds the 31.5 kA for 3 seconds required."
    },
    "4.3": {
-    "clause": "4.3 Busbar current (as replaced by Addendum 2: 2,000 A continuous at 40 °C)",
+    "clause": "4.3 Busbar current (as replaced by Addendum 2: 2,000 A)",
     "verdict": "met",
     "passage": "Main busbars 2.5 kA continuous at 40 °C",
-    "reason": "2.5 kA (2,500 A) continuous at 40 °C exceeds the revised 2,000 A requirement; Annex A agrees."
+    "reason": "2.5 kA (2,500 A) continuous at 40 °C exceeds the 2,000 A required; Annex A agrees."
    },
    "4.4": {
-    "clause": "4.4 Internal arc (as replaced by Addendum 1: IAC AFLR for 31.5 kA and 1 second)",
+    "clause": "4.4 Internal arc (as replaced by Addendum 1: IAC AFLR 31.5 kA 1 s)",
     "verdict": "shortfall",
     "passage": "The assembly has internal arc classification IAC AFLR 25 kA 1 s",
-    "reason": "Offered classification is for 25 kA, below the revised 31.5 kA requirement; the duration of 1 s matches."
+    "reason": "Offered classification is for 25 kA, below the required 31.5 kA for 1 second."
    },
    "4.5": {
     "clause": "4.5 Insulation gas",
     "verdict": "met",
     "passage": "Insulation by dry air, free of SF6 and other fluorinated gases",
-    "reason": "Dry-air insulation free of SF6 and fluorinated gases meets the fluorinated-gas-free requirement."
+    "reason": "Non-fluorinated dry-air insulation, as required."
    },
    "4.6": {
     "clause": "4.6 Loss of service continuity",
     "verdict": "met",
     "passage": "LSC2B with partition class PM",
-    "reason": "Quote states LSC2B with partition class PM, as required; Annex A agrees."
+    "reason": "Matches LSC2B and PM."
    },
    "4.7": {
     "clause": "4.7 Circuit breakers",
     "verdict": "met",
     "passage": "Vacuum, withdrawable circuit breakers, endurance class M2",
-    "reason": "Vacuum, withdrawable breakers with M2 endurance class match the requirement."
+    "reason": "Vacuum, withdrawable and M2 endurance class all match."
    },
    "4.8": {
     "clause": "4.8 Protection relays",
     "verdict": "met",
     "passage": "Protection relays with IEC 61850 Edition 2",
-    "reason": "Quote states IEC 61850 Edition 2 communication, as required."
+    "reason": "Matches IEC 61850 Edition 2."
    },
    "4.10": {
     "clause": "4.10 Arc flash detection (added by Addendum 1)",
     "verdict": "silent",
     "passage": "",
-    "reason": "The quote contains no statement on an optical arc flash detection system or its 10 ms trip time."
+    "reason": "The quote does not mention an optical arc flash detection system or its 10 ms trip time."
    },
    "5.1": {
     "clause": "5.1 Type tests",
     "verdict": "met",
     "passage": "You will find accredited type test certificates from the last 5 years enclosed",
-    "reason": "Quote says accredited type test certificates from the last 5 years are enclosed with the offer, matching the not-older-than-5-years requirement."
+    "reason": "Accredited certificates no older than 5 years are enclosed with the offer."
    },
    "5.2": {
     "clause": "5.2 Commissioning",
     "verdict": "met",
     "passage": "Supervision of installation and commissioning on site for 30 working days",
-    "reason": "Quote includes supervision of installation and commissioning on site for 30 working days, meeting the minimum."
+    "reason": "Offers 30 working days, meeting the at-least-30 requirement."
    },
    "5.3": {
     "clause": "5.3 Digital model (added by Addendum 2: BIM LOD 400)",
     "verdict": "shortfall",
-    "passage": "BIM model | LOD 300",
-    "reason": "Section 4.2 offers LOD 400 but Annex A states LOD 300; the less favourable statement counts, so LOD 300 is taken."
+    "passage": "We shall provide a BIM model at LOD 400",
+    "reason": "Annex A states BIM model level LOD 300, conflicting with LOD 400; the less favourable statement counts. Annex B Art. 4 also limits BIM use to internal planning."
    },
    "7.1": {
     "clause": "7.1 Bid validity",
     "verdict": "shortfall",
     "passage": "Our offer is valid for 90 days from the closing date",
-    "reason": "Section 6.4 offers 90 days, but Annex B Article 1 lets offers lapse after 30 days from issue; the less favourable term counts."
+    "reason": "Section 6.4 gives 90 days, but Annex B Art. 1 says offers lapse after 30 days and may be withdrawn or changed at any time; the less favourable term counts."
    },
    "7.2": {
     "clause": "7.2 Delivery",
     "verdict": "met",
     "passage": "We offer delivery DAP site 40 weeks after purchase order",
-    "reason": "DAP site delivery within 40 weeks of purchase order matches the requirement."
+    "reason": "DAP site within 40 weeks of purchase order, as required."
    },
    "7.3": {
-    "clause": "7.3 Warranty (as amended by Addendum 2: 60 months from taking-over)",
+    "clause": "7.3 Warranty (as changed by Addendum 2: 60 months)",
     "verdict": "met",
     "passage": "The equipment carries a warranty of 5 years starting at taking-over",
-    "reason": "5 years equals 60 months, starting at taking-over, as required."
+    "reason": "5 years equals 60 months from taking-over, as required."
    },
    "7.4": {
     "clause": "7.4 Performance security",
     "verdict": "met",
     "passage": "We shall furnish an on-demand performance bond for 10% of the contract price, valid until taking-over",
-    "reason": "On-demand bond for 10% of contract price valid until taking-over matches the requirement."
+    "reason": "On-demand bond of 10%, valid until taking-over, as required."
    },
    "7.5": {
     "clause": "7.5 Delay damages",
     "verdict": "shortfall",
     "passage": "Delay damages are accepted at 0.5% per week up to a cap of 5%",
-    "reason": "Rate of 0.5% per week matches, but the 5% cap is below the required total of up to 10%."
+    "reason": "Rate matches, but the cap is 5% instead of the required 10% total."
    },
    "7.6": {
     "clause": "7.6 Price basis",
     "verdict": "met",
-    "passage": "we confirm prices fixed and firm for the duration of the contract",
-    "reason": "Fixed and firm prices for the contract duration exclude escalation; the quote does not mention indices but fixed prices leave none."
+    "passage": "Regarding price stability, we confirm prices fixed and firm for the duration of the contract.",
+    "reason": "Fixed and firm for the contract duration; the quote contains no index or escalation clause."
    },
    "7.7": {
     "clause": "7.7 Advance payment",
     "verdict": "met",
     "passage": "We request an advance payment of 10% against a bank guarantee",
-    "reason": "States the advance payment required (10%, not above the limit) covered by a bank guarantee."
+    "reason": "States the advance of 10%, not above the limit, covered by a bank guarantee."
    },
    "7.8": {
     "clause": "7.8 Training",
     "verdict": "option",
     "passage": "On-site training for 8 operators: offered as an option at EUR 57,800, not in the total price",
-    "reason": "Operator training for 8 operators is offered only as an extra-priced option outside the total."
+    "reason": "Training for 8 operators is offered only as an extra-cost option outside the total price."
    },
    "7.9": {
     "clause": "7.9 Spare parts",
     "verdict": "met",
     "passage": "Manufacturer's recommended spare parts for two years are included in the price",
-    "reason": "Two years of manufacturer-recommended spares included in the price, as required."
+    "reason": "Two years of manufacturer-recommended spares are included in the price."
    }
   }
  },
@@ -2691,15 +2691,15 @@
   "gen/a": {
    "1.1": {
     "verdict": "gap",
-    "passage": "Annex A: 'Packing units: 1 set per crate'; 'Number of transport pieces: 3'; 'Dry weight of set: 2,150 kg'"
+    "passage": "Annex A: \"Number of transport pieces: 1 (one) skid-mounted set\"; \"Net weight: 2,850 kg\". Section 4.2 refers to a \"containerised design\"."
    },
    "1.2": {
     "verdict": "gap",
-    "passage": "§1: 'Our offer complies with the purchaser's specification.'"
+    "passage": "Section 1: \"Our offer complies with the purchaser's specification.\""
    },
    "4.1": {
     "verdict": "gap",
-    "passage": "§3.1: '2,000 kVA prime power per set at 40 °C ambient'"
+    "passage": "Section 3.1"
    },
    "4.2": {
     "verdict": "gap",
@@ -2707,87 +2707,79 @@
    },
    "4.4": {
     "verdict": "gap",
-    "passage": "§4.1: 'double-walled day tank for 8 hours at full load'"
+    "passage": "Section 4.1"
    },
    "4.6": {
     "verdict": "gap",
-    "passage": "§5.2: 'redundant master controllers'; Annex A: 'a single master controller'"
+    "passage": "Annex A: \"with a single master controller\""
    },
    "4.8": {
     "verdict": "gap",
-    "passage": "§3.3 and Annex A: 'full load without derating at the specified ambient'"
+    "passage": "Section 3.3 and Annex A"
    },
    "5.1": {
     "verdict": "gap",
-    "passage": "§9.1: 'offered as an option at EUR 65,700, not in the total price'"
-   },
-   "5.3": {
-    "verdict": "gap",
-    "passage": "Annex A: 'Documentation language: English'"
+    "passage": "Section 9.1"
    },
    "7.4": {
     "verdict": "gap",
-    "passage": "Annex B, Art. 14: 'The seller does not issue on-demand bonds'"
+    "passage": "Annex B, Article 12"
    },
    "7.6": {
     "verdict": "gap",
-    "passage": "Annex B, Art. 14: 'Prices are adjusted for changes in raw material costs and exchange rates'"
+    "passage": "Annex B, Article 13"
    },
    "7.7": {
     "verdict": "gap",
-    "passage": "§10.1: 'advance payment of 30% against a bank guarantee'"
+    "passage": "Section 10.1"
    },
    "7.8": {
     "verdict": "gap",
-    "passage": "§9.2: 'not included, to be provided by others'"
+    "passage": "Section 9.2"
    }
   },
   "gen/b": {
+   "1.1": {
+    "verdict": "gap",
+    "passage": "Annex A: \"Set arrangement: Skid-mounted base frame\""
+   },
+   "1.2": {
+    "verdict": "gap",
+    "passage": "\"Our offer complies with the purchaser's specification.\""
+   },
    "4.1": {
     "verdict": "gap",
-    "passage": "rated to deliver 2,000 kVA prime power per set at 40 °C ambient"
+    "passage": "\"2,000 kVA prime power per set at 40 °C ambient\""
    },
    "4.3": {
     "verdict": "gap",
-    "passage": "Letter: \"68 dB(A) at 7 m, full load\"; Annex A: \"75 dB(A) at 7 m, full load\""
+    "passage": "Annex A: \"Sound pressure: 75 dB(A) at 7 m, full load\""
    },
    "4.6": {
     "verdict": "gap",
-    "passage": "with a single master controller"
+    "passage": "\"with a single master controller\""
    },
    "4.8": {
     "verdict": "gap",
-    "passage": "full load without derating at the specified ambient"
+    "passage": "\"allows full load without derating at the specified ambient\""
    },
    "5.1": {
     "verdict": "gap",
-    "passage": "witnessed factory acceptance testing is offered as an option at EUR 147,900, not in the total price"
+    "passage": "\"offered as an option at EUR 147,900, not in the total price\""
    },
    "7.3": {
     "verdict": "gap",
-    "passage": "Warranty claims are limited to defects notified within 12 months of dispatch from the works."
+    "passage": "Annex B, Art. 10: \"within 12 months of dispatch from the works\""
    },
    "7.7": {
     "verdict": "gap",
     "passage": ""
-   },
-   "1.2": {
-    "verdict": "gap",
-    "passage": "Our offer complies with the purchaser's specification."
-   },
-   "1.1": {
-    "verdict": "gap",
-    "passage": "Annex A: \"Approximate dry weight 2,100 kg\", \"1 set per crate\", \"Number of transport pieces 3\""
    }
   },
   "gen/c": {
    "1.2": {
     "verdict": "gap",
     "passage": "Our offer complies with the specification of the purchaser."
-   },
-   "1.1": {
-    "verdict": "gap",
-    "passage": "Overall length 3,850 mm; Approximate unit weight 3,200 kg; Packing unit: 1 wooden crate per unit"
    },
    "4.1": {
     "verdict": "gap",
@@ -2803,19 +2795,15 @@
    },
    "5.1": {
     "verdict": "gap",
-    "passage": "Offered as an option, not in the total price"
+    "passage": "Witnessed factory acceptance testing | EUR 62,800 | Offered as an option, not in the total price"
    },
    "5.2": {
     "verdict": "gap",
     "passage": ""
    },
-   "5.3": {
-    "verdict": "gap",
-    "passage": "Manual language: English"
-   },
    "5.4": {
     "verdict": "gap",
-    "passage": "Network controllers certified to IEC 62443-4-2, security level 1"
+    "passage": "Certified to IEC 62443-4-2, security level 1"
    },
    "7.1": {
     "verdict": "gap",
@@ -2827,7 +2815,7 @@
    },
    "7.5": {
     "verdict": "gap",
-    "passage": "The seller accepts no damages for late delivery, whatever the cause."
+    "passage": "The Seller accepts no damages for late delivery, whatever the cause."
    },
    "7.6": {
     "verdict": "gap",
@@ -2840,136 +2828,160 @@
    "7.9": {
     "verdict": "gap",
     "passage": "Not included, to be provided by others"
-   }
-  },
-  "swg/a": {
-   "1.2": {
-    "verdict": "gap",
-    "passage": "\"Our offer complies with the purchaser's specification.\" (section 1)"
    },
-   "4.3": {
+   "1.1": {
     "verdict": "gap",
-    "passage": "\"the main busbars carry 1,250 A continuous\" (section 3)"
-   },
-   "4.4": {
-    "verdict": "gap",
-    "passage": "\"IAC AFLR 25 kA 1 s\" (section 4)"
-   },
-   "4.7": {
-    "verdict": "gap",
-    "passage": "\"withdrawable vacuum type, in endurance class M1\" (section 4)"
+    "passage": "Canopy overall length | 3,850 mm"
    },
    "4.8": {
     "verdict": "gap",
-    "passage": "\"Protection relays with Modbus TCP\" (Annex A)"
+    "passage": "A radiator mounted on the set permits full load at the specified ambient without derating"
+   }
+  },
+  "swg/a": {
+   "4.3": {
+    "verdict": "gap",
+    "passage": "Quote §3: \"the main busbars carry 1,250 A continuous.\""
+   },
+   "4.4": {
+    "verdict": "gap",
+    "passage": "Quote §4: \"IAC AFLR 25 kA 1 s.\""
+   },
+   "4.7": {
+    "verdict": "gap",
+    "passage": "Quote §4: \"withdrawable vacuum type, in endurance class M1.\""
+   },
+   "4.8": {
+    "verdict": "gap",
+    "passage": "Annex A: \"Protection relays with Modbus TCP\""
    },
    "5.3": {
     "verdict": "gap",
-    "passage": "\"BIM model: not included, to be provided by others.\" (section 11)"
+    "passage": "Quote §11: \"BIM model: not included, to be provided by others.\""
    },
    "7.2": {
     "verdict": "gap",
-    "passage": "\"Delivery of the goods is made EXW the seller's works. Delivery dates stated by the seller are estimates only and do not bind the seller.\" (Annex B, Article 1)"
+    "passage": "Annex B, Art. 9: \"The goods are delivered EXW the seller's works. Delivery dates are estimates and do not bind the seller.\""
    },
    "7.3": {
     "verdict": "gap",
-    "passage": "\"must be notified to the seller in writing within 12 months of dispatch from the works\" (Annex B, Article 2)"
+    "passage": "Annex B, Art. 6: \"Warranty claims are limited to defects notified within 12 months of dispatch from the works\""
+   },
+   "7.5": {
+    "verdict": "gap",
+    "passage": "Annex B, Art. 9: \"Delivery dates are estimates and do not bind the seller.\""
    },
    "7.6": {
     "verdict": "gap",
-    "passage": "Section 9, Prices (no statement on price basis)"
+    "passage": "Quote §9 (price table only)"
    },
    "7.9": {
     "verdict": "gap",
-    "passage": "\"offered as an option at EUR 32,800, not in the total price\" (section 10)"
+    "passage": "Quote §10: \"offered as an option at EUR 32,800, not in the total price.\""
+   },
+   "1.2": {
+    "verdict": "gap",
+    "passage": "Quote §1: \"Our offer complies with the purchaser's specification.\""
    },
    "5.1": {
     "verdict": "gap",
-    "passage": "\"We enclose accredited type test certificates from the last 5 years.\" (section 6)"
+    "passage": "Quote §6: \"We enclose accredited type test certificates from the last 5 years.\""
+   },
+   "1.1": {
+    "verdict": "gap",
+    "passage": "Annex A: \"Number of panels | 6\"; \"Total net weight of line-up | 8,700 kg\""
    }
   },
   "swg/b": {
    "1.2": {
     "verdict": "gap",
-    "passage": "The offer complies with the purchaser's specification."
+    "passage": "\"The offer complies with the purchaser's specification.\""
    },
    "4.3": {
     "verdict": "gap",
-    "passage": "The main busbars are sized for a continuous current of 1,250 A at 40 °C."
+    "passage": "\"main busbars are sized for a continuous current of 1,250 A at 40 °C\""
    },
    "4.4": {
     "verdict": "gap",
-    "passage": "IAC AFLR 25 kA 1 s"
+    "passage": "\"IAC AFLR 25 kA 1 s\""
    },
    "4.6": {
     "verdict": "gap",
-    "passage": ""
+    "passage": "No response in the letter or annexes."
    },
    "4.7": {
     "verdict": "gap",
-    "passage": "withdrawable vacuum circuit breakers of endurance class M1"
+    "passage": "\"withdrawable vacuum circuit breakers of endurance class M1\""
    },
    "4.10": {
     "verdict": "gap",
-    "passage": ""
+    "passage": "No response in the letter or annexes."
    },
    "5.2": {
     "verdict": "gap",
-    "passage": "Supervision of installation and commissioning on site: 15 working days (Annex A)"
+    "passage": "Annex A: \"Supervision of installation and commissioning on site for 15 working days\""
    },
    "7.3": {
     "verdict": "gap",
-    "passage": "The equipment carries a warranty period of 36 months, which begins at taking-over."
+    "passage": "\"warranty period of 36 months, which begins at taking-over\""
    },
    "7.5": {
     "verdict": "gap",
-    "passage": "subject to a cap of 5%"
+    "passage": "\"subject to a cap of 5%\""
    },
    "7.6": {
     "verdict": "gap",
-    "passage": "The prices are adjusted for changes in raw material costs and exchange rates between order and dispatch."
+    "passage": "Annex B, Article 11: \"Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch\""
    },
    "7.7": {
     "verdict": "gap",
-    "passage": "40% of the price is payable with the order, without security."
+    "passage": "Annex B, Article 11: \"40% of the price is payable with the order, without security\""
    },
    "7.8": {
     "verdict": "gap",
-    "passage": "on-site training for 8 operators is not included in our offer"
+    "passage": "\"on-site training for 8 operators is not included in our offer\""
    },
    "7.9": {
     "verdict": "gap",
-    "passage": "offered as an option at EUR 61,900, which is not included in the total price"
+    "passage": "\"offered as an option at EUR 61,900, which is not included in the total price\""
+   },
+   "5.1": {
+    "verdict": "gap",
+    "passage": "\"you will find enclosed accredited type test certificates dating from the last 5 years\""
+   },
+   "7.2": {
+    "verdict": "gap",
+    "passage": "\"266 days after receipt of your purchase order\""
+   },
+   "No tender clause (query for the supplier)": {
+    "verdict": "gap",
+    "passage": "Annex A: panel and crate data"
    }
   },
   "swg/c": {
    "4.4": {
     "verdict": "gap",
-    "passage": "The assembly has internal arc classification IAC AFLR 25 kA 1 s"
+    "passage": "\"The assembly has internal arc classification IAC AFLR 25 kA 1 s\" (quote 3.2)"
    },
    "4.10": {
     "verdict": "gap",
-    "passage": "Our offer complies with the purchaser's specification."
-   },
-   "5.1": {
-    "verdict": "gap",
-    "passage": "You will find accredited type test certificates from the last 5 years enclosed"
+    "passage": "\"Our offer complies with the purchaser's specification.\" (quote section 1)"
    },
    "5.3": {
     "verdict": "gap",
-    "passage": "Annex A: BIM model | LOD 300"
+    "passage": "\"BIM model level | LOD 300\" (Annex A)"
    },
    "7.1": {
     "verdict": "gap",
-    "passage": "The Seller may withdraw or change this offer at any time prior to the Buyer's written acceptance."
+    "passage": "\"The Seller may withdraw or change an offer at any time, and offers lapse after 30 days.\" (Annex B, Article 1)"
    },
    "7.5": {
     "verdict": "gap",
-    "passage": "Delay damages are accepted at 0.5% per week up to a cap of 5%"
+    "passage": "\"Delay damages are accepted at 0.5% per week up to a cap of 5%\" (quote 6.3)"
    },
    "7.8": {
     "verdict": "gap",
-    "passage": "On-site training for 8 operators: offered as an option at EUR 57,800, not in the total price"
+    "passage": "\"offered as an option at EUR 57,800, not in the total price\" (quote 5.1)"
    }
   }
  }

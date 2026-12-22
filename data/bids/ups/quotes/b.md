@@ -48,110 +48,113 @@ Ashdown Power Conversion
 
 ---
 
-## Annex A - Technical data sheet
+Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Equipment description | Uninterruptible power supply system |
-| Product family | Ashdown Power Conversion UPS series |
-| Installation location | Indoor, free-standing |
 | Input current distortion | 5% at full load |
-| Power module replacement | Power modules replaceable without transfer to bypass |
-| Autonomy | 7 minutes at full load at battery end of life |
+| Power modules | Replaceable without transfer to bypass |
+| Battery backup time | 7 minutes at full load at battery end of life |
 | Static bypass | Centralised static bypass, 100% continuous |
-| Off-gas detection | Off-gas detection in each battery cabinet, wired to the fire alarm |
+| Battery cabinet safety | Off-gas detection in each battery cabinet, wired to the fire alarm |
 | Battery chemistry | Lithium iron phosphate batteries tested to UL 9540A |
-| Cabinet material | Sheet steel |
-| Cabinet finish | Powder coated |
-| Paint colour, power cabinet | RAL 7016 anthracite grey |
-| Paint colour, battery cabinet | RAL 7016 anthracite grey |
+| Cabinet colour | RAL 7035 light grey |
+| Cabinet material | Powder-coated sheet steel |
+| Cabinet width | 600 mm |
+| Cabinet depth | 900 mm |
+| Cabinet height | 1,950 mm |
+| Cabinet net weight | 480 kg |
+| Battery cabinet width | 600 mm |
+| Battery cabinet depth | 900 mm |
+| Battery cabinet height | 1,800 mm |
+| Battery cabinet net weight | 620 kg |
 | Cable entry side | Bottom |
-| Cable entry plate | Removable gland plate |
-| Power cabinet dimensions (W × D × H) | 800 mm × 900 mm × 1,950 mm |
-| Battery cabinet dimensions (W × D × H) | 600 mm × 900 mm × 1,950 mm |
-| Power cabinet weight | 480 kg |
-| Battery cabinet weight, empty | 210 kg |
-| Front service clearance | 800 mm |
-| Rear service clearance | 600 mm |
-| Number of transport pieces | 3 |
-| Packing units | 1 unit per pallet |
-| Pallet type | Wooden pallet |
-| Nameplate language | English |
-| Nameplate content | Model, serial number and electrical data |
-| Display language | English |
-| Documentation language | English |
-| Drawing format | PDF and DWG |
-| Drawing revision | Latest revision at time of issue |
-| Serial number format | As shown on nameplate |
+| Cable entry plate | Removable, undrilled gland plate |
+| Door hinge side | Left |
+| Lifting points | 4 integral lifting eyes per cabinet |
+| Floor fixing holes | 4 per cabinet |
+| Transport pieces per system | 4 |
+| Packing unit | Wooden pallet, shrink-wrapped |
+| Packing unit dimensions | 1,200 mm × 1,000 mm × 2,100 mm |
+| Gross weight per transport piece | 520 kg |
+| Drawing sheet size | A3 |
+| Dimension units on drawings | mm |
+| Fastener finish | Zinc-plated |
+| Access clearance at front | 800 mm |
+| Cabinet top surface | Flat, with lifting eyes removable after installation |
+| Battery cabinet cable entry side | Bottom |
+| Battery cabinet door hinge side | Left |
+
+Annex A - Technical data sheet is part of this offer.
 
 ---
 
-## Annex B - General terms of sale
+Annex B - General terms of sale
 
 **Article 1 – Governing law**
 
-These general terms of sale and every contract to which they apply are governed by the laws of England and Wales, without regard to its conflict of laws rules. The parties exclude the application of the United Nations Convention on Contracts for the International Sale of Goods. Any dispute that cannot be settled amicably shall be submitted to the exclusive jurisdiction of the courts of London, England.
+The contract formed under these general terms of sale shall be governed by the law of the jurisdiction agreed between the Seller and the Buyer in writing. The parties exclude the application of any conflict of laws rules that would lead to the law of another jurisdiction. Any dispute arising from or in connection with the contract shall be resolved in accordance with the governing law so agreed, and the parties shall first seek to settle it amicably through senior representatives.
 
 **Article 2 – Confidentiality**
 
-Each party shall keep confidential all technical, commercial and financial information received from the other party in connection with the contract, and shall use such information solely for the purpose of performing its obligations. Confidential information may be disclosed to employees, advisers and subcontractors who need to know it and who are bound by equivalent obligations. This obligation does not apply to information that is or becomes publicly available without breach of this article, or that must be disclosed by law.
+Each party shall keep confidential all non-public information received from the other party in connection with the contract, and shall use such information solely for the purposes of performing the contract. Confidential information may be disclosed only to employees, officers, and advisers who need to know it and who are bound by equivalent obligations. This obligation does not apply to information that is or becomes public without breach, or that must be disclosed by law or by a competent authority.
 
 **Article 3 – Intellectual property**
 
-All drawings, manuals, software, specifications and other technical documents provided by the Seller remain the intellectual property of the Seller or its licensors. The Buyer receives no rights in such material beyond the right to use it for the installation, operation and maintenance of the equipment supplied. The Buyer shall not copy, modify, translate or pass such documents to third parties without the Seller's prior written consent. Nothing in these terms transfers ownership of any patent, trademark or know-how of the Seller.
+All intellectual property rights in drawings, software, specifications and other technical material supplied by the Seller remain vested in the Seller or its licensors. Nothing in the contract transfers ownership of such rights to the Buyer. The Buyer may use such material solely for the operation, maintenance and repair of the equipment supplied under the contract, and may not copy, modify, or disclose it to third parties without the Seller's prior written consent. Pre-existing know-how of either party remains the property of that party.
 
 **Article 4 – Export control**
 
-The Buyer shall comply with all applicable export control and sanctions laws of the United Kingdom, the European Union, the United States and any other jurisdiction relevant to the transaction. The Buyer shall not re-export, transfer or make available the equipment, software or technical documents to any person or destination where such activity requires an authorisation that has not been obtained. The Seller may suspend performance where an export licence is refused or revoked, and the Buyer shall provide end-use information on request.
+Each party shall comply with all applicable export control laws and regulations, including those governing the export, re-export and transfer of goods, software and technology. The Buyer shall not export, re-export or transfer the equipment or related technical information to any destination, end user or end use for which a licence or other authorisation is required, unless that authorisation has first been obtained.
 
 **Article 5 – Assignment**
 
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party, such consent not to be unreasonably withheld. The Seller may, however, assign its rights to a company within its group of companies by written notice to the Buyer. Any purported assignment in breach of this article is void. Subcontracting of part of the work does not by itself constitute an assignment, although the Seller remains responsible for its subcontractors.
+Neither party may assign, transfer or otherwise dispose of any of its rights or obligations under the contract without the prior written consent of the other party, such consent not to be unreasonably withheld or delayed. Any purported assignment in breach of this article shall be void. Nothing in this article prevents either party from assigning the contract to a successor to all or substantially all of its business, provided that the successor agrees in writing to be bound by the contract.
 
 **Article 6 – Notices**
 
-Any notice under the contract shall be in writing, in the English language, and shall be served by hand, by registered post or by email to the address stated in the contract documents. A notice takes effect on receipt. Email notices are deemed received on the business day following transmission unless the sender receives an automated failure message. Either party may change its notice address by giving written notice to the other party.
+Any notice given under the contract shall be in writing and shall be delivered by hand, by registered post or by electronic mail to the address designated by the receiving party for that purpose. A notice shall be deemed received when delivered to that address, or, if sent by electronic mail, at the time of transmission, unless the sender receives an automated message of non-delivery. Either party may change its address for notices by giving written notice to the other party in accordance with this article.
 
 **Article 7 – Severability**
 
-If any provision of these terms is found to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall negotiate in good faith a valid replacement provision that achieves, as closely as possible, the commercial purpose of the provision concerned. The invalidity of one provision shall not affect the enforceability of the contract as a whole, unless the invalid provision is so essential that the contract cannot reasonably continue without it.
+If any provision of the contract or of these general terms of sale is held to be invalid, illegal or unenforceable, that provision shall be deemed modified to the minimum extent necessary to make it valid and enforceable. The remaining provisions shall continue in full force and effect. The parties shall negotiate in good faith a valid replacement provision that achieves, as nearly as possible, the commercial purpose of the original provision.
 
 **Article 8 – Data protection**
 
-Each party shall comply with the data protection legislation applicable to the processing of personal data in connection with the contract, including the UK General Data Protection Regulation and the EU General Data Protection Regulation where applicable. Personal data of the other party's staff shall be used only for administering the contract and shall be protected by appropriate technical and organisational measures. Where one party processes personal data on behalf of the other, the parties shall conclude a separate processing agreement before such processing begins.
+Each party shall comply with the data protection legislation applicable to the processing of personal data in connection with the contract. Where one party processes personal data on behalf of the other, the parties shall agree in writing the terms required by such legislation before processing begins. Each party shall implement appropriate technical and organisational measures to protect personal data against accidental loss, unauthorised access, alteration or disclosure, and shall notify the other party without undue delay of any relevant breach.
 
-**Article 9 – Contract language**
+**Article 9 – Packaging**
 
-The contract and these general terms are drawn up in the English language. Where any translation is provided for convenience, the English text shall prevail in case of discrepancy. Technical documents, nameplates and drawings shall be in the languages stated in the contract documents, and where no language is stated, English shall apply. All correspondence concerning the interpretation of the contract shall be conducted in English.
+The Seller shall pack the equipment in a manner that protects it against the usual risks of handling and storage encountered in the course of transport. Packaging shall be marked with the identification details of the equipment and the number of the relevant transport piece. Packaging materials that are not reusable shall be disposed of by the Buyer in accordance with applicable environmental legislation.
 
-**Article 10 – Packaging**
+**Article 10 – Waiver**
 
-Equipment shall be packed in a manner suitable for transport by road, sea or air and for handling by forklift or crane, with each transport piece clearly marked with its identification number and orientation. Packing units and the number of transport pieces are as stated in the contract documents. Handling marks are shown on the packing list supplied with the equipment. The Buyer shall inspect each transport piece on receipt and record any visible damage on the carrier's document before signing it.
+No failure or delay by either party in exercising any right or remedy under the contract shall operate as a waiver of that right or remedy. A single or partial exercise of any right or remedy shall not preclude any further exercise of it or the exercise of any other right or remedy. A waiver shall be effective only if it is given in writing and signed by an authorised representative of the party granting it.
 
-**Article 11 – Force majeure**
+**Article 11 – Records**
 
-Neither party shall be liable for failure or delay in performing its obligations to the extent caused by an event of force majeure beyond its reasonable control. Such events include natural disasters, epidemics, war, terrorism, government action, and industrial action outside the affected party's workforce. The affected party shall notify the other party without undue delay and shall use reasonable endeavours to mitigate the effects. If the event continues for an extended period, either party may terminate the affected part of the contract by written notice.
+Each party shall maintain complete and accurate records of matters relating to the contract, including correspondence, instructions, and records of equipment identification. Such records shall be kept for the period required by applicable law and shall be made available to the other party on reasonable written request, subject always to the confidentiality obligations in these general terms of sale. Neither party shall alter or destroy any record during any period in which it is required to be retained.
 
-**Article 12 – Records**
+**Article 12 – Code of conduct**
 
-Each party shall keep complete and accurate records relating to the contract, including correspondence, technical documents, inspection records and the identification of equipment supplied. Records shall be retained for the period required by applicable law and shall be made available to the other party on reasonable written request, subject to the confidentiality obligations in these terms. Records held in electronic form are acceptable provided they can be reproduced in legible form.
+Each party shall conduct its business in accordance with applicable anti-bribery and anti-corruption laws and with recognised principles of ethical business conduct. Neither party shall offer, give, request or accept any improper inducement, gift or other advantage in connection with the contract. Each party shall ensure that its employees, agents and subcontractors involved in the contract are made aware of these principles and comply with them. Each party shall promptly report to the other any reasonably suspected breach of this article.
 
-**Article 13 – Code of conduct**
+**Article 13 – Sanctions**
 
-Each party shall conduct its business in accordance with applicable anti-bribery and anti-corruption laws, including the UK Bribery Act 2010, and shall not offer, give, request or accept any improper advantage in connection with the contract. Each party shall respect applicable labour, health and safety and environmental laws and shall require the same of its subcontractors. The Seller's supplier code of conduct is available on request. Breach of this article entitles the other party to terminate the contract by written notice.
+Neither party shall perform any obligation under the contract where doing so would breach economic or trade sanctions administered by the United Nations, the European Union, the United Kingdom or the United States of America that apply to that party. Each party shall notify the other without delay if it becomes subject to any such sanctions that may affect performance of the contract. Where performance is prohibited by such sanctions, the affected obligations shall be suspended for so long as the prohibition remains in force.
 
-**Article 14 – Security instruments**
+**Article 14 – Headings and interpretation**
 
-Security instruments are governed by this article. The Seller does not issue on-demand bonds; a letter from the parent company is available instead. Such letter is issued by the parent company alone, is provided on request, and shall be read together with the terms of its own wording. The Buyer acknowledges that the letter does not create any obligation of the Seller beyond those set out in these terms.
+Headings are inserted for convenience only and do not affect the interpretation of these general terms of sale. Words in the singular include the plural and vice versa. References to articles are to the articles of these general terms of sale. For the avoidance of doubt, the Seller does not issue on-demand bonds; a letter from the parent company is available instead. The words including and include shall be construed without limitation.
 
 ---
 
-## Annex C - About us
+Annex C - About us
 
-Ashdown Power Conversion designs and manufactures power conversion equipment for industrial and commercial customers. The company was established as a specialist in power electronics and has since grown into an international supplier of uninterruptible power supply systems, battery energy storage and related switchgear services. Its history is built on long-standing relationships with consultants, contractors and end users in process industries, data centres, transport infrastructure and healthcare.
+Ashdown Power Conversion designs and manufactures uninterruptible power supply systems for industrial and commercial customers. The company has grown over several decades from a small engineering workshop into an international supplier with customers in many sectors, including manufacturing, transport, healthcare and data infrastructure. Its engineering effort remains centred on power electronics, battery energy storage and control software, with a continuing programme of product development.
 
-The company operates manufacturing and assembly facilities in several locations, where power modules, control cabinets and battery systems are built to documented procedures. Production areas are organised so that mechanical assembly, electrical wiring, software loading and final inspection take place in separate, controlled stages. Each factory maintains traceability for components and finished units, and engineering teams support customers with drawings, documentation and installation guidance.
+Production takes place at two factories, where assembly, wiring and functional checks are carried out by trained teams working to documented procedures. The main site combines cabinet fabrication, power module assembly and battery integration under one roof, while the second facility supports regional supply and final configuration of systems.
 
-Ashdown holds certifications for its quality management and environmental management systems, and its products are designed with reference to recognised international standards for safety and electromagnetic compatibility. Certificates are available to customers on request, and the company reviews its management systems regularly through internal audits and external assessments.
+Ashdown operates a quality management system and an environmental management system that are independently audited against recognised international standards. The company also maintains a health and safety programme and a supplier qualification process. These arrangements are reviewed regularly, and improvements are made as products, markets and regulations evolve.
 
-Continuous improvement, staff training and responsible sourcing remain central to the way the company works. Ashdown aims to provide reliable equipment, clear documentation and dependable technical support throughout the life of each installation.
+Ashdown works closely with its customers from specification through to commissioning support, drawing on its engineering experience to propose solutions suited to each installation.

@@ -147,109 +147,108 @@ Yours faithfully,
 
 ---
 
-# Annex A - Technical data sheet
+## Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Equipment | 33 kV indoor metal-enclosed switchgear |
+| Product | 33 kV metal-enclosed switchgear line-up |
+| Installation | Indoor, floor-mounted |
 | Rated voltage | 36 kV |
-| Rated lightning impulse withstand voltage | 170 kV |
-| Loss of service continuity category | LSC2B |
+| Lightning impulse withstand voltage | 170 kV |
+| Loss of service continuity class | LSC2B |
 | Partition class | PM |
+| Protection relay communication | IEC 61850 Edition 2 |
 | Short-time withstand current | 40 kA for 3 seconds |
 | Main busbars | 2.5 kA continuous at 40 °C |
-| Protection relays | IEC 61850 Edition 2 |
-| BIM model | LOD 300 |
-| Overall dimensions per panel (W × D × H) | 800 mm × 1,500 mm × 2,300 mm |
-| Weight per panel (approx.) | 1,150 kg |
-| Enclosure paint colour | RAL 7035 |
-| Cable entry side | Front (bottom entry) |
-| Cable compartment cover | Bolted, front access |
-| Front cover material | Powder-coated sheet steel |
-| Base frame material | Hot-dip galvanised steel |
-| Lifting points | Four, marked on base frame |
-| Nameplate language | English and Turkish |
-| Nameplate material | Engraved laminated plastic |
-| Drawing format | DWG and PDF |
-| Drawing sheet size | A3 |
-| Documentation language | English |
-| Packing units | One wooden crate per panel |
-| Number of transport pieces | 6 |
-| Crate dimensions | 1,000 mm × 1,700 mm × 2,500 mm |
-| Gross weight per crate (approx.) | 1,300 kg |
-| Crate labelling | Handling pictograms on two sides |
-| Floor fixing holes | Four per panel base frame |
+| BIM model level | LOD 300 |
+| Panel width | 600 mm |
+| Panel depth | 1,400 mm |
+| Panel height | 2,300 mm |
+| Net weight per panel | 1,150 kg |
+| Number of panels per line-up | 6 |
+| Cable entry side | Bottom, rear |
+| Operating side | Front |
+| Front control height | 1,000 mm |
+| Enclosure paint colour | RAL 7035 light grey |
+| Busbar material | Copper |
+| Nameplate material | Stainless steel |
+| Lifting points per panel | 4, top of panel |
+| Packing unit | 1 panel per crate |
+| Crate dimensions (L × W × H) | 1,600 × 1,500 × 2,500 mm |
+| Crate gross weight | 1,350 kg |
+| Number of transport pieces | 6 per line-up |
+| Drawing sheet size | A1 |
+| Drawing scale | 1:50 |
+| Handle type | Removable, lockable |
 
 ---
 
-# Annex B - General terms of sale
+## Annex B - General terms of sale
 
-**Article 1 - Offers**
+### Article 1 - Offers
 
-The Seller may withdraw or change this offer at any time prior to the Buyer's written acceptance. Unless expressly stated otherwise, offers lapse after 30 days from their date of issue, and the Buyer shall have no further right to accept an offer after that date. Figures, descriptions and attachments are provided in good faith and are subject to confirmation in the final contract documents.
+Each offer made by the Seller is subject to these general terms of sale. The Seller may withdraw or change an offer at any time, and offers lapse after 30 days. Any change to an offer shall be communicated in writing to the Buyer and shall take effect only upon such communication. The Buyer shall therefore confirm its acceptance within the stated period, failing which the offer shall no longer bind the Seller. Nothing in this Article obliges the Seller to enter into any contract.
 
-**Article 2 - Governing law**
+### Article 2 - Governing law
 
-These general terms and any contract concluded on the basis of the offer shall be governed by the laws of the Republic of Turkey. Any dispute arising out of or in connection with such contract shall be submitted to the competent courts designated in the contract, without prejudice to any mandatory provisions of law that confer exclusive jurisdiction on other authorities. The parties shall first seek to resolve disputes amicably through good faith negotiation.
+These general terms of sale and every offer, order or contract to which they apply shall be governed by and construed in accordance with the laws of the Republic of Türkiye. The parties agree that the courts of Istanbul, Turkey shall have jurisdiction over any dispute arising from or in connection with them, without prejudice to any mandatory provision of applicable law.
 
-**Article 3 - Confidentiality**
+### Article 3 - Confidentiality
 
-Each party shall keep confidential all technical drawings, specifications, commercial information and other non-public information received from the other party in connection with the offer. Such information shall be used solely for evaluating the offer and performing any resulting contract, and shall not be disclosed to third parties without prior written consent. The obligation does not apply to information that is or becomes publicly available, or where disclosure is required by law or by a competent authority.
+Each party shall keep confidential all information received from the other party in connection with an offer or contract. Confidential information may be disclosed only to employees, advisers and subcontractors who need to know it and who are bound by equivalent obligations of confidence. These obligations do not apply to information that is or becomes publicly available through no fault of the receiving party, or that must be disclosed by law or by a competent authority.
 
-**Article 4 - Intellectual property**
+### Article 4 - Intellectual property
 
-All drawings, calculations, software, documentation and other materials prepared by the Seller remain the intellectual property of the Seller. No rights other than those expressly stated in the contract are transferred to the Buyer by implication. The Buyer shall not reproduce, modify or disclose such materials to third parties without the Seller's prior written consent. Any building information model supplied under the contract shall be used only for the purposes of the project to which it relates.
+All drawings, models, software, specifications, know-how and other intellectual property rights created or owned by the Seller remain the exclusive property of the Seller. No licence or other right is granted to the Buyer except as expressly stated in a written agreement signed by both parties. The Buyer shall not copy, modify, reverse engineer or disclose the Seller's materials to third parties without prior written consent. Building information models provided with an offer are supplied for the Buyer's internal planning use only.
 
-**Article 5 - Export control**
+### Article 5 - Export control
 
-The parties shall comply with all applicable export control and sanctions laws, including those of the Republic of Turkey and, where applicable, the European Union and the United States. The Buyer shall provide the end-use and end-user information reasonably required to assess compliance. The Seller shall not be obliged to perform where such performance would breach applicable export control or sanctions requirements. Each party shall promptly notify the other of any potential breach of this Article.
+Each party shall comply with all export control and customs laws and regulations applicable to the goods, technology and software supplied under an offer or contract, including licensing requirements for re-export. The Buyer shall not export, re-export or transfer the goods to any destination, end user or end use for which a licence or authorisation is required, unless such licence has first been obtained. The Buyer shall provide the Seller with the information reasonably requested to classify the goods and to confirm the end use.
 
-**Article 6 - Assignment**
+### Article 6 - Assignment
 
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party. Any purported assignment in breach of this Article shall be void. The Seller may, however, engage qualified subcontractors while remaining responsible to the Buyer for their performance. Consent under this Article shall not be unreasonably withheld.
+Neither party may assign, transfer or otherwise dispose of any of its rights or obligations under an offer or contract without the prior written consent of the other party, such consent not to be unreasonably withheld. Any purported assignment made in breach of this Article shall be void. Any consent given under this Article shall be recorded in writing and shall apply only to the specific assignment described in it.
 
-**Article 7 - Notices**
+### Article 7 - Notices
 
-All notices under these general terms shall be made in writing and delivered by hand, by registered post or by electronic mail to the addresses stated in the contract or subsequently notified in writing. A notice delivered by hand or electronic mail during business hours shall be deemed received on the day of delivery, and otherwise on the next business day. Each party shall promptly inform the other of any change to its notice address.
+Any notice under these general terms of sale shall be in writing and shall be served by hand, by registered post or by email to the address of the receiving party stated in the offer or contract. A notice served by hand takes effect on receipt, a notice sent by registered post takes effect on the date of receipt shown on the postal record, and an email takes effect when it is sent, unless the sender receives an automatic message indicating failure of transmission.
 
-**Article 8 - Severability**
+### Article 8 - Data protection
 
-If any provision of these general terms is held to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the affected provision with a valid provision that comes as close as possible to the economic and legal intent of the original. The invalidity of one provision shall not affect the validity of the contract as a whole, unless the provision is essential to its purpose.
+Each party shall comply with the personal data protection legislation applicable to it, including the Law on the Protection of Personal Data where applicable. Personal data of contact persons exchanged between the parties shall be processed solely for the purposes of the offer, the contract and related administration. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure, and shall notify the other party without undue delay of any personal data breach affecting that data.
 
-**Article 9 - Data protection**
+### Article 9 - Packaging
 
-Each party shall process personal data contained in the offer or the contract in compliance with applicable data protection legislation, including Law No. 6698 on the Protection of Personal Data and, where applicable, Regulation (EU) 2016/679. Personal data shall be processed only for the purposes of evaluating the offer, performing the contract and meeting legal obligations. Each party shall implement appropriate technical and organisational measures to protect such data against unauthorised access.
+Unless otherwise stated in an offer, the Seller shall pack the goods in a manner suitable for transport and storage under normal conditions, using crates, supports and protective covers as the Seller considers appropriate. Packing materials shall be marked with the Seller's identification and with the packing unit indicated in the data sheet. Packing methods may be determined by the Seller, provided that they comply with the applicable transport regulations. Packing materials designated for return may be collected by the Seller on request.
 
-**Article 10 - Contract language**
+### Article 10 - Waiver
 
-The offer and any contract concluded on its basis shall be drawn up in English. Where a translation is provided for convenience, the English text shall prevail in case of inconsistency. Nameplates and drawings shall follow the languages and formats set out in the technical data sheet and shall be read together with the English text. Communications between the parties shall be conducted in English unless otherwise agreed in writing.
+No failure or delay by either party in exercising any right under these general terms of sale shall operate as a waiver of that right. A waiver is effective only if given in writing and signed by the waiving party, and applies only to the specific instance for which it is given. The single or partial exercise of any right shall not preclude any further exercise of it or of any other right.
 
-**Article 11 - Packaging**
+### Article 11 - Records
 
-The Seller shall pack the equipment in a manner suitable for transport and protective against moisture, mechanical impact and normal handling. Packing units, crate dimensions and the number of transport pieces are stated in the technical data sheet. Each crate shall bear the labels and pictograms required for safe handling, lifting and storage. The Buyer shall inspect the packing upon receipt and note any visible irregularity on the consignment documents.
+Each party shall keep complete and accurate records of offers, orders, correspondence and approvals relating to the goods for the period required by applicable law. Records may be kept in electronic form provided that they can be reproduced accurately and in full. Each party may inspect the other party's relevant records on reasonable prior notice, during normal business hours, and solely to verify compliance with these general terms of sale.
 
-**Article 12 - Force majeure**
+### Article 12 - Code of conduct
 
-Neither party shall be considered in breach of its obligations to the extent that performance is prevented by events beyond its reasonable control, including natural disasters, epidemics, war and governmental measures. The affected party shall notify the other party without undue delay and use reasonable efforts to mitigate the effects of the event. The parties shall thereafter consult in good faith on the consequences for the contract.
+Each party shall conduct its business in accordance with applicable anti-corruption, anti-bribery and fair competition laws, and shall not offer, give, request or accept any improper advantage in connection with an offer or contract. The Seller maintains a code of conduct for its employees and suppliers, and the Buyer is encouraged to observe equivalent standards. Any concern about a breach of this Article may be reported to the other party in writing, and each party shall cooperate in good faith to examine it.
 
-**Article 13 - Records**
+### Article 13 - Sanctions
 
-Each party shall maintain complete and accurate records of correspondence, technical approvals, inspection reports and other documents relating to the contract for the period required by applicable law. Records may be kept in electronic form provided they remain legible and retrievable. On reasonable notice, each party may inspect the relevant records of the other to verify compliance with the contract.
+Each party confirms that neither it nor, to its knowledge, any of its owners, directors or controlling persons is listed on any sanctions list maintained by the United Nations, the European Union, the United Kingdom or the United States. Neither party shall perform any obligation under an offer or contract where doing so would breach applicable sanctions. The Seller may suspend performance for as long as sanctions prevent it.
 
-**Article 14 - Code of conduct**
+### Article 14 - Headings, interpretation and severability
 
-The parties shall conduct their business ethically and in compliance with applicable anti-corruption, anti-bribery, competition and labour laws. Neither party shall offer, give, request or accept any improper advantage in connection with the offer or any resulting contract. Each party expects its suppliers and subcontractors to observe equivalent standards. Either party shall promptly report to the other any suspected breach of this Article.
+Headings in these general terms of sale are for convenience only and do not affect their interpretation. Words in the singular include the plural and vice versa, and the word including shall be read without limitation. If any provision is held invalid or unenforceable by a competent court, that provision shall be modified to the minimum extent necessary, and the remaining provisions shall continue in full force and effect.
 
 ---
 
-# Annex C - About us
+## Annex C - About us
 
-Vestra Elektrik San. A.Ş. is a Turkish manufacturer of medium-voltage switchgear and related electrical equipment. The company was established to supply reliable power distribution products to utilities, industrial plants and infrastructure projects, and it has grown into a recognised supplier serving customers in several regions.
+Vestra Elektrik San. A.Ş. is a Turkish manufacturer of medium-voltage switchgear and related electrical equipment. The company was founded with the aim of supplying dependable switching and protection products to utilities, industrial plants and infrastructure projects. Over the years it has broadened its range from basic metal-enclosed panels to complete indoor switchgear line-ups, and it has built long-standing relationships with customers in the energy, manufacturing and public works sectors.
 
-Over time, the company has broadened its engineering and manufacturing capabilities, developing indoor switchgear solutions for demanding operating environments. Product development relies on close cooperation between design engineers, testing specialists and project teams.
+Production takes place at the company's manufacturing sites, where assembly, busbar preparation, wiring and final inspection are carried out in separate, clearly identified work areas. The factories are organised to keep components traceable from receipt to dispatch, and production planning is coordinated by an engineering team that works closely with customers on project-specific arrangements.
 
-Vestra operates production facilities in Turkey where metal fabrication, busbar assembly, wiring and final testing are carried out under controlled conditions. The factories allow flexible production of standard and customised configurations, and each assembled unit is checked in dedicated testing and inspection areas.
+Vestra Elektrik maintains a quality management system and holds certifications covering quality, environmental and occupational health and safety management, which are reviewed regularly by independent certification bodies. The company updates its processes in line with applicable national and international standards as they evolve, and it keeps its internal procedures under controlled review.
 
-The company maintains a quality management system based on recognised international standards, supported by regular internal audits and external surveillance audits. Manufacturing and testing records are kept in a structured form to support traceability.
-
-Vestra also applies building information modelling in its engineering process, which supports project coordination and clear technical documentation. The company remains committed to the continuous improvement of its products and services.
+Looking ahead, Vestra Elektrik intends to keep investing in modern engineering tools and in reliable production practices, so that customers can rely on consistent quality and clear communication throughout every project.

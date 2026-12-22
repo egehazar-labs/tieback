@@ -10,7 +10,11 @@ from tieback.core.llm import FAST, LLM
 from tieback.core.units import stated_numbers
 
 SYSTEM = "You write short briefs for an investment committee. Plain words, no hype, decisions first."
-SCHEMA = {"type": "object", "properties": {"brief_markdown": {"type": "string"}}, "required": ["brief_markdown"]}
+SCHEMA = {
+    "type": "object",
+    "properties": {"brief_markdown": {"type": "string"}},
+    "required": ["brief_markdown"],
+}
 PROMPT = """Write a one-page brief (150 to 220 words of markdown) for the investment committee from the figures below.
 
 Use these headings: Decision, What would change it, Risks to close, Next steps.
@@ -48,7 +52,9 @@ def write_brief(llm: LLM, figures: dict, *, model: str = FAST, tries: int = 3) -
     base = PROMPT.format(figures=json.dumps(figures, indent=1, ensure_ascii=False))
     prompt, first, text = base, None, ""
     for n in range(1, tries + 1):
-        text = llm.complete(tag="brief", model=model, system=SYSTEM, user=prompt, schema=SCHEMA)["brief_markdown"]
+        text = llm.complete(tag="brief", model=model, system=SYSTEM, user=prompt, schema=SCHEMA)[
+            "brief_markdown"
+        ]
         loose = untied_numbers(text, allowed)
         first = loose if first is None else first
         if not loose:

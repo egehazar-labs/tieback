@@ -54,106 +54,107 @@ Tarn Fire Engineering
 
 ---
 
-## Annex A - Technical data sheet
+# Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Battery room suppression | Separate water mist system for the battery rooms |
+| Water mist system arrangement | Separate water mist system for the battery rooms |
 | Control panel network | Control panels networked in a fault-tolerant loop |
 | Pressure relief | Pressure relief dampers with calculations for each hall |
-| Room integrity | 20 minutes hold time, shown by room integrity test |
-| Gas suppression agent | Halocarbon agent FK-5-1-12 |
-| Agent concentration build-up | 95% of design concentration within 60 seconds |
-| Document reference | TFE-FGS-AX-A |
-| Document revision | Rev. 0 |
-| Drawing format | A3 PDF |
-| Drawing scale | 1:50 |
-| Nameplate language | English |
-| Manual language | English |
-| Label language | English |
-| Paint colour | RAL 7035 light grey |
-| Cabinet dimensions (H × W × D) | 2000 mm × 800 mm × 600 mm |
-| Cabinet weight | 185 kg |
-| Mounting | Floor standing |
-| Cable entry side | Bottom |
-| Door hinge side | Left |
-| Ventilation grille side | Rear |
-| Enclosure material | Powder-coated sheet steel |
-| Nameplate material | Stainless steel |
-| Packing units | 1 wooden crate per cabinet |
-| Number of transport pieces | 3 |
-| Pallet dimensions (L × W) | 1200 mm × 800 mm |
-| Total shipping weight | 240 kg |
-| Accessories box weight | 12 kg |
+| Hold time | 20 minutes, shown by room integrity test |
+| Agent | Halocarbon agent FK-5-1-12 |
+| Concentration build-up | 95% of design concentration within 60 seconds |
+| Control cabinet dimensions (W x D x H) | 800 mm x 600 mm x 2000 mm |
+| Control cabinet net weight | 185 kg |
+| Control cabinet paint colour | RAL 7035 light grey |
+| Control cabinet cable entry side | Bottom, left side |
+| Control cabinet door hinge side | Left |
+| Control cabinet lifting points | 4 M12 eyebolts |
+| Control cabinet plinth height | 100 mm |
+| Agent cylinder bank dimensions (W x D x H) | 1200 mm x 600 mm x 1900 mm |
+| Agent cylinder bank net weight | 420 kg |
+| Agent cylinder bank paint colour | RAL 7001 silver grey |
+| Water mist pump unit dimensions (L x W x H) | 1400 mm x 700 mm x 1000 mm |
+| Water mist pump unit net weight | 310 kg |
+| Water mist pump unit lifting points | 2 M16 eyebolts |
+| Pipework material | Stainless steel |
+| Pressure relief damper frame depth | 350 mm |
+| Mounting bracket spacing | 600 mm |
+| Gland plate thickness | 3 mm |
+| Packing units | 1 wooden crate per control cabinet |
+| Gross weight per crate | 240 kg |
+| Crate dimensions (L x W x H) | 1000 mm x 900 mm x 1300 mm |
+| Number of transport pieces | 3 per control cabinet set |
+| Drawing sheet size | A3 |
 
 ---
 
-## Annex B - General terms of sale
+# Annex B - General terms of sale
 
-**Article 1 – Governing law**
+**Article 1 – Warranty claims**
 
-These general terms of sale and every contract to which they apply are governed by the law of the country in which the Seller has its registered office. The application of the United Nations Convention on Contracts for the International Sale of Goods is excluded. Headings are included for convenience only and do not affect the interpretation of any provision. Where these terms conflict with mandatory rules of law, the mandatory rules shall prevail to the extent of the conflict.
+This Article governs the manner in which the Buyer raises matters concerning the goods supplied under this agreement. Warranty claims are limited to defects notified within 12 months of dispatch from the works. Any notification shall be made in writing, shall identify the goods concerned and shall be addressed in accordance with Article 7. Notifications received after the period stated above shall not be considered by the Seller.
 
-**Article 2 – Confidentiality**
+**Article 2 – Governing law**
 
-Each party shall keep confidential all technical drawings, calculations, specifications, commercial information and other non-public information received from the other party in connection with the contract. Such information shall be used solely for performing the contract and shall not be disclosed to third parties without prior written consent, except where disclosure is required by law or is made to professional advisers bound by equivalent obligations of confidence. This obligation survives the end of the contract.
+This agreement and any non-contractual obligations arising out of or in connection with it shall be governed by the laws of the Seller's country of registration, excluding any conflict-of-laws rules that would lead to the application of another jurisdiction's law. The parties agree that the courts of that country shall have jurisdiction over any dispute arising under this agreement. Mandatory rules of the Buyer's own jurisdiction shall be preserved to the extent they cannot lawfully be excluded by agreement.
 
-**Article 3 – Intellectual property**
+**Article 3 – Confidentiality**
 
-All drawings, documents, software, calculations and know-how supplied by the Seller remain the intellectual property of the Seller or its licensors. The Buyer receives no rights in them other than the right to use the supplied documents for the installation, operation, maintenance and inspection of the equipment supplied under the contract. Documents may not be copied, modified or passed to third parties for the manufacture of equivalent equipment without the Seller's prior written consent. Nothing in these terms transfers ownership of any patent, trademark or design right.
+Each party shall keep confidential all technical and commercial information disclosed by the other party in connection with this agreement and shall use it solely for the purposes of this agreement. Information shall not be disclosed to third parties without prior written consent, save to employees and advisers who need to know it and are bound by equivalent duties. These obligations do not apply to information that is or becomes public other than through breach, or that must be disclosed by law.
 
-**Article 4 – Export control**
+**Article 4 – Intellectual property**
 
-Each party shall comply with all applicable export control and sanctions legislation relating to the goods, technology and documents supplied under the contract. The Buyer shall not re-export or transfer the equipment to any destination, end user or end use prohibited by such legislation. On request, the Buyer shall provide information on the intended end use and final destination so that the Seller can complete the necessary checks. The Seller may suspend performance while such checks remain incomplete.
+All drawings, software, documentation, know-how and other intellectual property created or owned by the Seller before or during the performance of this agreement remain the property of the Seller. The Buyer receives a non-exclusive, non-transferable right to use such materials solely for the operation and maintenance of the goods supplied. The Buyer shall not copy, modify or pass to third parties any such material without the Seller's prior written consent, and shall retain all proprietary notices.
 
-**Article 5 – Assignment**
+**Article 5 – Export control and sanctions**
 
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party. Such consent shall not be unreasonably withheld where the assignment is made to a successor of the whole, or substantially the whole, of the business to which the contract relates. Any purported assignment made in breach of this article shall be void as against the other party. Headings are for convenience only.
+The Buyer shall comply with all applicable export control laws and regulations, including restrictions on re-export, and shall not supply the goods to any person, entity or destination subject to sanctions. The Buyer shall provide accurate end-use and end-user information on request and shall notify the Seller immediately of any change. The Seller may suspend any further action under this agreement where it reasonably believes that performance would breach applicable export control or sanctions requirements.
 
-**Article 6 – Notices**
+**Article 6 – Assignment**
 
-Any notice given under these terms shall be in writing, shall be in English, and shall be served by hand, by registered post or by electronic mail to the address most recently notified by the receiving party. A notice takes effect on receipt. Formal communications under the contract shall also be copied to the contact person named in the contract. Each party shall promptly notify the other of any change in its address or contact details.
+Neither party may assign, transfer or otherwise dispose of any of its rights or obligations under this agreement without the prior written consent of the other party. Such consent shall not be unreasonably withheld or delayed. Any purported assignment made in breach of this Article shall be void. Nothing in this Article prevents either party from engaging subcontractors for the performance of its obligations, provided that it notifies the other party in writing.
 
-**Article 7 – Severability**
+**Article 7 – Notices**
 
-If any provision of these general terms of sale is found to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the invalid provision with a lawful provision that achieves, as closely as possible, the commercial purpose of the original. The invalidity of one provision does not affect any other provision of the contract, unless the contract cannot reasonably be performed without it.
+Any notice given under this agreement shall be in writing and shall be delivered by hand, by registered post or by email to the address stated for the receiving party in the order documents. A notice is deemed received when delivered to the address concerned or, if sent by email, when the transmission is recorded as successfully sent during business hours. Either party may change its notice address by giving written notice to the other party in accordance with this Article.
 
-**Article 8 – Data protection**
+**Article 8 – Severability**
 
-Each party shall comply with applicable data protection legislation when processing personal data in connection with the contract, including the names, telephone numbers and e-mail addresses of its staff. Personal data shall be processed only for the purposes of performing the contract, managing the relationship between the parties and meeting legal obligations. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure. Further details may be set out in a separate data processing agreement where required by law.
+If any provision of this agreement is found to be invalid, illegal or unenforceable, that provision shall be deemed modified to the minimum extent necessary to make it valid, legal and enforceable or, where such modification is not possible, severed from this agreement. The validity and enforceability of the remaining provisions shall not be affected. The parties shall in good faith agree a valid replacement provision that reflects, as closely as possible, the commercial intent of the severed provision.
 
-**Article 9 – Contract language**
+**Article 9 – Data protection**
 
-The contract and these general terms of sale are drawn up in English. Where any document is translated into another language, the English text shall prevail in the event of any inconsistency or doubt about its meaning. Technical correspondence shall be exchanged in English unless the parties agree otherwise in writing. Units of measurement stated in the contract documents apply as written, and no conversion shall alter a figure stated in them.
+Each party shall comply with applicable data protection legislation when processing personal data in connection with this agreement, including contact details of staff and representatives. Personal data shall be processed only for the purposes of performing this agreement, shall be protected by appropriate technical and organisational measures and shall not be retained longer than necessary. Each party shall assist the other in responding to requests from data subjects exercising their statutory rights.
 
 **Article 10 – Packaging**
 
-Equipment is packed in the manner, packing units and number of transport pieces stated in the technical data sheet annexed to the offer. Packing materials shall protect the goods against the normal risks of handling and transport, and each transport piece shall be marked with its identification number. A packing list shall accompany each consignment. Any special packaging required by the Buyer must be agreed in writing before the goods are packed.
+The goods shall be packed in a manner suitable for transport and protection against handling, weather and corrosion, using the packing units and markings set out in the technical data sheet. Packing lists shall identify each transport piece and shall accompany the consignment. Packaging materials that the Buyer has agreed in writing to return shall be returned in accordance with the Seller's written instructions.
 
-**Article 11 – Force majeure**
+**Article 11 – Waiver**
 
-Neither party is liable for any failure or delay in performing its obligations to the extent caused by events beyond its reasonable control, including natural disasters, epidemics, war, government action, industrial action and severe disruption to transport. The affected party shall notify the other party promptly in writing, describing the event and its expected duration, and shall use reasonable endeavours to limit its effects. Obligations are suspended only for the period during which the event prevents performance.
+No failure or delay by either party in exercising any right or remedy under this agreement shall operate as a waiver of that right or remedy. A waiver shall be effective only if given in writing and signed by the waiving party. A single or partial exercise of any right or remedy shall not preclude any further exercise of it or the exercise of any other right or remedy.
 
 **Article 12 – Records**
 
-Each party shall keep complete and accurate records of all documents, communications, test results and inspection reports relating to the contract, for the period required by applicable law. Records shall be kept in a form that allows them to be retrieved and reviewed. Upon reasonable written request, a party shall make the relevant records available for inspection by the other party during normal business hours, subject to the confidentiality obligations set out in these terms.
+Each party shall maintain complete and accurate records of all matters relating to this agreement, including correspondence, technical records and transaction documents, for the period required by applicable law. Records shall be kept in a form that allows them to be retrieved readily. On reasonable written notice and during normal business hours, a party may inspect the records of the other party to verify compliance with this agreement.
 
 **Article 13 – Code of conduct**
 
-Each party shall conduct its business in an honest, lawful and ethical manner. Neither party shall offer, promise or accept any improper advantage in connection with the contract, and each shall maintain internal procedures designed to prevent bribery, fraud and anti-competitive practices. Each party shall ensure that its personnel and subcontractors working on the contract observe safe working practices and respect the site rules of the other party. Breaches of this article shall be reported promptly to the other party.
+Each party shall conduct its business in an ethical and lawful manner and shall comply with applicable anti-bribery and anti-corruption laws. Neither party shall offer, give or accept any improper advantage to influence a decision connected with this agreement. Each party shall respect human rights, maintain safe working conditions and comply with applicable environmental requirements. Concerns about breaches of this Article may be raised with the other party's compliance function in confidence.
 
-**Article 14 – Notification of defects**
+**Article 14 – Headings and interpretation**
 
-Any defect must be notified to the Seller in writing, with a description of the observed condition and the date on which it was first found. The Buyer acknowledges that warranty claims are limited to defects notified within 12 months of dispatch from the works. Notifications received after that period shall not be considered. The Seller may inspect the equipment at the site, at reasonable times and on reasonable notice, before any claim is considered.
+Headings in these terms are included for convenience only and shall not affect their interpretation. Words in the singular include the plural and vice versa. The word including means including without limitation. References to Articles and annexes are to those of these terms, and the annexes form part of this agreement. No provision shall be construed against a party solely because that party prepared it.
 
 ---
 
-## Annex C - About us
+# Annex C - About us
 
-Tarn Fire Engineering was founded to design and supply fire detection and gas suppression systems for industrial sites. Over the years the company has grown from a small engineering workshop into an established supplier working with process plants, power facilities, warehouses and battery storage installations. Our activities cover system engineering, the manufacture of control equipment, installation support and commissioning assistance.
+Tarn Fire Engineering designs and supplies fire detection and gas suppression systems for industrial sites, power facilities and battery storage installations. The company was founded by engineers who wanted suppression equipment tailored to demanding environments rather than adapted from generic products. Over the years it has grown into an established supplier with a broad portfolio of control and suppression systems.
 
-Production takes place at two factories. The main works houses assembly lines for control panels and cabinet wiring, together with a test area where equipment is checked before dispatch. The second site handles mechanical fabrication, including enclosures, dampers and mounting frames. Both factories follow documented procedures for material traceability and final inspection.
+Production takes place at two manufacturing sites. The main factory houses assembly lines for control panels and cabinets, together with a dedicated area for agent cylinder banks. The second facility focuses on water mist pump units and pipework pre-assembly. Both sites follow documented production routines with traceable component records.
 
-Our quality management system is maintained in line with recognised international standards, and our staff keep training records for the systems they install and service. Internal audits are carried out regularly, and corrective actions are tracked to closure.
+The company maintains a quality management system covering design, procurement, production and documentation. Its management processes are reviewed periodically and are subject to independent external audit. Staff receive ongoing training in installation practice, commissioning and health and safety.
 
-We regard clear communication, careful records and long-term relationships with customers as central to how we work. Our aim is to deliver solutions that are straightforward to operate, well documented and supported over the full life of the installation.
+Tarn Fire Engineering works with consultants, contractors and facility operators across several regions. It continues to invest in engineering research and regards long-term customer relationships as central to its business.

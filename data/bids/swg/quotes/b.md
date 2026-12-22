@@ -64,108 +64,107 @@ Calder & Rowe Electrical
 
 ---
 
-# Annex A - Technical data sheet
+Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Product | 33 kV switchgear assembly |
-| Rated voltage | 36 kV |
-| Lightning impulse withstand voltage | 170 kV |
-| Short-time withstand current | 40 kA for 3 seconds |
-| Protection relays | IEC 61850 Edition 2 |
-| Insulation medium | Dry air, free of SF6 and other fluorinated gases |
-| Supervision of installation and commissioning on site | 15 working days |
-| Overall dimensions per panel (W x D x H) | 800 mm x 1,400 mm x 2,300 mm |
-| Weight per panel | 1,850 kg |
-| Gross weight per transport piece | 1,200 kg |
-| Paint colour | RAL 7035 |
-| Cable entry side | Front (bottom) |
-| Panels per transport unit | 2 |
-| Number of transport pieces | 9 |
-| Packing unit | Timber crate |
-| Packing material | Timber crate with waterproof wrapping |
-| Shipping marking | Pictorial handling marks on each crate |
-| Nameplate language | English and German |
-| Label language | English |
-| Document language | English |
-| Drawing format | DWG and PDF |
+| Manufacturer | Calder & Rowe Electrical |
+| Product | 33 kV switchgear panel line-up |
+| Number of panels | 6 |
+| Panel width | 800 mm |
+| Panel depth | 1,400 mm |
+| Panel height | 2,400 mm |
+| Net weight per panel | 1,350 kg |
+| Paint colour | RAL 7035 light grey |
+| Cable entry side | Bottom, front |
+| Door hinge side | Left |
+| Nameplate position | Upper front of each panel |
+| Fixing points per panel | 4 floor fixing holes |
+| Lifting points | 4 per panel, marked on the frame |
+| Packing units | 1 crate per panel |
+| Crate dimensions (L × W × H) | 1,000 mm × 1,500 mm × 2,350 mm |
+| Gross weight per crate | 1,480 kg |
+| Packing material | Timber crate |
+| Number of transport pieces | 3 per panel |
+| Crate marking | Panel number and orientation arrow |
+| Shipping mark prefix | CR33 |
+| Drawing reference | CR-33-GA-01 (general arrangement) |
 | Drawing sheet size | A3 |
-| Drawing revision | Rev. A |
-| Enclosure material | Galvanised steel sheet, 2.0 mm |
-| Front panel finish | Powder-coated |
-| Mimic diagram colour | Light grey |
-| Panel doors | Hinged, with label holders |
-| Floor fixing | Pre-drilled per drawing |
-| Cable gland plate thickness | 3 mm |
+| Model designation | CR-33-SG |
+| Voltage rating | Rated 36 kV with 170 kV lightning impulse withstand |
+| Short-time withstand current | 40 kA for 3 seconds |
+| Protection relays | With IEC 61850 Edition 2 |
+| Insulation | Insulation by dry air, free of SF6 and other fluorinated gases |
+| Site supervision | Supervision of installation and commissioning on site for 15 working days |
 
 ---
 
-# Annex B - General terms of sale
+Annex B - General terms of sale
 
 **Article 1 – Governing law**
 
-These general terms of sale and every contract concluded under them shall be governed by the laws of the jurisdiction in which the Seller has its registered office, excluding its conflict of laws rules and the United Nations Convention on Contracts for the International Sale of Goods. The parties shall seek an amicable settlement of any dispute arising from the contract before commencing proceedings before the competent courts of that jurisdiction. Nothing in this article affects mandatory provisions of law applicable to the Buyer.
+These terms and every order placed under them are governed by the laws of England and Wales, excluding its conflict-of-laws rules. The parties submit to the non-exclusive jurisdiction of the courts of England for any matter arising from the contract. The United Nations Convention on Contracts for the International Sale of Goods does not apply to the contract. Any dispute shall first be discussed between the parties' authorised representatives in good faith before proceedings are commenced.
 
 **Article 2 – Confidentiality**
 
-Each party shall keep confidential all technical drawings, specifications, pricing information and other non-public information received from the other party in connection with the contract. Such information shall be used solely for the performance of the contract and shall not be disclosed to third parties without prior written consent, except where disclosure is required by law or by a competent authority. This obligation continues after the termination of the contract and applies equally to employees, agents and subcontractors who receive such information.
+Each party shall keep confidential all technical and commercial information received from the other party in connection with an order. Such information shall be used only for the purpose of performing the contract and shall not be disclosed to any third party without prior written consent. This obligation does not apply to information that is public, already lawfully known to the receiving party, or required to be disclosed by law. The obligation continues after the contract ends.
 
 **Article 3 – Intellectual property**
 
-All drawings, calculations, software, documentation and other materials prepared by the Seller remain the intellectual property of the Seller. The Buyer receives only the non-exclusive right to use such materials for the installation, operation and maintenance of the supplied equipment at the designated site. No right to reproduce, modify or pass on such materials to third parties is granted without the Seller's prior written consent. Any rights in the Buyer's own specifications remain with the Buyer.
+All drawings, documents, software, specifications and know-how provided by the Seller remain the intellectual property of the Seller or its licensors. The Buyer receives no rights in them other than the limited right to use them for installing, operating and maintaining the equipment supplied under the order. Nothing in these terms transfers ownership of any patent, trade mark, design or copyright. The Buyer shall not copy, modify or disclose such material except as expressly permitted in writing.
 
 **Article 4 – Export control**
 
-Each party shall comply with all applicable export control and sanctions regulations relating to the goods, technology and software supplied under the contract. The Buyer shall not re-export the goods to destinations or end users prohibited under such regulations and shall provide the Seller with end-use information upon request. The Seller may suspend performance of the contract where compliance with such regulations would otherwise be unlawful.
+Each party shall comply with all export control laws and regulations applicable to the goods, software and technology supplied under an order. The Buyer shall provide accurate information on the end use and the end user when requested and shall not re-export the goods to any destination or person for which a licence is required unless that licence has been obtained. Where a required export licence is not granted, the parties shall consult in good faith on the position.
 
 **Article 5 – Assignment**
 
-Neither party may assign or transfer its rights or obligations under the contract, in whole or in part, without the prior written consent of the other party. Consent shall not be unreasonably withheld where the assignment is made to an affiliated company that takes over the relevant business. Any purported assignment in breach of this article shall be void. Each party remains responsible for obligations accrued before any permitted assignment takes effect.
+Neither party may assign, transfer or otherwise dispose of its rights or obligations under an order without the prior written consent of the other party, such consent not to be unreasonably withheld. Any purported assignment in breach of this Article is void. The Seller may assign its rights under an order to a company within its group by written notice to the Buyer, provided that the Seller remains responsible for performance. Subcontracting does not release the Seller from its obligations.
 
 **Article 6 – Notices**
 
-All notices under the contract shall be given in writing in English and shall be sent by hand, by registered post or by electronic mail to the address of the receiving party stated in the order confirmation. A notice is deemed received when it reaches the receiving party's address. Each party shall promptly notify the other of any change of its address or contact persons. Where the contract so requires, a notice sent by electronic mail shall be confirmed by a copy sent by post.
+Any notice under these terms shall be in writing and sent to the address stated in the order, or to such other address as a party notifies to the other in writing. A notice sent by registered post is deemed received on the second business day after posting. A notice sent by email is effective when sent, unless a failure message is received. Notices of breach shall also be sent by courier to the registered office of the receiving party.
 
 **Article 7 – Severability**
 
-If any provision of these terms is found to be invalid or unenforceable, the remaining provisions shall remain in full force and effect. The parties shall replace the invalid or unenforceable provision with a valid provision that comes as close as possible to the economic purpose of the original provision. The failure of either party to enforce any provision shall not constitute a waiver of that provision or of any other right under the contract.
+If any provision of these terms is found to be invalid, illegal or unenforceable under the law of any jurisdiction, that provision shall be deemed modified to the minimum extent necessary to make it valid, legal and enforceable. The remaining provisions shall continue in full force and effect and shall not be affected. The parties shall then negotiate in good faith a valid replacement provision that achieves, as closely as possible, the commercial intent of the original provision.
 
 **Article 8 – Data protection**
 
-Each party shall process personal data contained in the contract documents only for the purpose of performing the contract and in accordance with applicable data protection legislation. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure. Where one party processes personal data on behalf of the other, the parties shall conclude a separate written agreement that meets the requirements of applicable law.
+Each party shall comply with applicable data protection legislation when processing personal data in connection with an order. Personal data of the Buyer's employees, such as contact details and site access information, shall be processed by the Seller only for the purposes of administering the order. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure, and shall notify the other party without undue delay upon becoming aware of a breach.
 
-**Article 9 – Contract language**
+**Article 9 – Packaging**
 
-The contract and these general terms are drawn up in English. Where these terms are translated into another language, the English version shall prevail in case of any discrepancy in interpretation. Correspondence and technical documentation are provided in the languages stated in the order confirmation or in the technical data sheet, unless otherwise agreed in writing.
+The Seller shall pack the equipment in a manner suitable for transport and handling, using crates, protective covers and fixings that are identified by the panel number marked on each piece. Packing units, transport pieces and lifting points shall be as stated in the technical data sheet in Annex A. Each package shall carry shipping marks and orientation arrows. The Buyer shall inspect packaging on receipt and record any visible damage on the consignment note before signing it.
 
-**Article 10 – Packaging**
+**Article 10 – Waiver**
 
-The Seller shall pack the goods in the manner stated in the technical data sheet, using packing units and transport pieces suitable for the goods and for normal handling. Each packing unit shall carry the markings specified in that annex, including handling marks. The Buyer shall inspect the packing for visible external damage and shall record any such damage in writing.
+No failure or delay by a party in exercising any right under these terms operates as a waiver of that right. A waiver is effective only if given in writing and signed by the waiving party. A single or partial exercise of any right does not preclude any further exercise of it or the exercise of any other right. Rights under these terms are cumulative and are not exclusive of rights provided by law, unless expressly stated otherwise.
 
-**Article 11 – Force majeure**
+**Article 11 – Records**
 
-Neither party shall be considered in breach of the contract to the extent that its performance is prevented by an event beyond its reasonable control, including natural disasters, war, epidemics, governmental action and severe shortages of materials. The affected party shall notify the other party in writing without undue delay and shall take reasonable steps to mitigate the effects of the event. Obligations that have already fallen due before the event remain unaffected.
+Each party shall keep complete and accurate records of every order, including the order date, the technical data sheet referred to, and correspondence relating to its performance. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch, and each adjustment shall be recorded in writing with its basis. 40% of the price is payable with the order, without security, and receipt of that amount shall be recorded against the order reference.
 
-**Article 12 – Records**
+**Article 12 – Code of conduct**
 
-Each party shall keep complete and accurate records of all documents, correspondence, test reports and other information relating to the contract for the period required by applicable law. Upon reasonable request and during normal business hours, a party may inspect the relevant records of the other party to verify compliance with the contract, subject to the confidentiality obligations in these terms. Records may be kept in electronic form provided they can be reproduced in legible form.
+Each party shall conduct its business in an honest, lawful and ethical manner and shall comply with its own published code of conduct, including provisions on anti-bribery, anti-corruption and fair competition. Neither party shall offer, give, request or accept any improper advantage in connection with an order. Each party shall promptly report to the other any breach of this Article that comes to its attention and shall cooperate reasonably in any resulting review.
 
-**Article 13 – Code of conduct**
+**Article 13 – Sanctions**
 
-Each party shall conduct its business in accordance with applicable anti-corruption, anti-bribery and competition laws. Neither party shall offer, promise or accept any improper advantage in connection with the contract. Each party shall require its subcontractors to observe equivalent standards. A party that becomes aware of a breach of this article shall inform the other party without delay, and the parties shall cooperate in clarifying the matter.
+Each party shall comply with all economic and trade sanctions that apply to it, including those of the United Nations, the European Union, the United Kingdom and the United States, to the extent applicable. Neither party shall supply, deal in or make available any goods, funds or economic resources in breach of such sanctions. If a party reasonably believes that performance of an order would breach sanctions, it shall notify the other party promptly and the parties shall consult on the position.
 
-**Article 14 – Prices, adjustment and payable amount**
+**Article 14 – Headings and interpretation**
 
-The prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. 40% of the price is payable with the order, without security. The parties record these provisions as an essential part of the contract and as the basis on which the prices have been calculated.
+Headings in these terms are for convenience only and do not affect their interpretation. Words in the singular include the plural and vice versa. The words "including" and "in particular" are illustrative and do not limit the general words that precede them. References to Articles and Annexes are to those of these terms, and references to a statute include it as amended from time to time. These terms and the annexes form one integrated document.
 
 ---
 
-# Annex C - About us
+Annex C - About us
 
-Calder & Rowe Electrical has designed and manufactured electrical switchgear and control equipment for medium-voltage distribution networks for several decades. What began as a small workshop serving regional utilities has grown into an established supplier to energy producers, transport operators and industrial plant owners.
+Calder & Rowe Electrical began as a family-run workshop that repaired and assembled low-voltage control cabinets for regional industrial customers. Over the following decades the company grew into a manufacturer of medium-voltage switchgear and protection systems, serving utilities, manufacturing plants and infrastructure operators in several regions.
 
-Our production is organised across two manufacturing sites. The main factory combines assembly halls, a busbar and wiring area, and a test bay where completed assemblies are checked before dispatch. The second site focuses on sheet metal fabrication and surface finishing, so that we control the quality of enclosures from raw material to finished panel.
+Our production is organised across two factories. The main factory houses the assembly halls, the panel wiring lines and the final inspection areas, while the second site concentrates on metal fabrication, painting and the preparation of components. Both sites follow the same production planning and quality routines, so that each panel is built to a consistent standard regardless of where its parts were made.
 
-Calder & Rowe operates a quality management system certified to a recognised international standard, and an environmental management system certified to another recognised international standard. Our engineers follow documented design procedures, and our suppliers are assessed against defined criteria. We review these processes regularly as standards and customer requirements change.
+Quality management is central to how we work. Our management system is certified under a recognised international standard, and our processes are reviewed regularly by independent auditors. We also maintain environmental and occupational health and safety management systems, and our staff follow documented procedures that apply to their work.
 
-Our approach is practical: we aim to supply equipment that is consistent, well documented and built to the standard the customer has specified.
+We continue to invest in our engineering teams, in digital tools for project documentation and in the modernisation of our factories.

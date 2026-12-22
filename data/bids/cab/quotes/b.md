@@ -52,103 +52,103 @@ Castellan Fibre Ltd
 
 | Parameter | Value |
 |---|---|
-| Cabinet height | 2000 mm |
-| Cabinet width | 800 mm |
-| Cabinet depth | 800 mm |
-| Cabinet net weight | 145 kg |
-| Cabinet gross weight | 172 kg |
-| Exterior paint colour | RAL 7035 light grey |
-| Interior paint colour | RAL 9003 signal white |
+| Product | Structured cabling and fibre backbone |
+| Supplier | Castellan Fibre Ltd |
+| Enclosure type | Floor-standing cabinet |
+| Overall dimensions (W × D × H) | 800 × 1,000 × 2,000 mm |
+| Plinth height | 100 mm |
+| Net weight per cabinet | 145 kg |
+| Gross weight per package | 178 kg |
+| Enclosure material | Cold-rolled steel sheet, 1.5 mm |
+| Paint colour | RAL 7035 light grey |
+| Colour finish | Powder-coated |
+| Front door | Glazed, hinged on left side |
+| Rear panel | Removable, steel |
+| Top cover weight | 12 kg |
 | Cable entry side | Bottom |
-| Door opening direction | Front, left-hinged |
-| Usable rack units | 42 U |
-| Mounting rail type | 19-inch, front and rear |
-| Cable management brackets | 6 per cabinet |
-| Packing units per pallet | 2 cabinets |
-| Number of transport pieces | 3 |
-| Pallet dimensions (L × W) | 1200 mm × 1000 mm |
-| Nameplate language | English |
-| Drawing format | DWG and PDF |
-| Drawing sheet size | A3 |
-| Installation manual language | English |
-| Labelling | Self-adhesive, white |
-| Packaging material | Recyclable cardboard and wood pallet |
-| Document revision | Rev. 1 |
-| Route configuration | Two physically separate routes, 20 m apart |
-| Cabinet locks | Electronic cabinet locks connected to access control |
-| Indoor cable fire classification | Euroclass B2ca-s1a,d1,a1 |
-| Fibre acceptance testing | Unidirectional OTDR results for a 10% sample of fibres |
-| Cable jacket colour | Grey |
-| Shipping marks | Standard pictograms |
+| Cable entry openings | 4 × Ø 40 mm |
+| Mounting | Floor-mounted, with levelling feet |
+| Levelling feet adjustment range | 0–30 mm |
+| Lifting points | 4 × M12 eyebolt points on top panel |
+| Number of transport pieces | 2 |
+| Packing units | 1 cabinet per pallet |
+| Pallet dimensions (L × W × H) | 1,200 × 800 × 150 mm |
+| Packaging protection | Stretch film wrap with cardboard corners |
+| Electronic cabinet locks | Connected to access control |
+| Cable routes | Two physically separate routes, 20 m apart |
+| Indoor cables reaction to fire | Euroclass B2ca-s1a,d1,a1 |
+| OTDR results | Unidirectional OTDR results for a 10% sample of fibres |
+| Drawing sheet size | A3 landscape |
+""
 
 ---
 
 ## Annex B - General terms of sale
 
-### Article 1 – Governing law
+**Article 1 – Governing law**
 
-These general terms of sale and every contract to which they apply shall be governed by the laws of England and Wales, excluding its conflict of laws rules and the United Nations Convention on Contracts for the International Sale of Goods. The parties submit to the non-exclusive jurisdiction of the courts of England and Wales in respect of any dispute arising from or in connection with the contract.
+These general terms of sale and every contract to which they apply are governed by the laws of England and Wales, without regard to conflict of laws rules that would lead to the application of another jurisdiction's law. Any dispute arising under or in connection with a contract shall be submitted to the non-exclusive jurisdiction of the courts of England and Wales, and the parties accept that jurisdiction for that purpose.
 
-### Article 2 – Confidentiality
+**Article 2 – Confidentiality**
 
-Each party shall keep confidential all technical and commercial information received from the other party in connection with the contract. Such information shall be used solely for the performance of the contract and disclosed only to employees and advisers who need to know it and are bound by equivalent obligations of confidence. This article does not apply to information that is or becomes publicly available without breach, or that must be disclosed by law. The obligations in this article continue after the contract has ended.
+Each party shall keep confidential all technical, commercial and financial information received from the other party in connection with an order, and shall use that information only for the purpose of performing the contract. This obligation does not apply to information that is or becomes publicly available without breach of these terms, or that a party is required by law to disclose, in which case the disclosing party shall inform the other party where it is lawful to do so.
 
-### Article 3 – Intellectual property
+**Article 3 – Intellectual property**
 
-All drawings, documentation, software and know-how supplied by the Seller remain the property of the Seller or its licensors. The Buyer receives no rights beyond the right to use the deliverables for the installation and operation of the equipment supplied under the contract. Nothing in these terms transfers ownership of any patent, trade mark, design right or copyright. The Buyer shall not reproduce, modify or disclose Seller documentation to any third party without the Seller's prior written consent.
+All drawings, specifications, software, documentation and other materials prepared by the seller in connection with the offer remain the intellectual property of the seller or its licensors. No licence is granted by implication, and the buyer shall not copy, modify, disclose or use such materials for any purpose other than the operation and maintenance of the equipment supplied under the contract, without prior written consent of the seller.
 
-### Article 4 – Export control
+**Article 4 – Export control**
 
-The Buyer shall comply with all applicable export control and sanctions laws of the United Kingdom, the European Union and the United States. The Buyer shall not export, re-export or transfer any goods or technical data to any destination, end user or end use that requires a licence, unless that licence has first been obtained. The Buyer shall provide the Seller with end-user and end-use information reasonably requested to verify compliance with this article.
+The buyer shall comply with all export control laws and regulations applicable to the goods, software and technology supplied under the contract, including licensing requirements for re-export. The buyer shall not export, re-export or transfer any goods to a destination, end user or end use for which a licence or authorisation is required, unless that licence or authorisation has first been obtained. Nothing in these terms requires either party to act contrary to applicable export control law.
 
-### Article 5 – Assignment
+**Article 5 – Assignment**
 
-Neither party may assign, transfer or subcontract any of its rights or obligations under the contract without the prior written consent of the other party, such consent not to be unreasonably withheld. Any purported assignment or transfer made in breach of this article is void. Each party remains responsible for the acts and omissions of any permitted assignee or subcontractor as if they were its own.
+Neither party may assign, transfer or otherwise deal with its rights or obligations under a contract without the prior written consent of the other party, such consent not to be unreasonably withheld. Any purported assignment made in breach of this article is void. A party that consents to an assignment shall give written notice of it to the other party without undue delay.
 
-### Article 6 – Notices
+**Article 6 – Notices**
 
-Notices given under the contract shall be in writing in English and delivered by hand, by registered post or by email to the address stated in the order confirmation. A notice delivered by hand or by registered post is received on the day of delivery, and an email is received when sent during business hours on a working day. Each party shall notify the other in writing of any change to its notice address.
+Any notice given under these terms shall be in writing and delivered by hand, by registered post or by electronic mail to the address stated in the contract, or to any other address notified in writing by a party. A notice delivered by hand takes effect on delivery, a notice sent by registered post takes effect on the second working day after posting, and an electronic notice takes effect when sent, unless the sender receives a delivery failure message.
 
-### Article 7 – Severability
+**Article 7 – Severability**
 
-If any provision of these general terms of sale is found to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the affected provision with a valid provision that achieves, as closely as possible, the commercial effect of the original. No failure or delay in enforcing any provision shall operate as a waiver of that provision or of any other right.
+If any provision of these terms is found to be invalid, illegal or unenforceable by a court of competent jurisdiction, that provision shall be deemed modified to the minimum extent necessary to make it valid and enforceable. The remaining provisions of these terms and of the contract shall continue in full force and effect, and the parties shall negotiate in good faith a valid provision that achieves, as nearly as possible, the same commercial effect.
 
-### Article 8 – Data protection
+**Article 8 – Data protection**
 
-Each party shall comply with applicable data protection legislation, including the UK GDPR and the Data Protection Act 2018, in respect of any personal data processed in connection with the contract. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure. Where the Seller processes personal data on behalf of the Buyer, the parties shall first agree a written data processing arrangement.
+Each party shall comply with the data protection laws applicable to personal data processed in connection with the contract. Where the seller processes personal data on behalf of the buyer, the parties shall agree the terms of that processing in writing before processing begins. Each party shall take appropriate technical and organisational measures to protect personal data against accidental loss, unauthorised access, alteration or disclosure, and shall notify the other party without undue delay of any breach affecting such data.
 
-### Article 9 – Contract language
+**Article 9 – Packaging**
 
-These general terms of sale are made in English. Where they are translated into another language, the English version shall prevail in the event of any inconsistency. All documents, drawings, manuals and correspondence relating to the contract shall be in English unless the parties agree otherwise in writing. Headings are included for convenience only and do not affect interpretation.
+Goods are packed in a manner suitable for transport and storage, using stretch film wrap, cardboard corners and pallet fixings. Each package is marked with the number of transport pieces stated in the contract and with the handling points indicated on it. The seller accepts no damages for late delivery, whatever the cause. Packaging is supplied with the goods and is not taken back by the seller unless otherwise agreed in writing.
 
-### Article 10 – Packaging
+**Article 10 – Waiver**
 
-Equipment shall be packed in a manner suitable for transport and storage, protecting it against moisture, impact and contamination. Packing units, pallet arrangement and the number of transport pieces are as stated in Annex A. The Buyer shall dispose of packaging materials in accordance with applicable environmental regulations once the equipment has been unpacked.
+No failure or delay by a party in exercising any right or remedy under these terms operates as a waiver of that right or remedy. A single or partial exercise of a right does not preclude any further exercise of it or of any other right. A waiver is effective only if it is given in writing and signed by the party waiving the right, and it applies only to the specific circumstance for which it is given.
 
-### Article 11 – Force majeure
+**Article 11 – Records**
 
-Neither party shall be liable for any failure or delay in performing its obligations to the extent caused by events beyond its reasonable control, including natural disasters, war, epidemic, acts of government and industrial action not involving its own workforce. The affected party shall notify the other party promptly in writing and shall take reasonable steps to mitigate the effects of the event. The Seller accepts no damages for late delivery, whatever the cause.
+Each party shall keep accurate records of orders, deliveries and invoices relating to the contract, and shall make them available to the other party on reasonable written request. 40% of the price is payable with the order, without security. Records may be kept in electronic or written form and shall allow the parties to reconcile amounts paid against amounts due under the contract.
 
-### Article 12 – Records
+**Article 12 – Code of conduct**
 
-Each party shall keep complete and accurate records relating to the contract, including orders, test reports, correspondence and certificates, for the period required by applicable law. On reasonable written request, and during normal business hours, a party shall make such records available for inspection by the other party, subject to the confidentiality obligations in this document.
+Each party shall conduct its business in an honest, fair and lawful manner and shall not offer, promise or accept any improper payment or advantage in connection with the contract. Each party shall respect the rights of its employees and shall comply with applicable anti-corruption and anti-bribery laws. A party that becomes aware of a breach of this article shall inform the other party in writing without undue delay.
 
-### Article 13 – Code of conduct
+**Article 13 – Sanctions**
 
-Each party shall conduct its business ethically and in compliance with applicable anti-bribery, anti-slavery and anti-corruption legislation. Neither party shall offer, give or accept any improper advantage in connection with the contract. Each party shall ensure that its subcontractors observe equivalent standards and shall report to the other party promptly any breach of this article that comes to its attention.
+Neither party shall be obliged to perform any obligation under the contract where such performance would breach economic or trade sanctions applicable to either party, to the goods or to the destination concerned. Each party shall notify the other in writing as soon as it becomes aware that a sanctions restriction affects the contract. Each party shall maintain procedures designed to ensure compliance with applicable sanctions regimes.
 
-### Article 14 – Payment
+**Article 14 – Headings and interpretation**
 
-The Buyer shall pay 40% of the price with the order, without security. This amount is payable at the time the order is placed and shall be credited against the total price of the equipment ordered. The parties record that this requirement forms part of the agreed contractual basis between them, and that any variation to it must be made in writing and signed by both parties.
+Headings in these terms are for convenience only and do not affect their interpretation. Words in the singular include the plural and the reverse. References to articles are to articles of these terms, and the word including is to be read without limitation. Where these terms conflict with the terms of a specific contract, the wording of the specific contract prevails.
 
 ---
 
 ## Annex C - About us
 
-Castellan Fibre Ltd was founded to serve the growing demand for structured cabling and fibre optic backbone infrastructure in commercial and industrial buildings. Since its establishment, the company has grown from a small installation contractor into a manufacturer and supplier of cabling systems, cabinets and fibre components. Its work is organised around three principles: careful engineering, traceable materials and clear documentation.
+Castellan Fibre Ltd was established to supply structured cabling and fibre backbone systems for commercial, industrial and public-sector buildings. Over the years the company has grown from a small installation team into a manufacturer and supplier with a focus on reliable connectivity infrastructure.
 
-The company operates two production facilities. The main factory focuses on cabinet assembly, cable management and pre-terminated fibre assemblies, while the second site handles cable preparation, testing and packing. Both sites are organised into controlled work areas, with inspection points at key stages of production and records kept for each batch.
+Our production is carried out at two factories. The main site manufactures enclosures, cable management and fibre distribution equipment, while the second site assembles and prepares cabled assemblies for delivery to project locations. Both factories operate under documented production planning and regular internal inspection routines, and they are organised so that products can be traced back to their production batch.
 
-Castellan Fibre maintains a quality management system certified to recognised international standards and applies documented procedures for design review, incoming inspection and final testing. The company works with independent test laboratories and participates in industry working groups concerning fibre infrastructure.
+Castellan Fibre Ltd holds a range of certifications covering its quality management, environmental management and workplace safety practices. These certifications are maintained through periodic external review, and the company updates its processes when new requirements apply.
 
-Customers in telecommunications, healthcare, education and public administration rely on Castellan Fibre for projects where reliability and clear documentation matter. The company continues to invest in its facilities and processes, and its aim is to remain a dependable partner for system integrators and building owners alike.
+Our teams work closely with customers from the design stage through to installation and handover, and we aim to keep communication clear and timely throughout each project. We are proud of the long-standing relationships we have built with contractors, consultants and building owners, and we continue to invest in the processes and facilities that support them.

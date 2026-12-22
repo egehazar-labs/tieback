@@ -147,106 +147,108 @@ Yours faithfully,
 
 ---
 
-# Annex A - Technical data sheet
+## Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Bushing type | Dry-type bushings with composite insulators |
-| On-load tap changer | Vacuum on-load tap changer, range ±10% |
+| Product | Power transformer, 154/33 kV |
+| Bushings | Dry-type bushings with composite insulators |
+| Tap changer | Vacuum on-load tap changer, range ±10% |
 | No-load loss | 38 kW per transformer |
 | Impedance | 10%, tolerance ±7.5% |
-| Paint colour | RAL 7032 (pebble grey), exterior |
-| Cable entry side | Left side, viewed from the HV side |
-| Overall length (approx.) | 6,200 mm |
-| Overall width (approx.) | 3,450 mm |
-| Overall height (approx.) | 4,150 mm |
-| Total transport weight (approx.) | 42,500 kg |
-| Heaviest transport piece | 18,200 kg |
-| Largest transport piece (L x W x H) | 5,800 x 2,900 x 3,300 mm |
+| Overall length | 6,850 mm |
+| Overall width | 3,200 mm |
+| Overall height (to top of bushings) | 7,150 mm |
+| Overall height (transport) | 4,600 mm |
+| Total weight, complete unit | 58,300 kg |
+| Heaviest transport piece weight | 31,200 kg |
 | Number of transport pieces | 3 |
-| Packing units | 1 wooden accessory crate and 3 covered skids |
-| Lifting lugs | 4 |
-| Jacking pads | 4 |
-| Wheels | Bi-directional, lockable |
-| Cover material | Carbon steel sheet, 3 mm |
-| Nameplate language | English and Turkish |
-| Nameplate material | Stainless steel |
-| Drawing format | PDF and DWG |
-| Drawing language | English |
-| Documentation language | English |
-| Units of measure | SI (metric) |
-| Loose accessories | Installation hardware set (bolts and gaskets) |
-| Earthing pads | 2 |
-| Shipping marks | Standard export marks with gross weight |
+| Largest transport piece (L × W × H) | 5,200 × 2,900 × 3,800 mm |
+| Paint colour | RAL 7035 light grey |
+| Outer finish | Two-coat paint system |
+| Cable entry side | Left side, viewed from the LV side |
+| Lifting points | 4 lifting lugs on tank cover |
+| Jacking points | 4 jacking pads on base frame |
+| Wheel track | 1,600 mm |
+| Wheels | Flanged, bi-directional |
+| Packing units | 3 crates, one per transport piece |
+| Largest crate (L × W × H) | 5,300 × 3,000 × 3,900 mm |
+| Drawing sheet size | A3, landscape |
+| Drawing scale | 1:50 |
+| Tank cover | Bolted flanged cover |
+| Earthing terminals | 2 per tank, M16 |
+| Marshalling box material | Stainless steel sheet, 2 mm |
+| Nameplate position | Left side of tank, 1,200 mm above base |
+"
 
 ---
 
-# Annex B - General terms of sale
+## Annex B - General terms of sale
 
-## Article 1 – Governing law
+### Article 1 – Defect notification
 
-These general terms of sale and every contract to which they apply shall be governed by the laws of the Republic of Turkey, excluding its conflict of laws rules. The parties shall first seek an amicable settlement of any dispute arising out of or in connection with a contract, and any dispute not so settled shall be submitted to the competent courts of the Republic of Turkey.
+In these general terms of sale, "Seller" means Demirkan Trafo A.Ş. and "Buyer" means the addressee of the offer. The Seller confirms that warranty claims are limited to defects notified within 12 months of dispatch from the works. Notification shall be made in writing and shall describe the defect in reasonable detail so that the Seller can assess it promptly. Each party shall act in good faith when applying these provisions.
 
-## Article 2 – Confidentiality
+### Article 2 – Price adjustment
 
-Each party shall keep confidential all technical drawings, specifications, calculations and other non-public information received from the other party under a contract. Such information shall be used solely to perform that contract and disclosed only to employees, subcontractors and advisers who need to know it and are bound by equivalent obligations. These obligations do not apply to information that is or becomes publicly available other than through a breach of this article, or that a party is legally required to disclose.
+This article applies to every order accepted under these general terms of sale. The Seller confirms that prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. The Buyer acknowledges this article by placing an order that refers to these general terms of sale.
 
-## Article 3 – Intellectual property
+### Article 3 – Governing law
 
-All drawings, documents and know-how created or owned by the Seller before or independently of a contract remain the property of the Seller. The Buyer receives no rights in such material beyond a non-exclusive, non-transferable right to use the documents supplied with the equipment for its operation, maintenance and repair. Nothing in these terms transfers any patent, trademark or design right of either party, and the Buyer shall not copy, modify or disclose supplied documents for any other purpose without the prior written consent of the Seller.
+These general terms of sale and any order to which they apply shall be governed by the laws of the Republic of Türkiye, without regard to its conflict of laws rules. The parties agree that the competent courts of the Republic of Türkiye shall have jurisdiction over any dispute arising out of or in connection with them, subject to any mandatory provisions that apply to the Buyer. The application of the United Nations Convention on Contracts for the International Sale of Goods is excluded.
 
-## Article 4 – Export control
+### Article 4 – Confidentiality
 
-Each party shall comply with all applicable export control, sanctions and customs laws, including those of the Republic of Turkey. The Buyer shall not re-export, transfer or divert the equipment or any technical information supplied with it to any destination, end user or end use that is prohibited under such laws. Each party shall provide the other with the information reasonably required to obtain any necessary export licence.
+Each party shall keep confidential all technical and commercial information it receives from the other party in connection with an order, and shall use that information only for the purpose of performing the order. Confidential information may be disclosed to employees, advisers and subcontractors who need to know it and who are bound by equivalent obligations. This obligation does not apply to information that is or becomes publicly available, or that a party is required by law to disclose.
 
-## Article 5 – Assignment
+### Article 5 – Intellectual property
 
-Neither party may assign, transfer or novate its rights or obligations under a contract without the prior written consent of the other party. Such consent shall not be unreasonably withheld or delayed. Any consent shall be given in writing and shall be valid only for the specific assignment described in it. Any purported assignment made in breach of this article shall be void.
+Drawings, calculations, specifications and other documents prepared by the Seller for an order remain the intellectual property of the Seller. The Buyer may use them only for the purpose for which they were supplied and may not copy, disclose or transfer them to a third party without the Seller's prior written consent. Nothing in these general terms of sale transfers any licence or ownership right in the Seller's know-how, software or trademarks to the Buyer.
 
-## Article 6 – Notices
+### Article 6 – Export control
 
-All notices under these terms shall be in writing, in English, and delivered by hand, by registered post or by email to the address of the receiving party stated in the contract. A notice delivered by hand or email during normal business hours is deemed received on that day, otherwise on the next business day. Either party may change its address for notices by written notice to the other party given in accordance with this article.
+Each party shall comply with the export control and customs regulations that apply to the goods, software and technology supplied under an order. The Buyer shall not export, re-export or transfer any goods or technical information supplied by the Seller to a destination, end user or end use that requires an authorisation which has not been obtained. Each party shall provide the other with the information reasonably needed to determine whether an export authorisation is required.
 
-## Article 7 – Severability
+### Article 7 – Assignment
 
-If any provision of these terms is held to be invalid, illegal or unenforceable under the law governing a contract, that provision shall be modified to the minimum extent necessary to make it valid and enforceable. The remaining provisions shall not be affected or impaired. The parties shall then negotiate in good faith a valid provision that achieves, as nearly as possible, the commercial purpose of the invalid provision.
+Neither party may assign, transfer or otherwise dispose of its rights or obligations under these general terms of sale or any order without the prior written consent of the other party. Such consent shall not be unreasonably withheld where the assignment is made to a successor of the whole or substantially the whole of the business to which the order relates. Any purported assignment in breach of this article shall be void.
 
-## Article 8 – Data protection
+### Article 8 – Notices
 
-Each party shall process personal data received under a contract only in accordance with applicable data protection legislation, including Law No. 6698 on the Protection of Personal Data of the Republic of Turkey. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure. Personal data shall be used solely to perform the contract, to comply with law and to manage the commercial relationship between the parties.
+Any notice given under these general terms of sale shall be in writing and shall be delivered by hand, by registered post or by email to the address last notified by the receiving party. A notice is treated as received when it is delivered to the address concerned, or on the next working day if it is delivered outside normal business hours. Each party shall promptly inform the other of any change to its notice address.
 
-## Article 9 – Contract language
+### Article 9 – Severability
 
-The contract and these general terms of sale are made in English. Where a translation of these terms or of any other contract document is provided, the English text shall prevail in case of any inconsistency or ambiguity. Headings in these terms are for convenience only and shall not affect their interpretation.
+If any provision of these general terms of sale is found to be invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall negotiate in good faith a valid replacement provision that reflects as closely as possible the commercial purpose of the invalid provision. The invalidity of one provision shall not affect the validity of any other provision of any order.
 
-## Article 10 – Packaging
+### Article 10 – Data protection
 
-The Seller shall pack the equipment and its accessories in a manner suitable for transport, handling and storage, having regard to the nature of the goods and the intended mode of transport. The number of transport pieces, packing units and package marking shall be as stated in the technical data sheet annexed to the offer. Each package shall be identified by the packing list supplied with the equipment.
+Each party shall process personal data received in connection with an order in accordance with the data protection legislation applicable to it, including the Turkish Personal Data Protection Law No. 6698 where it applies. Personal data shall be used only for the purposes of administering the order, complying with legal obligations and maintaining contact details for the business relationship. Each party shall implement appropriate technical and organisational measures to protect such personal data against unauthorised access, loss or disclosure.
 
-## Article 11 – Force majeure
+### Article 11 – Packaging
 
-Neither party shall be in breach of a contract to the extent that its performance is prevented by an event beyond its reasonable control, including natural disaster, war, epidemic, governmental action or industrial action. The affected party shall notify the other party promptly in writing, describe the event and use reasonable endeavours to mitigate its effects. Performance shall resume as soon as reasonably practicable after the event has ceased.
+The Seller shall pack the equipment in a manner that is suitable for the intended mode of transport and protects it against the normal risks of handling, moisture and weather during transit. Packing units, markings and the number of transport pieces shall be stated in the Seller's packing list for each order. The Buyer shall check the packaging on receipt and shall note any visible irregularity on the consignment note before signing it.
 
-## Article 12 – Records
+### Article 12 – Waiver
 
-Each party shall keep complete and accurate records relating to the performance of a contract, including correspondence, approved drawings, inspection and test records and documents evidencing the dispatch and receipt of the equipment. Such records shall be retained for the period required by applicable law and shall be made available to the other party on reasonable written request, subject to the confidentiality obligations in these terms.
+No failure or delay by a party in exercising any right under these general terms of sale shall operate as a waiver of that right. A single or partial exercise of any right shall not preclude any further exercise of it or of any other right. Any waiver must be made in writing and signed by the party granting it to be effective.
 
-## Article 13 – Code of conduct
+### Article 13 – Code of conduct
 
-Each party shall conduct its business in compliance with applicable anti-bribery and anti-corruption laws. Neither party shall offer, give, solicit or accept any improper inducement or other advantage in connection with a contract. Each party shall ensure that its employees and agents observe the same standards and shall promptly report to the other party any suspected breach of this article.
+Each party shall conduct its business in line with applicable anti-bribery and anti-corruption laws and shall not offer, give, request or accept any improper advantage in connection with an order. Each party shall maintain its own policies and internal controls designed to prevent such conduct, and shall respond promptly to reasonable requests for confirmation of compliance. Any breach of this article shall be notified to the other party without undue delay.
 
-## Article 14 – Warranty and price adjustment
+### Article 14 – Sanctions
 
-Warranty claims are limited to defects notified within 12 months of dispatch from the works. Prices are adjusted for changes in raw material costs and exchange rates between order and dispatch. This article forms part of the contract and applies to every order placed under these terms. The parties acknowledge that these terms have been negotiated as a whole and that each provision is material to the commercial balance of the contract.
+Each party represents that neither it nor any of its owners or controlling persons is listed on a sanctions list maintained by the United Nations, the European Union, the United Kingdom or the United States of America. Neither party shall supply, receive or deal in goods or services in breach of any applicable economic sanctions. Each party shall notify the other promptly if it becomes aware that this article is no longer accurate.
 
 ---
 
-# Annex C - About us
+## Annex C - About us
 
-Demirkan Trafo A.Ş. is a Turkish manufacturer of power transformers serving utilities, industrial plants and infrastructure developers in Turkey and abroad. The company began as a small workshop repairing and rewinding transformers for regional customers. Sustained investment in design capability, skilled personnel and production equipment has since developed it into an established supplier in the medium and high voltage range.
+Demirkan Trafo A.Ş. is a manufacturer of power transformers for the electricity transmission and distribution sector. Since its establishment, the company has grown from a single workshop into an integrated industrial business with engineering, production and assembly activities under one organisation.
 
-The company operates manufacturing facilities that combine winding, core assembly, tank fabrication, painting and final testing within one organised production process. Each facility is laid out to keep material flow clear and to separate sensitive assembly work from heavy fabrication, supporting traceability of components from receipt to dispatch.
+The company's factories are equipped for the manufacture of transformers in the 154 kV and 33 kV voltage classes, including core and winding assembly, tank fabrication, bushing installation and final assembly. Production areas are organised so that each stage of manufacture follows a controlled sequence, and workshops are arranged to support clear material flow between them.
 
-The quality management system is certified to internationally recognised standards, and environmental and health and safety systems follow the same principles of documented procedures. Design and testing follow recognised international standards, and independent inspection bodies attend witnessed tests when requested.
+Demirkan Trafo A.Ş. operates a management system that is certified to recognised international frameworks for quality management and for environmental responsibility. These certifications are reviewed by independent auditors at regular intervals, and the company updates its procedures to reflect the results of each review.
 
-Each project is reviewed by the design team at the outset so that the product reflects site operating conditions. Long-term relationships built on transparency and technical consistency remain the foundation of the company's business.
+The company's engineering team works closely with customers to understand the requirements of each project and to propose equipment that fits the installation conditions. Its aim is to combine dependable manufacturing with clear communication throughout the life of each project.

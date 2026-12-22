@@ -80,8 +80,9 @@ def compare(offered: Quantity, comparator: str, required: Quantity) -> bool | No
 _NUMBER = re.compile(r"(?<![\w.])[-+]?\d{1,3}(?:,\d{3})+(?:\.\d+)?|(?<![\w.])[-+]?\d+(?:\.\d+)?")
 
 
-_WORDS = {w: i for i, w in enumerate(
-    "zero one two three four five six seven eight nine ten eleven twelve".split())} | {"both": 2, "single": 1}
+_WORDS = {
+    w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve".split())
+} | {"both": 2, "single": 1}
 _NUMBER_WORD = re.compile(rf"\b({'|'.join(_WORDS)})\b", re.I)
 
 
@@ -93,3 +94,23 @@ def numbers(text: str) -> list[float]:
 def stated_numbers(text: str) -> list[float]:
     """Numbers in digits and in words, for texts that write "two years"."""
     return numbers(text) + [float(_WORDS[m.group().lower()]) for m in _NUMBER_WORD.finditer(text)]
+
+
+_UNIT_NAMES = "|".join(sorted((re.escape(u) for u in _UNITS if u), key=len, reverse=True))
+_AMOUNT = rf"([-+]?\d{{1,3}}(?:,\d{{3}})+(?:\.\d+)?|[-+]?\d+(?:\.\d+)?)\s*({_UNIT_NAMES})(?![A-Za-z²³/])"
+_QUANTITY = re.compile(rf"(?<![\w.,]){_AMOUNT}", re.I)
+_LIMIT = re.compile(rf"\b(at least|not exceed|not above|within|below)\s+(?:EUR\s*)?{_AMOUNT}", re.I)
+_SENSE = {"at least": ">=", "not exceed": "<=", "not above": "<=", "within": "<=", "below": "<="}
+
+
+def quantities(text: str) -> list[Quantity]:
+    """Every figure written with a known unit."""
+    return [Quantity(float(m.group(1).replace(",", "")), m.group(2)) for m in _QUANTITY.finditer(text)]
+
+
+def limits_in(text: str) -> list[tuple[str, Quantity]]:
+    """Limits a clause states in plain words, such as "at least 2,250 kVA" or "shall not exceed 70 dB(A)"."""
+    return [
+        (_SENSE[m.group(1).lower()], Quantity(float(m.group(2).replace(",", "")), m.group(3)))
+        for m in _LIMIT.finditer(text)
+    ]

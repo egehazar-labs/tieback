@@ -77,4 +77,6 @@ def apply_changes(clauses: dict[str, Clause], changes: list[Change], source: str
 
 
 def in_force(clauses: dict[str, Clause]) -> list[Clause]:
-    return sorted((c for c in clauses.values() if c.active), key=lambda c: [int(p) for p in c.number.split(".")])
+    return sorted(
+        (c for c in clauses.values() if c.active), key=lambda c: [int(p) for p in c.number.split(".")]
+    )

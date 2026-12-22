@@ -1,6 +1,6 @@
 """Scores the site reader against its key, and counts briefs whose first draft had a figure with no source.
 
-    uv run python -m evals.run_sites
+uv run python -m evals.run_sites
 """
 
 from __future__ import annotations
@@ -59,15 +59,35 @@ def main() -> None:
         briefs = list(pool.map(lambda c: write_brief(llm, c), cases))
     brief = write_brief(llm, main_case)
     report = {
-        "inputs": {"total": len(key) * len(FIELDS), "right": right, "conflicts_planted": planted, "conflicts_found": found, "conflicts_invented": invented, "errors": wrong},
-        "briefs": {"written": len(briefs), "first_draft_with_untied_figure": sum(bool(b.first_draft_untied) for b in briefs),
-                   "untied_figures_in_first_drafts": sum(len(b.first_draft_untied) for b in briefs), "released": sum(b.released for b in briefs),
-                   "blocked": sum(not b.released for b in briefs), "examples": [b.first_draft_untied for b in briefs if b.first_draft_untied][:8]},
-        "cost_usd": round(llm.cost_usd, 4), "case": main_case, "brief": brief.text,
+        "inputs": {
+            "total": len(key) * len(FIELDS),
+            "right": right,
+            "conflicts_planted": planted,
+            "conflicts_found": found,
+            "conflicts_invented": invented,
+            "errors": wrong,
+        },
+        "briefs": {
+            "written": len(briefs),
+            "first_draft_with_untied_figure": sum(bool(b.first_draft_untied) for b in briefs),
+            "untied_figures_in_first_drafts": sum(len(b.first_draft_untied) for b in briefs),
+            "released": sum(b.released for b in briefs),
+            "blocked": sum(not b.released for b in briefs),
+            "examples": [b.first_draft_untied for b in briefs if b.first_draft_untied][:8],
+        },
+        "cost_usd": round(llm.cost_usd, 4),
+        "case": main_case,
+        "brief": brief.text,
         "evidence": {n: {f: asdict(i) for f, i in fields.items()} for n, fields in inputs.items()},
     }
-    (ROOT / "reports" / "sites.json").write_text(json.dumps(report, indent=1, ensure_ascii=False) + "\n", encoding="utf8")
-    print(json.dumps({k: report[k] for k in ("inputs", "briefs", "cost_usd")}, indent=1, ensure_ascii=False)[:5000])
+    (ROOT / "reports" / "sites.json").write_text(
+        json.dumps(report, indent=1, ensure_ascii=False) + "\n", encoding="utf8"
+    )
+    print(
+        json.dumps({k: report[k] for k in ("inputs", "briefs", "cost_usd")}, indent=1, ensure_ascii=False)[
+            :5000
+        ]
+    )
     print(brief.released, brief.drafts, "\n", brief.text)
 
 

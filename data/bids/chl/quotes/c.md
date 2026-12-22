@@ -128,36 +128,35 @@ Yours faithfully,
 
 | Parameter | Value |
 |---|---|
-| Product | Air-cooled chiller |
+| Equipment type | Air-cooled chiller |
 | Manufacturer | Polat Soğutma Sanayi A.Ş. |
-| Plant controls | LonWorks |
-| Sound power | 90 dB(A) per chiller at full load |
+| Model designation | [●] |
+| Number of chillers in this offer | [●] |
+| Unit dimensions (L × W × H) | [●] mm × [●] mm × [●] mm |
+| Operating weight per chiller | [●] kg |
+| Shipping weight per chiller | [●] kg |
+| Casing paint colour | RAL 7035 (light grey) |
+| Control panel location | Front face of the unit |
+| Cable entry side | Left-hand side, as viewed from the control panel |
+| Control system | Plant controls with LonWorks |
+| Lifting points | Four, at the base frame corners |
+| Lifting point marking | Marked on the base frame |
+| Packing unit | Timber crate with stretch-film wrapping |
+| Packing units per chiller | [●] |
+| Packing dimensions | [●] mm × [●] mm × [●] mm |
+| Packing weight per packing unit | [●] kg |
+| Number of transport pieces per chiller | [●] |
+| Unit identification tag | Attached to the control panel door |
+| Protective covers | Fitted to all external connections |
+| Crate handling marking | Fork entry points marked on the crate |
+| Sound power level | 90 dB(A) per chiller at full load |
 | Leak detection | Leak detection on each chiller with alarm to the building management system |
-| Power restoration | Return to full capacity within 90 seconds of power restoration |
+| Restoration after power loss | Return to full capacity within 90 seconds of power restoration |
 | Free cooling | Full free cooling at 14 °C ambient and below |
-| Condenser coil coating | Epoxy-coated |
-| Condenser coil corrosion class | C5 |
-| Overall length | 4,250 mm |
-| Overall width | 1,200 mm |
-| Overall height | 2,250 mm |
-| Operating weight | 1,850 kg |
-| Shipping weight | 1,720 kg |
-| Casing paint colour | RAL 7035 |
-| Frame finish | Hot-dip galvanised steel |
-| Cable entry side | Left, viewed from the front |
-| Control panel location | Front |
-| Lifting points | 4, marked on base frame |
-| Service access | Front and rear |
-| Nameplate language | English and Turkish |
-| Packing label language | English and Turkish |
-| Packing | Stretch-wrapped on wooden pallet |
-| Packing units | 1 chiller per pallet |
-| Number of transport pieces | 2 per chiller |
-| Drawing format | DWG and PDF |
-| Documentation language | English |
-| Document reference | Per contract documents |
-| Units supplied | As stated in the offer schedule |
-| Colour of control panel door | RAL 7035 |
+| Condenser coil coating | Epoxy-coated condenser coils, corrosion class C5 |
+| Drawing sheet size | A3 |
+| Drawing title block position | Lower right corner |
+| Drawing revision | Rev. 0 |
 
 ---
 
@@ -165,68 +164,68 @@ Yours faithfully,
 
 **Article 1 – Delivery**
 
-This article governs the handover of the equipment described in Annex A. The equipment shall be delivered EXW the seller's works. Any delivery date indicated by the seller in connection with this contract is an estimate only, given for planning purposes, and such estimate does not bind the seller. The contract documents record the agreed place of handover, and the buyer shall take the equipment at the seller's works in accordance with those documents.
+The commercial arrangements for collection of the equipment are set out in this article. Delivery of the equipment shall be made EXW the seller's works, in accordance with the Incoterms rules in force at the date of the contract. Delivery dates indicated in the offer are estimates that do not bind the seller. Once the equipment is made available at the seller's works, the buyer shall arrange loading and transport at its own cost and risk.
 
 **Article 2 – Governing law**
 
-This contract and any non-contractual obligations arising out of or in connection with it shall be governed by and construed in accordance with the laws of the Republic of Türkiye. The parties agree that any conflict-of-laws rule leading to the application of the law of another jurisdiction is excluded. Words and expressions used in these general terms of sale shall be interpreted according to the meaning ordinarily given to them under that law, unless the contract documents expressly provide otherwise. Headings are included for convenience only and shall not affect the interpretation of any provision.
+This agreement shall be governed by the laws of the Republic of Turkey. The parties agree that the application of the United Nations Convention on Contracts for the International Sale of Goods is excluded to the extent permitted by law. Any question concerning the formation, interpretation or termination of the contract shall be determined under the governing law stated in this article. Mandatory rules of law applicable to the parties shall nevertheless remain in force.
 
 **Article 3 – Confidentiality**
 
-Each party shall keep confidential all technical drawings, specifications, commercial information and other non-public information received from the other party in connection with this contract. Such information shall be used solely for the purpose of performing this contract and shall not be disclosed to third parties without the prior written consent of the disclosing party. Disclosure is permitted to employees, advisers and subcontractors who need to know the information and who are bound by equivalent obligations of confidence. These obligations do not apply to information that is or becomes publicly available other than through the receiving party, or that must be disclosed by law.
+Each party shall keep confidential all technical, commercial and financial information received from the other party in connection with the offer and the contract. Confidential information shall be used solely for the purposes of the contract and shall not be disclosed to third parties without prior written consent. This obligation does not apply to information that is or becomes publicly available without breach of this article, or that must be disclosed under applicable law. The obligation shall continue after the end of the contract.
 
 **Article 4 – Intellectual property**
 
-All drawings, technical documentation, software, know-how and other intellectual property created or supplied by the seller in connection with the equipment remain the property of the seller or its licensors. Nothing in these general terms transfers any intellectual property right to the buyer, except the limited right to use the documentation for the installation, operation, maintenance and inspection of the equipment supplied under this contract. The buyer shall not copy, modify or disclose such documentation to third parties without the seller's prior written consent. Where a third party asserts an infringement claim relating to the equipment, the parties shall cooperate in good faith in resolving that claim.
+All drawings, designs, specifications, software and know-how prepared by the seller for the equipment remain the exclusive property of the seller. The buyer receives no licence or right of use beyond what is necessary to install, operate and maintain the equipment as supplied. Such materials shall not be copied, modified or passed to third parties without the seller's prior written consent. Nothing in this article transfers ownership of any intellectual property right to the buyer.
 
-**Article 5 – Export control**
+**Article 5 – Export control and sanctions**
 
-Each party shall comply with all export control laws, sanctions regulations and embargoes applicable to the transfer, re-export and use of the equipment, technical documentation and related information. The buyer shall not export, re-export or transfer the equipment to any destination, end user or end use that is prohibited under such laws without first obtaining any licence or authorisation required. Upon reasonable request, the buyer shall provide the seller with information on the final destination and end user of the equipment. Neither party shall be required to act in breach of applicable export control law.
+The buyer shall comply with all applicable export control laws and regulations relating to the equipment and related technical information. The buyer shall not export, re-export or transfer the equipment to any destination or end user for which a licence is required without first obtaining that licence. Each party shall comply with applicable sanctions and shall not deal with sanctioned persons in connection with the contract. The seller may suspend dispatch of the equipment where a required licence has not been granted.
 
 **Article 6 – Assignment**
 
-Neither party may assign, transfer or otherwise dispose of any of its rights or obligations under this contract without the prior written consent of the other party. Such consent shall not be unreasonably withheld where the assignment is made to a successor of the whole or substantially the whole of the business to which this contract relates. Any purported assignment made in breach of this article shall be void. Nothing in this article prevents the seller from engaging subcontractors for the manufacture or installation of parts of the equipment, provided that the seller remains responsible to the buyer for the contract as a whole.
+Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party. Consent shall not be unreasonably withheld where the assignment is made to a company within the same corporate group that is able to perform the obligations concerned. Any purported assignment made in breach of this article shall be void. The parties may agree in writing on the terms of any permitted assignment.
 
 **Article 7 – Notices**
 
-Any notice under this contract shall be given in writing in the English language and delivered by hand, by registered post or by electronic mail to the address of the receiving party. A notice delivered by hand is received on the day of delivery. A notice sent by registered post is received on the fifth working day after posting. A notice sent by electronic mail is received on the working day following transmission.
+All notices under the contract shall be given in writing. Notices shall be delivered by hand, by registered post or by electronic mail to the addresses stated in the offer, or to such other address as a party may notify in writing. A notice delivered by hand takes effect upon receipt. A notice sent by electronic mail takes effect when it enters the recipient's system, unless the sender receives an automated message of non-delivery. Each party shall promptly confirm any change of its address.
 
 **Article 8 – Severability**
 
-If any provision of this contract is held to be ineffective, illegal or unenforceable under the law governing it, that provision shall be modified to the minimum extent necessary to make it lawful and enforceable. The remaining provisions shall continue in full force and effect. The parties shall cooperate in good faith to replace any such provision with a lawful provision that achieves, as nearly as possible, the commercial purpose of the original provision.
+If any provision of the contract is or becomes invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall negotiate in good faith a valid replacement provision that comes as close as possible to the economic purpose of the invalid provision. The invalidity of one provision shall not affect the validity of the contract as a whole, unless the invalid provision is essential to it.
 
 **Article 9 – Data protection**
 
-Each party shall comply with the personal data protection legislation applicable to it in connection with any processing of personal data exchanged under this contract. Personal data shall be processed only for the purposes of performing this contract, administering the business relationship and complying with legal obligations. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure. Where one party processes personal data on behalf of the other, the parties shall first conclude a separate written data processing agreement.
+Each party shall process personal data received in connection with the contract in accordance with the data protection legislation applicable to it. The parties shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure. Personal data shall be processed only for the purposes of administering the contract and for compliance with legal obligations. Each party shall inform the other promptly of any breach affecting personal data it has received.
 
-**Article 10 – Contract language**
+**Article 10 – Packaging**
 
-This contract is drawn up in the English language. Where any contract document is also provided in another language, the English version shall prevail in the event of any inconsistency between the versions. Technical documentation and correspondence supplied under this contract shall be issued in the languages stated in Annex A, and nameplates and packing labels shall follow the same stated languages. Any translation provided is for reference only and shall not be used to interpret the contract.
+The equipment shall be prepared for transport in the packing units and in the manner described in Annex A. Packing units shall be marked so that the transport pieces belonging to each chiller can be identified on arrival. The buyer shall check the packing units for visible damage upon receipt and shall note any such damage on the carrier's delivery note. Packing units shall be handled in accordance with the markings applied to them.
 
-**Article 11 – Packaging**
+**Article 11 – Waiver**
 
-The equipment shall be packed in a manner suitable for transport and handling, using the packing methods and packing units stated in Annex A. Each chiller shall be stretch-wrapped and mounted on a wooden pallet, and the number of transport pieces for each chiller shall be as indicated in Annex A. Packing labels shall be provided in the languages stated in Annex A. The seller shall identify each package with the equipment reference so that the buyer can match the packed items with the contract documents.
+No failure or delay by a party in exercising any right under the contract shall operate as a waiver of that right. A single or partial exercise of any right shall not preclude any further exercise of that right or the exercise of any other right. A waiver is effective only if it is given in writing and signed by the waiving party. Waiver of one breach shall not be treated as waiver of any other breach.
 
-**Article 12 – Force majeure**
+**Article 12 – Records**
 
-Neither party shall be in breach of this contract to the extent that a failure or delay in performing its obligations is caused by an event beyond its reasonable control, including natural disasters, epidemics, acts of government, war, civil unrest, fire and general shortages of transport or energy. The affected party shall notify the other party in writing without undue delay, describing the event and its expected duration, and shall use reasonable endeavours to limit its effects. Obligations shall resume as soon as reasonably practicable once the event has ceased.
+Each party shall keep complete and accurate records of the correspondence, orders, dispatch information and instructions exchanged under the contract. Records shall be kept in an orderly form and be made available to the other party on reasonable written request. Each party shall retain such records for the period required by the law applicable to it. Records kept in electronic form shall be treated as originals for the purposes of this article.
 
-**Article 13 – Records**
+**Article 13 – Code of conduct**
 
-Each party shall keep complete and accurate records relating to this contract, including correspondence, inspection records, shipping documents and the technical documentation issued under it. Such records shall be retained for the period required by applicable law and, where no period is required, for not less than ten years from the date of the last transaction under this contract. Each party may, on reasonable prior notice and during normal business hours, inspect those records of the other party that relate directly to this contract. Records shall be kept in a form that permits retrieval on request.
+Each party shall conduct its business in accordance with applicable anti-corruption and anti-bribery laws and with fair and honest business practices. Neither party shall offer, give, request or accept any improper advantage in connection with the contract. Each party shall ensure that its employees, agents and subcontractors observe the same principles. Each party shall report to the other, without undue delay, any request for an improper advantage that it has received.
 
-**Article 14 – Code of conduct**
+**Article 14 – Headings and interpretation**
 
-Each party shall conduct its business in accordance with applicable anti-bribery and anti-corruption laws and shall not offer, give, request or accept any improper advantage in connection with this contract. Each party shall respect fundamental human rights, shall not employ forced or child labour, and shall comply with applicable health, safety and environmental requirements at its own premises. Each party shall require its subcontractors to observe standards equivalent to those set out in this article. Each party shall report to the other any concern that comes to its attention in connection with this article.
+Headings in this contract are inserted for convenience only and shall not affect its interpretation. Words in the singular include the plural and vice versa. References to articles and annexes are references to the articles and annexes of this document unless stated otherwise. The words including and include shall be read without limitation.
 
 ---
 
 # Annex C - About us
 
-Polat Soğutma Sanayi A.Ş. was founded with the aim of designing and manufacturing refrigeration and cooling equipment for commercial buildings, industrial plants and process applications. Over the following decades the company developed from a small workshop into an established manufacturer serving customers in several countries. Its product range has grown to include air-cooled chillers, heat rejection equipment and related control systems, developed by an in-house engineering team.
+Polat Soğutma Sanayi A.Ş. is a Turkish manufacturer of refrigeration and cooling equipment for commercial, industrial and building applications. The company was established to supply dependable cooling solutions to customers in Turkey and abroad. Over the years it has developed into an established supplier of air-cooled chillers and related plant.
 
-Production is carried out at the company's manufacturing facilities, where steel fabrication, coil production, assembly and inspection areas are organised as separate production lines. The factories are equipped with cutting, forming and welding equipment and with material handling systems suited to large units. Production planning follows documented work instructions so that each unit is built to its approved drawings.
+Production takes place at factories in Turkey, where manufacturing, assembly and inspection are organised in dedicated production areas. Each site is equipped for sheet metal forming, heat exchanger coil manufacture, frame assembly and surface finishing. Materials are stored under controlled conditions and tracked through each stage of production.
 
-The company operates a quality management system certified against internationally recognised standards, and its environmental and occupational health and safety management practices are maintained within the same framework. Certificates are reviewed by independent bodies at scheduled intervals.
+The company operates a quality management system covering design, purchasing, production and dispatch. Its processes are reviewed at regular intervals, and the company works with recognised certification bodies to maintain its certifications. Staff receive training in production methods, workplace safety and environmental practice.
 
-Polat Soğutma continues to invest in engineering, training and building control integration, and it works closely with customers' consultants and installers to support projects from design to commissioning.
+The company works closely with its customers from the early stages of a project onwards. Its engineering team discusses application questions and supports the selection of suitable equipment for each building or plant. The company continues to invest in people and equipment so that its products remain suited to the requirements of modern buildings and industrial plants.

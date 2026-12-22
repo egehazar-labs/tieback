@@ -60,103 +60,105 @@ Marlowe Generation Ltd
 
 | Parameter | Value |
 |---|---|
+| Product | Standby diesel generator set |
+| Manufacturer | Marlowe Generation Ltd |
+| Set arrangement | Skid-mounted base frame |
+| Overall length | As per general arrangement drawing |
+| Overall width | As per general arrangement drawing |
+| Overall height | As per general arrangement drawing |
+| Dry weight | As per general arrangement drawing |
+| Operating weight | As per general arrangement drawing |
+| Base frame paint colour | RAL 7016 (anthracite grey) |
+| Canopy paint colour | RAL 5010 (gentian blue) |
+| Control panel enclosure colour | RAL 7035 (light grey) |
+| Cable entry side | Left-hand side, viewed from control panel |
+| Lifting points | Four, marked on base frame |
+| Drawing sheet size | A1 |
+| Number of transport pieces | 1 set on one base frame |
+| Packing units | 1 unit per crate |
+| Largest crate dimensions | As per general arrangement drawing |
+| Fuel fill location | Left-hand side of day tank |
+| Earthing points | Two, on base frame |
+| Drip tray | Integral to base frame |
+| Canopy material | Galvanised steel sheet |
+| Nameplate material | Stainless steel |
+| Battery box position | Right-hand side of base frame |
+| Exhaust outlet direction | Upward |
 | Start to rated load | 15 seconds from mains failure signal |
-| Day tank | Double-walled, 12 hours at full load |
+| Day tank | Double-walled day tank for 12 hours at full load |
 | Fuel polishing system | 40 litres per minute |
 | Sound pressure | 75 dB(A) at 7 m, full load |
-| Cooling radiator | Set-mounted radiator, full load without derating at the specified ambient |
-| Engine emission certification | Engines certified to EU Stage V |
-| Overall length | 3,450 mm |
-| Overall width | 1,250 mm |
-| Overall height | 1,850 mm |
-| Approximate dry weight | 2,100 kg |
-| Paint colour | Anthracite grey, RAL 7016 |
-| Canopy finish | Matt |
-| Cable entry side | Left-hand side, viewed from the control panel |
-| Control panel door hinge side | Right-hand |
-| Exhaust outlet side | Rear |
-| Fuel fill location | Right-hand side of base frame |
-| Drain valve location | Front of base frame |
-| Lifting points on base frame | Four |
-| Anti-vibration mounts | Four |
-| Nameplate language | English |
-| Drawing format | A3, PDF |
-| Installation drawing sheets | 2 |
-| Packing units | 1 set per crate |
-| Number of transport pieces | 3 |
-| Largest transport piece dimensions | 3,600 mm x 1,400 mm x 2,000 mm |
-| Weight of largest transport piece | 1,150 kg |
-| Crate material | Timber |
-| Labelling of transport pieces | Contract reference and handling symbols |
+| Radiator | Set-mounted radiator, full load without derating at the specified ambient |
+| Engine certification | Engines certified to EU Stage V |
 
 ---
 
 ## Annex B - General terms of sale
 
-**1. Governing law**
+### Article 1 – Governing law
 
-These general terms of sale and any contract concluded on their basis shall be governed by the laws of the country in which the seller has its registered office, excluding its conflict-of-laws rules. The parties agree that the United Nations Convention on Contracts for the International Sale of Goods shall not apply. Any dispute arising out of or in connection with the contract shall be submitted to the competent courts of that jurisdiction.
+This agreement and any non-contractual obligations arising from it shall be governed by the law designated in the contract between the parties. The courts identified in the contract shall have jurisdiction over any dispute arising out of or in connection with these terms. Before proceedings are commenced, the parties shall first seek to resolve any dispute through discussion between their authorised representatives acting in good faith.
 
-**2. Confidentiality**
+### Article 2 – Confidentiality
 
-Each party shall keep confidential all technical drawings, specifications and other non-public information received from the other party in connection with the contract. Such information shall be used solely for the purpose of performing the contract and shall not be disclosed to third parties without prior written consent. This obligation does not apply to information that is or becomes publicly available without breach of this article, or that must be disclosed by law or by order of a competent authority. It survives termination.
+Each party shall keep confidential all non-public information received from the other party in connection with these terms and shall use such information only for the purposes for which it was disclosed. Confidential information shall not be disclosed to any third party without the prior written consent of the disclosing party, save where disclosure is required by law or by a competent regulator.
 
-**3. Intellectual property**
+### Article 3 – Intellectual property
 
-All drawings, documents, software and know-how supplied by the seller remain the exclusive intellectual property of the seller. The buyer receives only a non-exclusive right to use such materials for the operation, maintenance and repair of the supplied equipment. Such materials shall not be copied, modified, reproduced or passed on to third parties without the seller's prior written consent. Nothing in the contract transfers ownership of any patent, trademark, design right or copyright to the buyer.
+All intellectual property rights in drawings, specifications, software and other technical material prepared by the supplier remain the property of the supplier unless expressly agreed otherwise in writing. The buyer receives no licence to use such material for any purpose other than the operation, maintenance and repair of the equipment supplied, and shall not copy, modify or disclose it to third parties without consent. Nothing in these terms transfers ownership of pre-existing know-how.
 
-**4. Export control**
+### Article 4 – Export control
 
-The buyer shall comply with all applicable export control, sanctions and customs regulations of the country of origin and of any country through which the equipment is transported or re-exported. The buyer shall not export, re-export or transfer the equipment to any destination, end user or end use that is subject to restrictions under such regulations without first obtaining any required authorisation. The buyer shall provide the seller with information on the final destination and end user.
+Each party shall comply with all export control laws and regulations applicable to the goods, software and technology supplied under these terms. The buyer shall not export, re-export or transfer any equipment or related technical information to a destination, end user or end use that requires a licence unless that licence has first been obtained. Each party shall provide the other with such information regarding classification and end use as is reasonably required to satisfy its obligations under this article.
 
-**5. Assignment**
+### Article 5 – Assignment
 
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party. Consent shall not be unreasonably withheld for an assignment to a successor to the whole of the business concerned. Any purported assignment in breach of this article shall be void. Nothing in this article prevents the seller from engaging qualified subcontractors for the performance of its obligations, provided that the seller remains responsible for them.
+Neither party may assign, transfer or otherwise dispose of its rights or obligations under these terms without the prior written consent of the other party, such consent not to be unreasonably withheld. Any purported assignment in breach of this article shall be void. A successor to the whole of the relevant business may take over these terms by written agreement with the other party.
 
-**6. Notices**
+### Article 6 – Notices
 
-All notices under the contract shall be in writing and shall be delivered by hand, by registered post or by electronic mail to the address stated in the contract or to such other address as a party may notify in writing. A notice delivered by hand takes effect on delivery. A notice sent by registered post takes effect on receipt. Each party shall promptly notify the other of any change in its address for notices.
+Any notice given under these terms shall be in writing and sent by hand, by registered post or by email to the address last notified by the receiving party for that purpose. An email notice is deemed received at the time of transmission unless a failure message is received. Either party may change its notice details by giving written notice to the other party in accordance with this article.
 
-**7. Severability**
+### Article 7 – Severability
 
-If any provision of the contract is or becomes invalid, illegal or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall replace the invalid provision with a valid provision that comes as close as possible to the economic purpose of the invalid provision. The invalidity of one provision shall not affect the validity of the contract as a whole, unless the contract cannot reasonably be performed without the invalid provision.
+If any provision of these terms is found to be invalid, illegal or unenforceable by a court or competent authority, that provision shall be deemed modified to the minimum extent necessary to make it valid and enforceable. The remaining provisions of these terms shall continue in full force and effect. The parties shall negotiate in good faith to replace any such provision with a valid provision that achieves, as nearly as possible, the same commercial effect.
 
-**8. Data protection**
+### Article 8 – Data protection
 
-Each party shall comply with the data protection laws applicable to the processing of personal data in connection with the contract. Where one party processes personal data on behalf of the other, the parties shall conclude any agreement required by such laws. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure. Personal data shall be processed only for the purposes of performing the contract.
+Each party shall comply with the data protection laws applicable to any personal data processed in connection with these terms. Personal data shall be processed only for the purposes of performing these terms, and each party shall implement appropriate technical and organisational measures to protect it against unauthorised access, loss or disclosure. Each party shall promptly notify the other of any breach affecting personal data that it has received or processed under these terms.
 
-**9. Contract language**
+### Article 9 – Packaging
 
-The contract and these general terms of sale are drawn up in English. Where the seller provides a translation of any document, the English text shall prevail in case of any discrepancy. Correspondence relating to the contract shall be conducted in English unless the parties agree otherwise in writing. Any reference to a standard or regulation shall be understood as referring to the version in force on the date of the contract.
+Equipment shall be prepared for transport in packaging suitable to protect it during handling and storage. Packing units, crate markings and the number of transport pieces shall be as stated in the technical data sheet annexed to these terms. Any packaging material that is returnable shall be identified as such on the packing list accompanying the goods.
 
-**10. Packaging**
+### Article 10 – Warranty claims
 
-Equipment and components are packed for transport in a manner suitable for the agreed mode of carriage and for protection against normal handling and weather exposure. Packing units, markings and the number of transport pieces are stated in Annex A. Each package shall bear the contract reference and the handling symbols required by the applicable transport standards. Packing is performed in accordance with the seller's standard packing practice.
+Warranty claims are limited to defects notified within 12 months of dispatch from the works. Each notification shall describe the defect with reasonable detail and shall be made without undue delay after the defect becomes apparent. Claims notified after that period shall not be accepted under this article.
 
-**11. Force majeure**
+### Article 11 – Waiver
 
-Neither party shall be in breach of the contract for any failure or delay in performing its obligations to the extent caused by an event beyond its reasonable control, including natural disasters, war, epidemics, governmental actions, and industrial disputes not involving its own workforce. The affected party shall notify the other party without undue delay and shall use reasonable efforts to mitigate the effects of the event. Obligations shall resume once the event has ceased.
+No failure or delay by either party in exercising any right or remedy under these terms shall operate as a waiver of that right or remedy. A single or partial exercise of any right shall not preclude any further exercise of it. Any waiver must be in writing and signed by the party granting it, and does not extend to any other breach.
 
-**12. Records**
+### Article 12 – Records
 
-Each party shall keep complete and accurate records relating to the performance of the contract, including technical documentation, correspondence and certificates issued in connection with the supplied equipment. Such records shall be kept in an organised manner and made available to the other party upon reasonable written request. Records shall be retained for as long as required by applicable law and, where the law sets no period, for a reasonable period after the contract has ended.
+Each party shall keep complete and accurate records of matters arising under these terms for the period required by applicable law. Records shall be kept in a form that allows them to be retrieved and reviewed promptly on reasonable written request by the other party. Nothing in this article requires a party to disclose records that are subject to legal privilege or confidentiality obligations owed to third parties.
 
-**13. Code of conduct**
+### Article 13 – Code of conduct
 
-Each party shall conduct its business in compliance with applicable anti-bribery, anti-corruption, competition and labour laws. Neither party shall offer, promise or accept any improper advantage in connection with the contract. Each party shall require its subcontractors and suppliers engaged in performing the contract to observe equivalent standards. Any concern regarding a breach of this article shall be raised promptly with the other party's designated contact.
+Each party shall conduct its business in accordance with applicable anti-bribery, anti-corruption and fair labour legislation and shall not offer, give or accept any improper inducement in connection with these terms. Each party shall require its personnel and subcontractors to observe standards of conduct consistent with this article. Each party shall promptly inform the other if it becomes aware of any actual or suspected breach of this article.
 
-**14. Warranty notification**
+### Article 14 – Sanctions
 
-Any warranty applicable to the supplied equipment is subject to the conditions set out in the contract. Warranty claims are limited to defects notified within 12 months of dispatch from the works. Notification shall be made in writing and shall describe the defect with reasonable detail. Defects that are not notified within that period are not subject to any claim under this article.
+Each party shall comply with all economic and trade sanctions laws that apply to it in connection with these terms. Neither party shall supply, sell or make available any goods, services or funds to a person or territory where doing so would breach such sanctions. Each party shall notify the other without delay if it becomes subject to sanctions that affect its ability to perform these terms.
 
 ---
 
 ## Annex C - About us
 
-Marlowe Generation Ltd has been designing and manufacturing power generation equipment for many years, building its reputation on reliable standby power for hospitals, data centres, water utilities and industrial plants. What began as a small workshop producing bespoke generator sets has grown into an established manufacturer serving customers in several regions.
+Marlowe Generation Ltd designs and builds diesel generator sets for standby power applications. The company grew from a small workshop that repaired industrial engines for regional customers, and over the following decades it developed its own range of packaged generating sets for hospitals, data centres, water utilities and manufacturing sites.
 
-Our production is carried out at our own factories, where generator sets are assembled, prepared for dispatch and checked under controlled conditions. Each site is organised around clearly defined production areas for engine integration, control panel assembly and final preparation, supported by dedicated stores and quality control stations. Investment in machining, welding and assembly equipment continues to keep our manufacturing capability current.
+Today the business operates two production facilities. The main works assembles engine-generator packages, control panels and base frames under one roof, with dedicated areas for fabrication, wiring and final assembly. The second site focuses on canopy manufacture and component machining, supplying parts to the main works under a controlled production plan.
 
-Quality is managed through a documented management system aligned with recognised international standards. Our engineering and production processes are reviewed regularly, and our staff receive ongoing training in safety, quality and environmental practice. We are committed to responsible manufacturing and to the continuous improvement of our products and services.
+Quality management is central to how we work. Our processes are maintained within a documented management system, and the company holds quality and environmental certifications that are reviewed by independent auditors at regular intervals. Staff receive ongoing training in electrical safety, engine systems and the handling of controlled equipment.
 
-Our customers value the consistency of our work and the close relationship our teams maintain with them throughout a project. We look forward to supporting your organisation with dependable standby power solutions.
+Marlowe Generation Ltd works with engine manufacturers, switchgear suppliers and specialist contractors to keep its product range current with changing emissions rules and site requirements. Our engineering team is available to discuss project needs in general terms, and our sales office can direct enquiries to the appropriate department.

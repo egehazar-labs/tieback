@@ -1,0 +1,513 @@
+{
+ "inputs": {
+  "total": 40,
+  "right": 40,
+  "conflicts_planted": 7,
+  "conflicts_found": 7,
+  "conflicts_invented": 0,
+  "errors": []
+ },
+ "briefs": {
+  "written": 40,
+  "first_draft_with_untied_figure": 2,
+  "untied_figures_in_first_drafts": 2,
+  "released": 40,
+  "blocked": 0,
+  "examples": [
+   [
+    0.8
+   ],
+   [
+    0.8
+   ]
+  ]
+ },
+ "cost_usd": 0.116,
+ "case": {
+  "leader": "Al Marsa",
+  "ranking": [
+   {
+    "site": "Al Marsa",
+    "npv_usd_m": 48.0,
+    "service_starts_month": 19,
+    "capex_usd_m": 299.2
+   },
+   {
+    "site": "Jebel Rimal",
+    "npv_usd_m": 40.9,
+    "service_starts_month": 32,
+    "capex_usd_m": 285.5
+   },
+   {
+    "site": "Denizkent",
+    "npv_usd_m": 37.4,
+    "service_starts_month": 28,
+    "capex_usd_m": 264.0
+   },
+   {
+    "site": "Karaova",
+    "npv_usd_m": 33.4,
+    "service_starts_month": 20,
+    "capex_usd_m": 279.8
+   },
+   {
+    "site": "Yeltepe",
+    "npv_usd_m": 15.5,
+    "service_starts_month": 18,
+    "capex_usd_m": 301.8
+   }
+  ],
+  "grid_slip": {
+   "months": 6,
+   "npv_before_usd_m": 48.0,
+   "npv_after_usd_m": 7.0,
+   "loss_usd_m": 41.0,
+   "loss_from_late_revenue_usd_m": 16.0,
+   "loss_from_losing_the_tenant_usd_m": 25.1,
+   "tenant_deadline_month": 24,
+   "tenant_kept": false,
+   "new_leader": "Jebel Rimal",
+   "npv_with_rented_generation_usd_m": 32.2,
+   "highest_generation_premium_worth_paying_usd_mwh": 1101
+  },
+  "rate_shock": {
+   "basis_points": 100,
+   "leader": "Al Marsa",
+   "npv_usd_m": 18.9,
+   "leader_if_the_grid_also_slips": "Jebel Rimal"
+  },
+  "decisive_assumptions": [
+   {
+    "assumption": "slip in the grid date, months",
+    "base": 0,
+    "ranking_changes_at": 2.7,
+    "file_allows": 9,
+    "new_leader": "Jebel Rimal"
+   }
+  ],
+  "evidence_conflicts": [
+   {
+    "site": "Karaova",
+    "input": "grid_months",
+    "value": 20,
+    "worst_in_file": 25,
+    "passage": "Should that extension be completed late, energisation would move by up to 5 months."
+   },
+   {
+    "site": "Karaova",
+    "input": "power_usd_mwh",
+    "value": 86,
+    "worst_in_file": 104,
+    "passage": "the supplier's own high case is USD 104 per MWh"
+   },
+   {
+    "site": "Denizkent",
+    "input": "capex_per_mw",
+    "value": 10.1,
+    "worst_in_file": 10.9,
+    "passage": "A tender price check on two comparable projects came in higher, at USD 10.9 million per MW."
+   },
+   {
+    "site": "Yeltepe",
+    "input": "rent_usd_kw_month",
+    "value": 161,
+    "worst_in_file": 154,
+    "passage": "the tenant's finance team has indicated that approval above USD 154 per kW per month is unlikely"
+   },
+   {
+    "site": "Al Marsa",
+    "input": "grid_months",
+    "value": 19,
+    "worst_in_file": 28,
+    "passage": "energisation could slip by up to 9 months"
+   },
+   {
+    "site": "Al Marsa",
+    "input": "power_usd_mwh",
+    "value": 62,
+    "worst_in_file": 71,
+    "passage": "the published consultation proposes USD 71 per MWh for large users"
+   },
+   {
+    "site": "Jebel Rimal",
+    "input": "capex_per_mw",
+    "value": 11,
+    "worst_in_file": 11.9,
+    "passage": "The contractor's market note warns that remote-site labour could take this to USD 11.9 million per MW."
+   }
+  ]
+ },
+ "brief": "## Decision\nAdvance Al Marsa as the preferred site (NPV USD 48.0m, service from month 19, capex USD 299.2m). Do not commit full capex until the grid energisation date is confirmed in writing. Keep Jebel Rimal (NPV USD 40.9m) as the fallback.\n\n## What would change it\n- A grid slip of 2.7 months or more makes Jebel Rimal the leader. The file allows up to 9 months.\n- A 6-month slip cuts Al Marsa's NPV to USD 7.0m and loses the tenant, whose deadline is month 24. Renting generation restores USD 32.2m. A premium up to USD 1,101/MWh is still worth paying.\n- A 100bp rate rise cuts Al Marsa to USD 18.9m. It still leads, unless the grid also slips.\n\n## Risks to close\n- Grid date: the file range runs to 28 months against a base of 19. The decisive risk.\n- Power price: base USD 62/MWh; the proposed consultation is USD 71/MWh for large users.\n- Fallback capex: Jebel Rimal could rise to USD 11.9m/MW from USD 11.0m.\n\n## Next steps\n- Grid liaison lead: obtain a written energisation date for Al Marsa.\n- Commercial lead: rerun Al Marsa at USD 71/MWh and confirm the tenant deadline.\n- Project finance lead: price the rented-generation option against the USD 1,101/MWh ceiling.\n- Development lead: validate Jebel Rimal capex at USD 11.9m/MW and keep it on standby.",
+ "evidence": {
+  "Karaova": {
+   "grid_months": {
+    "field": "grid_months",
+    "value": 20,
+    "document": "grid_operator_letter",
+    "passage": "energisation of the 154 kV connection is planned 20 months after signature of the connection agreement",
+    "worst": 25,
+    "worst_passage": "Should that extension be completed late, energisation would move by up to 5 months.",
+    "checked": true
+   },
+   "grid_cost": {
+    "field": "grid_cost",
+    "value": 18,
+    "document": "grid_operator_letter",
+    "passage": "The connection contribution payable by the applicant is USD 18.0 million",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "land_cost": {
+    "field": "land_cost",
+    "value": 9,
+    "document": "land_memo",
+    "passage": "The asking price is USD 9.0 million.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "fibre_cost": {
+    "field": "fibre_cost",
+    "value": 3.2,
+    "document": "fibre_and_energy_note",
+    "passage": "Building two diverse routes to the campus is quoted at USD 3.2 million in total.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "power_usd_mwh": {
+    "field": "power_usd_mwh",
+    "value": 86,
+    "document": "fibre_and_energy_note",
+    "passage": "the retail supplier's indicative price is USD 86 per MWh delivered at 33 kV, fixed for the first two years",
+    "worst": 104,
+    "worst_passage": "the supplier's own high case is USD 104 per MWh",
+    "checked": true
+   },
+   "capex_per_mw": {
+    "field": "capex_per_mw",
+    "value": 10.4,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "The cost plan at concept stage is USD 10.4 million per MW of IT load",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "rent_usd_kw_month": {
+    "field": "rent_usd_kw_month",
+    "value": 158,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "The anchor tenant's heads of terms set rent at USD 158 per kW per month.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "longstop_months": {
+    "field": "longstop_months",
+    "value": 26,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "The tenant may terminate without penalty if service has not started within 26 months of the investment decision.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   }
+  },
+  "Denizkent": {
+   "grid_months": {
+    "field": "grid_months",
+    "value": 28,
+    "document": "grid_operator_letter",
+    "passage": "The planned energisation date is 28 months after signature.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "grid_cost": {
+    "field": "grid_cost",
+    "value": 11,
+    "document": "grid_operator_letter",
+    "passage": "The applicant's contribution is USD 11.0 million.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "land_cost": {
+    "field": "land_cost",
+    "value": 6,
+    "document": "land_memo",
+    "passage": "A plot of 9.8 hectares near the port road is offered at USD 6.0 million.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "fibre_cost": {
+    "field": "fibre_cost",
+    "value": 4.6,
+    "document": "fibre_and_energy_note",
+    "passage": "Two diverse routes are quoted at USD 4.6 million.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "power_usd_mwh": {
+    "field": "power_usd_mwh",
+    "value": 82,
+    "document": "fibre_and_energy_note",
+    "passage": "Energy is offered at USD 82 per MWh delivered",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "capex_per_mw": {
+    "field": "capex_per_mw",
+    "value": 10.1,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "The quantity surveyor's estimate is USD 10.1 million per MW of IT load",
+    "worst": 10.9,
+    "worst_passage": "A tender price check on two comparable projects came in higher, at USD 10.9 million per MW.",
+    "checked": true
+   },
+   "rent_usd_kw_month": {
+    "field": "rent_usd_kw_month",
+    "value": 153,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "rent of USD 153 per kW per month",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "longstop_months": {
+    "field": "longstop_months",
+    "value": 36,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "a long-stop date 36 months after the investment decision",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   }
+  },
+  "Yeltepe": {
+   "grid_months": {
+    "field": "grid_months",
+    "value": 18,
+    "document": "grid_operator_letter",
+    "passage": "can be energised 18 months after signature",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "grid_cost": {
+    "field": "grid_cost",
+    "value": 24,
+    "document": "grid_operator_letter",
+    "passage": "The applicant's share of the switching station and feeders is USD 24.0 million.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "land_cost": {
+    "field": "land_cost",
+    "value": 12,
+    "document": "land_memo",
+    "passage": "at USD 12.0 million",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "fibre_cost": {
+    "field": "fibre_cost",
+    "value": 1.8,
+    "document": "fibre_and_energy_note",
+    "passage": "Connecting two diverse routes costs USD 1.8 million.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "power_usd_mwh": {
+    "field": "power_usd_mwh",
+    "value": 90,
+    "document": "fibre_and_energy_note",
+    "passage": "The park's energy price is USD 90 per MWh delivered and is reviewed each year.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "capex_per_mw": {
+    "field": "capex_per_mw",
+    "value": 11,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "The cost plan stands at USD 11.0 million per MW of IT load",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "rent_usd_kw_month": {
+    "field": "rent_usd_kw_month",
+    "value": 161,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "The anchor tenant has offered USD 161 per kW per month",
+    "worst": 154,
+    "worst_passage": "the tenant's finance team has indicated that approval above USD 154 per kW per month is unlikely",
+    "checked": true
+   },
+   "longstop_months": {
+    "field": "longstop_months",
+    "value": 27,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "with a right to leave if service has not started within 27 months of the investment decision",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   }
+  },
+  "Al Marsa": {
+   "grid_months": {
+    "field": "grid_months",
+    "value": 19,
+    "document": "grid_operator_letter",
+    "passage": "The utility confirms a planned energisation date 19 months after signature of the connection agreement.",
+    "worst": 28,
+    "worst_passage": "energisation could slip by up to 9 months",
+    "checked": true
+   },
+   "grid_cost": {
+    "field": "grid_cost",
+    "value": 21,
+    "document": "grid_operator_letter",
+    "passage": "The connection charge is USD 21.0 million.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "land_cost": {
+    "field": "land_cost",
+    "value": 7,
+    "document": "land_memo",
+    "passage": "A leasehold plot of 10.6 hectares is available for a single premium of USD 7.0 million for 50 years.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "fibre_cost": {
+    "field": "fibre_cost",
+    "value": 2.4,
+    "document": "fibre_and_energy_note",
+    "passage": "Two diverse routes to the station are quoted at USD 2.4 million.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "power_usd_mwh": {
+    "field": "power_usd_mwh",
+    "value": 62,
+    "document": "fibre_and_energy_note",
+    "passage": "The industrial tariff is USD 62 per MWh delivered.",
+    "worst": 71,
+    "worst_passage": "the published consultation proposes USD 71 per MWh for large users",
+    "checked": true
+   },
+   "capex_per_mw": {
+    "field": "capex_per_mw",
+    "value": 11.2,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "The cost plan is USD 11.2 million per MW of IT load, excluding land, grid and fibre",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "rent_usd_kw_month": {
+    "field": "rent_usd_kw_month",
+    "value": 167,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "The anchor tenant has agreed rent of USD 167 per kW per month.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "longstop_months": {
+    "field": "longstop_months",
+    "value": 24,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "If service has not started within 24 months of the investment decision, the tenant may walk away.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   }
+  },
+  "Jebel Rimal": {
+   "grid_months": {
+    "field": "grid_months",
+    "value": 32,
+    "document": "grid_operator_letter",
+    "passage": "Planned energisation is 32 months after signature.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "grid_cost": {
+    "field": "grid_cost",
+    "value": 9,
+    "document": "grid_operator_letter",
+    "passage": "The connection charge is USD 9.0 million.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "land_cost": {
+    "field": "land_cost",
+    "value": 4,
+    "document": "land_memo",
+    "passage": "The industrial city offers 14 hectares at a concession price of USD 4.0 million.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "fibre_cost": {
+    "field": "fibre_cost",
+    "value": 8.5,
+    "document": "fibre_and_energy_note",
+    "passage": "the total for both routes is quoted at USD 8.5 million.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "power_usd_mwh": {
+    "field": "power_usd_mwh",
+    "value": 58,
+    "document": "fibre_and_energy_note",
+    "passage": "The energy tariff is USD 58 per MWh delivered, set by regulation until the end of the decade.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "capex_per_mw": {
+    "field": "capex_per_mw",
+    "value": 11,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "The cost plan is USD 11.0 million per MW of IT load, excluding land, grid and fibre.",
+    "worst": 11.9,
+    "worst_passage": "The contractor's market note warns that remote-site labour could take this to USD 11.9 million per MW.",
+    "checked": true
+   },
+   "rent_usd_kw_month": {
+    "field": "rent_usd_kw_month",
+    "value": 159,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "The anchor tenant's terms give rent of USD 159 per kW per month",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   },
+   "longstop_months": {
+    "field": "longstop_months",
+    "value": 40,
+    "document": "cost_plan_and_tenant_terms",
+    "passage": "a long-stop date 40 months after the investment decision.",
+    "worst": null,
+    "worst_passage": "",
+    "checked": true
+   }
+  }
+ }
+}

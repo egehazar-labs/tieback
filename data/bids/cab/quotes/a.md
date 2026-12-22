@@ -104,93 +104,109 @@ We look forward to discussing the technical solution with the purchaser's engine
 
 ---
 
-# Annex A - Technical data sheet
+## Annex A - Technical data sheet
 
 | Parameter | Value |
 |---|---|
-| Product family | Structured cabling and fibre backbone |
-| Copper performance class | Category 6A, shielded |
-| Indoor cable reaction to fire | Euroclass B2ca-s1a,d1,a1 |
-| Fibre cabling | OS2 single-mode, 288 fibres per route |
+| Product | Structured cabling and fibre backbone |
+| Indoor cables | Euroclass B2ca-s1a,d1,a1 |
+| Copper cable category | Category 6A, shielded |
 | Route layout | Two physically separate routes, 20 m apart |
+| Fibre type | OS2 single-mode |
+| Fibre count | 288 fibres per route |
 | Connector insertion loss | 0.2 dB insertion loss per mated connector |
 | Trunk assembly | Factory pre-terminated trunks with MPO-16 connectors |
-| Panel width | 483 mm (19-inch) |
-| Panel height | 1 U (44.45 mm) |
-| Panel depth | 250 mm |
-| Net weight per panel | 3.2 kg |
-| Gross weight per packed panel | 4.1 kg |
+| Cabinet type | 19-inch floor-standing rack |
+| Rack height | 42 U |
+| Overall height | 2000 mm |
+| Overall width | 600 mm |
+| Overall depth | 800 mm |
+| Net weight per cabinet | 85 kg |
 | Paint colour | RAL 7035 light grey |
-| Cable entry side | Rear |
-| Copper cable jacket colour | Blue |
-| Fibre cable jacket colour | Yellow |
-| Packing units | 1 panel per carton |
-| Cartons per pallet | 10 |
-| Pallet dimensions | 1200 mm × 800 mm |
-| Pallet material | Heat-treated wood |
-| Number of transport pieces | 3 pieces per consignment |
-| Packaging material | Recycled cardboard |
-| Nameplate language | English |
-| Label language | English |
-| Drawing format | PDF and DWG |
+| Front door | Perforated steel, hinged |
+| Cable entry side | Bottom |
+| Cable entry plate | Removable gland plate |
+| Mounting base | Floor-standing, with 4 levelling feet |
+| Fixing kit | 1 set per cabinet |
+| Fibre patch panel mounting | 1 U, front-mounted |
+| Lifting points | 4, on top frame |
+| Transport pieces | 3 |
+| Gross weight per transport piece | 95 kg |
+| Pallet dimensions | 1200 mm x 800 mm x 1100 mm |
+| Packing units per transport piece | 1 cabinet |
+| Cable sheath colour | Grey |
 | Drawing sheet size | A3 |
-| Document language | English |
-| Data sheet revision | Rev. 1 |
 
 ---
 
-# Annex B - General terms of sale
+## Annex B - General terms of sale
 
-**Article 1 – Offers and delivery**
-The Seller may withdraw or change an offer at any time, and offers lapse after 30 days from the date of issue. Delivery is EXW the Seller's works. Delivery dates are estimates that do not bind the Seller, and the Buyer shall not rely on any such date as a fixed commitment. References to the Seller in this annex include its authorised representatives acting within the scope of their authority.
+### Article 1 – Governing law
 
-**Article 2 – Governing law**
-This annex and any contract concluded on its basis shall be governed by the laws of the country in which the Seller has its registered office, excluding any conflict-of-laws rules that would lead to the application of another legal system. The parties agree that the courts of that country shall have jurisdiction over any dispute arising from or in connection with the contract, subject to any mandatory rules of law that apply to the Buyer.
+These general terms of sale and any contract concluded under them are governed by the law designated in the relevant offer or contract. Where no law is designated, the law of the country in which the seller's registered office is located applies. The application of any conflict-of-laws rule leading to a different law is excluded. Disputes arising from these terms shall be submitted to the competent courts of that jurisdiction.
 
-**Article 3 – Confidentiality**
-Each party shall treat as confidential all technical drawings, specifications, test records and commercial information received from the other party in connection with the contract. Confidential information shall be used solely for the purposes of the contract and shall not be disclosed to third parties without the prior written consent of the disclosing party, except where disclosure is required by law or by a competent authority. This obligation continues after the termination of the contract for as long as the information remains confidential.
+### Article 2 – Confidentiality
 
-**Article 4 – Intellectual property**
-All drawings, documentation, software, designs and know-how made available by the Seller remain the intellectual property of the Seller or its licensors. No licence is granted by implication. The Buyer may use such materials only for installing, operating, maintaining and documenting the products supplied under the contract, and shall not copy, modify or pass them to third parties except as expressly permitted in writing by the Seller.
+Each party shall keep confidential all technical, commercial and financial information received from the other party in connection with an offer or contract. Such information shall be used solely for the purpose of performing the relevant contract and shall not be disclosed to third parties without the prior written consent of the disclosing party. This obligation does not apply to information that is publicly available or that must be disclosed by law. The obligation remains in force after the end of the contract.
 
-**Article 5 – Export control**
-Each party shall comply with all applicable export control and sanctions regulations, including those governing the export, re-export and transfer of goods, software and technology. The Buyer shall provide the Seller, on request, with accurate information about the end use and end user of the products. The Buyer shall not supply the products to any person or destination where such supply is prohibited under applicable law.
+### Article 3 – Intellectual property
 
-**Article 6 – Assignment**
-Neither party may assign, transfer or otherwise dispose of its rights or obligations under the contract without the prior written consent of the other party, such consent not to be unreasonably withheld. Any purported assignment in breach of this article shall be void. Nothing in this article prevents the Seller from engaging subcontractors for the performance of its obligations, provided that the Seller remains the contracting party in all respects.
+All drawings, specifications, diagrams and other technical documentation prepared by the seller remain the intellectual property of the seller. The buyer receives no licence or other right in such material beyond what is necessary to use the supplied equipment as intended. Material supplied by the buyer remains the property of the buyer. Neither party shall use the intellectual property of the other party for any purpose other than the performance of the relevant contract.
 
-**Article 7 – Notices**
-Notices under the contract shall be given in writing in English and served by hand, by registered post or by electronic mail to the address stated for the receiving party in the contract. A notice is deemed received when it is recorded as delivered by the postal service or, in the case of electronic mail, when it enters the recipient's mailbox during business hours. Either party may change its notice address by giving written notice to the other party.
+### Article 4 – Export control
 
-**Article 8 – Severability**
-If any provision of the contract is held to be invalid, unlawful or unenforceable, the remaining provisions shall continue in full force and effect. The parties shall negotiate in good faith to replace the affected provision with a lawful provision that comes as close as possible to the economic and legal intent of the original. The invalidity of one provision shall not affect the remaining provisions of this annex.
+The buyer shall comply with all applicable export control regulations when re-exporting, transferring or otherwise making available any goods, software or technology supplied under a contract. The buyer shall not export the goods to any destination, end user or end use for which an export licence or other authorisation is required, unless such authorisation has been obtained beforehand. The seller may suspend performance where the required authorisation is not available. On request, the buyer shall provide information on the intended end use.
 
-**Article 9 – Data protection**
-Each party shall process personal data received in connection with the contract in accordance with applicable data protection legislation. Personal data shall be limited to what is necessary for the performance of the contract, kept only for as long as required, and protected by appropriate technical and organisational measures. Where one party processes personal data on behalf of the other, the parties shall conclude a separate written agreement covering that processing.
+### Article 5 – Assignment
 
-**Article 10 – Contract language**
-This annex and the contract are drawn up in English. Where any translation is provided for convenience, the English text shall prevail in the event of any inconsistency or divergence in interpretation. Technical terms shall be interpreted in accordance with the meaning given to them in the relevant international standards and in the product documentation supplied in English.
+Neither party may assign, transfer or otherwise dispose of its rights or obligations under a contract without the prior written consent of the other party. An assignment made in breach of this article is void. Nothing in this article prevents a party from engaging subcontractors for the performance of its obligations, provided that it remains responsible for them.
 
-**Article 11 – Packaging**
-The Seller shall pack the products in the packing units stated in Annex A, using materials suitable to protect the products during ordinary handling. Each package shall be marked with the product identification and the number of the consignment. Packaging materials shall be recyclable wherever practicable, and the parties shall handle packaging materials in accordance with applicable environmental regulations.
+### Article 6 – Notices
 
-**Article 12 – Force majeure**
-Neither party shall be regarded as failing to perform its obligations to the extent that performance is prevented by an event beyond its reasonable control, including natural disasters, epidemics, war, governmental action and severe shortages of transport or energy. The affected party shall notify the other party without undue delay and shall use reasonable endeavours to resume performance as soon as the event ends. Obligations are suspended for the duration of the event only.
+Notices under these terms shall be given in writing and delivered by hand, by registered post or by electronic mail to the address stated in the relevant contract. The seller may withdraw or change an offer at any time, and offers lapse after 30 days. Each party shall keep its contact details up to date.
 
-**Article 13 – Records**
-Each party shall keep complete and accurate records relating to the contract, including correspondence, test certificates, dispatch documents and technical approvals, for the period required by applicable law. Records shall be kept in a form that allows them to be retrieved and reviewed. Upon reasonable written request, a party shall make relevant records available to the other party for inspection during normal business hours.
+### Article 7 – Severability
 
-**Article 14 – Code of conduct**
-Each party shall conduct its business in accordance with applicable laws and with recognised principles of ethical conduct. Neither party shall offer, give, request or accept any improper advantage in connection with the contract, and each party shall maintain internal procedures to prevent bribery, fraud and conflicts of interest. Each party shall require its personnel and subcontractors to observe equivalent standards.
+If any provision of these terms is or becomes invalid or unenforceable, the remaining provisions shall remain in full force and effect. The parties shall replace the invalid or unenforceable provision with a valid provision that comes as close as possible to the economic purpose of the original provision. The failure to agree such a replacement shall not affect the validity of the rest of the contract.
+
+### Article 8 – Data protection
+
+Each party shall process personal data received in connection with a contract in accordance with the data protection laws applicable to it. Where one party processes personal data on behalf of the other, the parties shall agree the necessary terms in writing before such processing begins. Each party shall implement appropriate technical and organisational measures to protect personal data against unauthorised access, loss or disclosure. Personal data shall not be retained longer than necessary.
+
+### Article 9 – Packaging
+
+Goods shall be packed in a manner that is customary for the type of equipment and suitable for transport. Each package shall be marked with the information necessary for its identification. Packing units and transport pieces shall be identified with the contract reference. Delivery is EXW the seller's works. Delivery dates are estimates that do not bind the seller.
+
+### Article 10 – Waiver
+
+No failure or delay by a party in exercising any right under these terms shall operate as a waiver of that right. A waiver is effective only if it is given in writing and expressly refers to the right concerned. A single or partial exercise of any right shall not preclude any further exercise of that right or of any other right. The rights provided in these terms are cumulative and do not exclude rights provided by law.
+
+### Article 11 – Records
+
+Each party shall keep complete and accurate records of the contracts it concludes and of the performance of those contracts. Records shall be kept for the period required by the applicable law and, where no such period applies, for a reasonable period after the end of the contract. Records may be kept in electronic form provided that they remain legible and accessible.
+
+### Article 12 – Code of conduct
+
+Each party shall conduct its business in compliance with applicable laws and shall not offer, give, request or accept any improper advantage in connection with a contract. Each party shall respect the health and safety requirements applicable to work carried out on the premises of the other party. Each party shall require its personnel and subcontractors to observe comparable rules of conduct. Any breach of this article shall be notified to the other party without undue delay.
+
+### Article 13 – Sanctions
+
+Each party shall comply with all economic and financial sanctions laws applicable to it in connection with a contract. Neither party shall perform a contract where such performance would breach applicable sanctions. The seller may suspend performance where a party becomes subject to sanctions that prohibit performance. Each party shall promptly inform the other party where it becomes aware of such a restriction.
+
+### Article 14 – Headings and interpretation
+
+Headings in these terms are for convenience only and do not affect their interpretation. Words in the singular include the plural and vice versa. The words including and in particular are illustrative and do not limit the general words that precede them. References to an article are references to an article of these general terms of sale, unless the context requires otherwise.
 
 ---
 
-# Annex C - About us
+## Annex C - About us
 
-Meridian Network Infrastructure designs, manufactures and installs passive network infrastructure for commercial buildings, campuses, data centres and industrial sites. The company was established to bring a consistent, engineered approach to structured cabling and fibre backbone projects. Over the years it has grown through long-term relationships with installers, consultants and facility owners who value clear specifications and reliable supply.
+Meridian Network Infrastructure is a supplier of structured cabling and fibre backbone systems for commercial buildings, campuses and industrial sites. The company was founded as a small installation firm and has grown over the years into a manufacturer and supplier with a focus on network infrastructure products.
 
-Production takes place at two factories. The main factory houses copper and fibre cable assembly lines, a pre-termination workshop for factory-made trunks, and a test laboratory where finished assemblies are measured before dispatch. The second site manufactures panels, enclosures and cable management products. Both facilities operate under documented process controls, and responsibilities are assigned clearly at every production stage.
+Our history is built on steady development of product ranges and close cooperation with installers, consultants and facility owners. Over time we have extended our portfolio from copper distribution to fibre backbone solutions, including factory-assembled trunk cabling and modular cabinet systems.
 
-Meridian holds recognised quality and environmental management certifications, which are reviewed by independent auditors at regular intervals. Product documentation is prepared in line with the relevant standards, and production records allow each batch to be traced back to its materials and test results.
+Our production is carried out in our own factories, which are organised into dedicated lines for cable assembly, connector termination and cabinet manufacture. Production areas are kept organised and monitored, and our teams work to planned routines so that output remains consistent from one batch to the next.
 
-Beyond manufacturing, the company supports customers with design documentation, drawings in common electronic formats and technical correspondence in English. Our engineers work alongside customer project teams to align products with building requirements, and we aim to remain a dependable partner throughout the life of each installation.
+Meridian holds certifications for its quality management and environmental management systems. These certifications are reviewed regularly, and our internal processes are adjusted as the requirements of the industry develop.
+
+We regard long-term relationships with our customers as the foundation of our business. Our technical staff remain available to answer questions about our products and to support project planning from the first design stage through to completion.
