@@ -1,0 +1,458 @@
+{
+ "package": "chl",
+ "split": "test",
+ "name": "Air-cooled chillers",
+ "project": "Kestrel Data Campus, Phase 1",
+ "register": {
+  "4.1": {
+   "title": "Cooling capacity",
+   "text": "Each chiller shall deliver at least 1,500 kW with 23 °C leaving water at 45 °C ambient."
+  },
+  "4.2": {
+   "title": "Refrigerant",
+   "text": "The refrigerant shall have a global warming potential below 10."
+  },
+  "4.3": {
+   "title": "Free cooling",
+   "text": "Full free cooling shall be available at ambient temperatures of 14 °C and below."
+  },
+  "4.4": {
+   "title": "Fast restart",
+   "text": "After a power interruption, each chiller shall return to full capacity within 120 seconds."
+  },
+  "4.5": {
+   "title": "Sound power",
+   "text": "Sound power shall not exceed 92 dB(A) per chiller at full load."
+  },
+  "4.6": {
+   "title": "Coil protection",
+   "text": "Condenser coils shall have an epoxy coating suitable for a coastal atmosphere, class C5."
+  },
+  "4.8": {
+   "title": "Dual supply",
+   "text": "Each chiller shall accept two independent electrical supplies through an automatic transfer switch."
+  },
+  "4.9": {
+   "title": "Controls",
+   "text": "Plant controls shall connect to the building management system using BACnet/IP."
+  },
+  "5.1": {
+   "title": "Performance test",
+   "text": "A certified performance test of two chillers at design conditions shall be included."
+  },
+  "5.2": {
+   "title": "Commissioning",
+   "text": "Start-up and commissioning of all ten chillers by the manufacturer shall be included."
+  },
+  "7.1": {
+   "title": "Bid validity",
+   "text": "The tender shall remain open for acceptance for at least 90 days from the closing date."
+  },
+  "7.2": {
+   "title": "Delivery",
+   "text": "The chillers shall be delivered to site, DAP, within 28 weeks of the purchase order."
+  },
+  "7.3": {
+   "title": "Warranty",
+   "text": "The warranty period shall be at least 24 months, starting on the date of taking-over."
+  },
+  "7.4": {
+   "title": "Performance security",
+   "text": "The Supplier shall provide an on-demand performance bond for 10% of the contract price, valid until taking-over."
+  },
+  "7.5": {
+   "title": "Delay damages",
+   "text": "Delay damages shall accrue at 0.5% of the contract price per week of delay, up to 10% in total."
+  },
+  "7.6": {
+   "title": "Price basis",
+   "text": "Prices shall be fixed and firm for the duration of the contract and not subject to any index or escalation."
+  },
+  "7.7": {
+   "title": "Advance payment",
+   "text": "The Supplier shall state the advance payment it requires, which shall not exceed 20% of the contract price and shall be covered by a bank guarantee."
+  },
+  "7.8": {
+   "title": "Training",
+   "text": "On-site training for 5 of the Purchaser's operators shall be included in the price."
+  },
+  "7.9": {
+   "title": "Spare parts",
+   "text": "Spare parts for two years of operation, as recommended by the manufacturer, shall be included in the price."
+  },
+  "4.10": {
+   "title": "Leak detection",
+   "text": "Refrigerant leak detection with an alarm to the building management system shall be provided for each chiller."
+  },
+  "5.3": {
+   "title": "Efficiency guarantee",
+   "text": "The Supplier shall guarantee a seasonal efficiency (SEPR) of at least 7.5, with a price reduction if it is not met."
+  }
+ },
+ "quotes": [
+  {
+   "supplier": "Brennan Thermal Systems",
+   "style": 0,
+   "total_price": 5741000,
+   "clauses": {
+    "4.1": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "1,500 kW per chiller, 23 °C leaving water, 45 °C ambient",
+     "annex": "data sheet",
+     "annex_fact": "1,420 kW per chiller, 23 °C leaving water, 45 °C ambient"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "refrigerant R-1234ze with a global warming potential below 10"
+    },
+    "4.3": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "full free cooling at 10 °C ambient and below"
+    },
+    "4.4": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "return to full capacity within 180 seconds of power restoration"
+    },
+    "4.5": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "sound power 96 dB(A) per chiller at full load"
+    },
+    "4.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "epoxy-coated condenser coils, corrosion class C5"
+    },
+    "4.8": {
+     "state": "option",
+     "gap": true,
+     "option_price": 93100,
+     "fact": "the automatic transfer switches: offered as an option at EUR 93,100, not in the total price"
+    },
+    "4.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "plant controls with BACnet/IP"
+    },
+    "5.1": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "certified performance testing: not included, to be provided by others"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "start-up and commissioning of ten chillers by the manufacturer"
+    },
+    "7.1": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 28 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "warranty of 24 months starting at taking-over",
+     "annex": "terms",
+     "annex_fact": "warranty claims are limited to defects notified within 12 months of dispatch from the works"
+    },
+    "7.4": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "advance payment of 20% against a bank guarantee",
+     "annex": "terms",
+     "annex_fact": "40% of the price is payable with the order, without security"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 5 operators is included in the price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "5.3": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "expected SEPR of 7.5, without guarantee"
+    }
+   },
+   "withdrawn": {
+    "4.7": "one integrated variable-speed pump"
+   }
+  },
+  {
+   "supplier": "Aurelia Clima S.p.A.",
+   "style": 1,
+   "total_price": 6288000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "1,400 kW per chiller, 20 °C leaving water, 40 °C ambient"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "refrigerant R-1234ze with a global warming potential below 10"
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "full free cooling at 14 °C ambient and below"
+    },
+    "4.4": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "return to full capacity within 180 seconds of power restoration"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "sound power 90 dB(A) per chiller at full load"
+    },
+    "4.6": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "epoxy-coated condenser coils, corrosion class C5",
+     "annex": "data sheet",
+     "annex_fact": "epoxy-coated condenser coils, corrosion class C3"
+    },
+    "4.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "two independent supplies with automatic transfer switch"
+    },
+    "4.9": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "5.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "certified performance test of two chillers at design conditions"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "start-up and commissioning of ten chillers by the manufacturer"
+    },
+    "7.1": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "offer valid for 90 days from the closing date",
+     "annex": "terms",
+     "annex_fact": "the seller may withdraw or change an offer at any time, and offers lapse after 30 days"
+    },
+    "7.2": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "delivery DAP site 36 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 24 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "advance payment of 20% against a bank guarantee",
+     "annex": "terms",
+     "annex_fact": "40% of the price is payable with the order, without security"
+    },
+    "7.8": {
+     "state": "option",
+     "gap": true,
+     "option_price": 135100,
+     "fact": "on-site training for 5 operators: offered as an option at EUR 135,100, not in the total price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "refrigerant leak detection: not included, to be provided by others"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "guaranteed SEPR of 7.5 with price reduction"
+    }
+   },
+   "withdrawn": {
+    "4.7": "one integrated variable-speed pump"
+   }
+  },
+  {
+   "supplier": "Polat Soğutma Sanayi A.Ş.",
+   "style": 2,
+   "total_price": 6496000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "1,400 kW per chiller, 20 °C leaving water, 40 °C ambient"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "refrigerant R-1234ze with a global warming potential below 10"
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "full free cooling at 14 °C ambient and below"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "return to full capacity within 90 seconds of power restoration"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "sound power 90 dB(A) per chiller at full load"
+    },
+    "4.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "epoxy-coated condenser coils, corrosion class C5"
+    },
+    "4.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "two independent supplies with automatic transfer switch"
+    },
+    "4.9": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "plant controls with BACnet/IP",
+     "annex": "data sheet",
+     "annex_fact": "plant controls with LonWorks"
+    },
+    "5.1": {
+     "state": "option",
+     "gap": true,
+     "option_price": 122600,
+     "fact": "certified performance testing: offered as an option at EUR 122,600, not in the total price"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "start-up and commissioning of ten chillers by the manufacturer"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 90 days from the closing date"
+    },
+    "7.2": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "delivery DAP site 182 days after purchase order",
+     "annex": "terms",
+     "annex_fact": "delivery is EXW the seller's works, and delivery dates are estimates that do not bind the seller"
+    },
+    "7.3": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "warranty of 24 months starting at shipment from the factory"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "advance payment of 20% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 5 operators is included in the price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "leak detection on each chiller with alarm to the building management system"
+    },
+    "5.3": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    }
+   },
+   "withdrawn": {
+    "4.7": "one integrated variable-speed pump"
+   }
+  }
+ ]
+}

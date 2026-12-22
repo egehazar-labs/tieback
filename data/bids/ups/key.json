@@ -1,0 +1,458 @@
+{
+ "package": "ups",
+ "split": "test",
+ "name": "Uninterruptible power supplies",
+ "project": "Kestrel Data Campus, Phase 1",
+ "register": {
+  "4.1": {
+   "title": "Unit rating",
+   "text": "Each UPS shall deliver at least 1,000 kW at unity power factor and 35 °C."
+  },
+  "4.2": {
+   "title": "Efficiency",
+   "text": "Double-conversion efficiency shall be at least 97% at 50% load."
+  },
+  "4.3": {
+   "title": "Autonomy",
+   "text": "Batteries shall provide at least 7 minutes at full load at end of life."
+  },
+  "4.4": {
+   "title": "Battery chemistry",
+   "text": "Batteries shall be lithium iron phosphate and tested to UL 9540A."
+  },
+  "4.5": {
+   "title": "Input distortion",
+   "text": "Input current total harmonic distortion shall not exceed 3% at full load."
+  },
+  "4.6": {
+   "title": "Static bypass",
+   "text": "Each system shall have a centralised static bypass rated for 100% continuous load."
+  },
+  "4.7": {
+   "title": "Hot-swap modules",
+   "text": "Power modules shall be replaceable without transferring the load to bypass."
+  },
+  "4.9": {
+   "title": "Short-circuit withstand",
+   "text": "The UPS input shall withstand a prospective fault current of 100 kA."
+  },
+  "5.1": {
+   "title": "Witnessed test",
+   "text": "A witnessed factory test of the first two units, with travel for two of the Purchaser's engineers, shall be included."
+  },
+  "5.2": {
+   "title": "Response time",
+   "text": "During the warranty period, a service engineer shall be on site within 4 hours of a call."
+  },
+  "7.1": {
+   "title": "Bid validity",
+   "text": "The tender shall remain open for acceptance for at least 120 days from the closing date."
+  },
+  "7.2": {
+   "title": "Delivery",
+   "text": "The UPS systems shall be delivered to site, DAP, within 24 weeks of the purchase order."
+  },
+  "7.3": {
+   "title": "Warranty",
+   "text": "The warranty period shall be at least 24 months, starting on the date of taking-over."
+  },
+  "7.4": {
+   "title": "Performance security",
+   "text": "The Supplier shall provide an on-demand performance bond for 10% of the contract price, valid until taking-over."
+  },
+  "7.5": {
+   "title": "Delay damages",
+   "text": "Delay damages shall accrue at 1.0% of the contract price per week of delay, up to 15% in total."
+  },
+  "7.6": {
+   "title": "Price basis",
+   "text": "Prices shall be fixed and firm for the duration of the contract and not subject to any index or escalation."
+  },
+  "7.7": {
+   "title": "Advance payment",
+   "text": "The Supplier shall state the advance payment it requires, which shall not exceed 15% of the contract price and shall be covered by a bank guarantee."
+  },
+  "7.8": {
+   "title": "Training",
+   "text": "On-site training for 10 of the Purchaser's operators shall be included in the price."
+  },
+  "7.9": {
+   "title": "Spare parts",
+   "text": "Spare parts for two years of operation, as recommended by the manufacturer, shall be included in the price."
+  },
+  "4.10": {
+   "title": "Battery cabinet fire detection",
+   "text": "Each battery cabinet shall have off-gas detection wired to the building fire alarm."
+  },
+  "5.3": {
+   "title": "Recycling",
+   "text": "The Supplier shall take back the batteries at end of life at no cost to the Purchaser."
+  }
+ },
+ "quotes": [
+  {
+   "supplier": "Lindqvist Critical Power AB",
+   "style": 0,
+   "total_price": 5156000,
+   "clauses": {
+    "4.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "1,000 kW per UPS at unity power factor and 35 °C"
+    },
+    "4.2": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "96.5% double-conversion efficiency at 50% load"
+    },
+    "4.3": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.4": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "lithium iron phosphate batteries tested to UL 9540A",
+     "annex": "data sheet",
+     "annex_fact": "lithium nickel manganese cobalt batteries tested to UL 9540A"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "input current distortion 2.5% at full load"
+    },
+    "4.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "centralised static bypass, 100% continuous"
+    },
+    "4.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "power modules replaceable without transfer to bypass"
+    },
+    "4.9": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "input withstand 65 kA prospective fault current"
+    },
+    "5.1": {
+     "state": "option",
+     "gap": true,
+     "option_price": 48600,
+     "fact": "the witnessed factory test and engineers' travel: offered as an option at EUR 48,600, not in the total price"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "service engineer on site within 4 hours during warranty"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 120 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 24 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 24 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "delay damages of 1.0% per week up to 15% are accepted",
+     "annex": "terms",
+     "annex_fact": "the seller accepts no damages for late delivery, whatever the cause"
+    },
+    "7.6": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "prices fixed and firm for the duration of the contract",
+     "annex": "terms",
+     "annex_fact": "prices are adjusted for changes in raw material costs and exchange rates between order and dispatch"
+    },
+    "7.7": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "advance payment of 35% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 10 operators is included in the price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "off-gas detection in the battery cabinets: not included, to be provided by others"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "battery take-back at end of life at no cost"
+    }
+   },
+   "withdrawn": {
+    "4.8": "monitoring over SNMP v2c and Modbus TCP"
+   }
+  },
+  {
+   "supplier": "Ashdown Power Conversion",
+   "style": 1,
+   "total_price": 5455000,
+   "clauses": {
+    "4.1": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.2": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "96.5% double-conversion efficiency at 50% load"
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "7 minutes at full load at battery end of life"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "lithium iron phosphate batteries tested to UL 9540A"
+    },
+    "4.5": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "input current distortion 2.5% at full load",
+     "annex": "data sheet",
+     "annex_fact": "input current distortion 5% at full load"
+    },
+    "4.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "centralised static bypass, 100% continuous"
+    },
+    "4.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "power modules replaceable without transfer to bypass"
+    },
+    "4.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "input withstand 100 kA prospective fault current"
+    },
+    "5.1": {
+     "state": "option",
+     "gap": true,
+     "option_price": 68600,
+     "fact": "the witnessed factory test and engineers' travel: offered as an option at EUR 68,600, not in the total price"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "service engineer on site within 2 hours during warranty"
+    },
+    "7.1": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "offer valid for 60 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 154 days after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 24 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over",
+     "annex": "terms",
+     "annex_fact": "the seller does not issue on-demand bonds; a letter from the parent company is available instead"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 1.0% per week up to 15% are accepted"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "advance payment of 15% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 10 operators is included in the price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "off-gas detection in each battery cabinet, wired to the fire alarm"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "battery take-back at end of life at no cost"
+    }
+   },
+   "withdrawn": {
+    "4.8": "monitoring over SNMP v2c and Modbus TCP"
+   }
+  },
+  {
+   "supplier": "Korvan Güç Sistemleri A.Ş.",
+   "style": 2,
+   "total_price": 4745000,
+   "clauses": {
+    "4.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "1.0 MW per UPS at unity power factor and 95 °F"
+    },
+    "4.2": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "97.4% double-conversion efficiency at 50% load",
+     "annex": "data sheet",
+     "annex_fact": "96.5% double-conversion efficiency at 50% load"
+    },
+    "4.3": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "5 minutes at full load at battery end of life"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "lithium iron phosphate batteries tested to UL 9540A"
+    },
+    "4.5": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "input current distortion 5% at full load"
+    },
+    "4.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "centralised static bypass, 100% continuous"
+    },
+    "4.7": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.9": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "input withstand 65 kA prospective fault current"
+    },
+    "5.1": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "the witnessed factory test and engineers' travel: not included, to be provided by others"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "service engineer on site within 2 hours during warranty"
+    },
+    "7.1": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "offer valid for 120 days from the closing date",
+     "annex": "terms",
+     "annex_fact": "the seller may withdraw or change an offer at any time, and offers lapse after 30 days"
+    },
+    "7.2": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "delivery DAP site 154 days after purchase order",
+     "annex": "terms",
+     "annex_fact": "delivery is EXW the seller's works, and delivery dates are estimates that do not bind the seller"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 24 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "delay damages of 1.0% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "advance payment of 35% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 10 operators is included in the price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "option",
+     "gap": true,
+     "option_price": 70200,
+     "fact": "off-gas detection in the battery cabinets: offered as an option at EUR 70,200, not in the total price"
+    },
+    "5.3": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    }
+   },
+   "withdrawn": {
+    "4.8": "monitoring over SNMP v2c and Modbus TCP"
+   }
+  }
+ ]
+}

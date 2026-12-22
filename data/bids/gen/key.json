@@ -1,0 +1,458 @@
+{
+ "package": "gen",
+ "split": "dev",
+ "name": "Standby diesel generator sets",
+ "project": "Kestrel Data Campus, Phase 1",
+ "register": {
+  "4.1": {
+   "title": "Prime rating",
+   "text": "Each generator set shall have a prime rating of at least 2,250 kVA at an ambient temperature of 45 °C."
+  },
+  "4.2": {
+   "title": "Start and load acceptance",
+   "text": "Each set shall start and accept rated load within 15 seconds of a mains failure signal."
+  },
+  "4.3": {
+   "title": "Noise",
+   "text": "The sound pressure level shall not exceed 70 dB(A) at 7 m from the enclosure at full load."
+  },
+  "4.4": {
+   "title": "Day tank",
+   "text": "Each container shall house a double-walled day tank sized for at least 12 hours at full load."
+  },
+  "4.5": {
+   "title": "Emissions",
+   "text": "Engines shall meet EU Stage II exhaust emission limits as a minimum."
+  },
+  "4.6": {
+   "title": "Paralleling controls",
+   "text": "Synchronising and load-sharing controls for all six sets shall be supplied with redundant master controllers."
+  },
+  "4.8": {
+   "title": "Radiator",
+   "text": "Cooling shall be by a set-mounted radiator rated for full load without derating."
+  },
+  "5.1": {
+   "title": "Factory acceptance test",
+   "text": "A factory acceptance test of each set at full load for 4 hours shall be included and may be witnessed by the Purchaser."
+  },
+  "5.2": {
+   "title": "Site load bank test",
+   "text": "A site load bank test of the complete plant shall be included, with the load banks provided by the Supplier."
+  },
+  "5.3": {
+   "title": "Documents",
+   "text": "Operating manuals shall be delivered in English and Turkish."
+  },
+  "7.1": {
+   "title": "Bid validity",
+   "text": "The tender shall remain open for acceptance for at least 120 days from the closing date."
+  },
+  "7.2": {
+   "title": "Delivery",
+   "text": "The generator sets shall be delivered to site, DAP, within 26 weeks of the purchase order."
+  },
+  "7.3": {
+   "title": "Warranty",
+   "text": "The warranty period shall be at least 24 months, starting on the date of taking-over."
+  },
+  "7.4": {
+   "title": "Performance security",
+   "text": "The Supplier shall provide an on-demand performance bond for 10% of the contract price, valid until taking-over."
+  },
+  "7.5": {
+   "title": "Delay damages",
+   "text": "Delay damages shall accrue at 0.5% of the contract price per week of delay, up to 10% in total."
+  },
+  "7.6": {
+   "title": "Price basis",
+   "text": "Prices shall be fixed and firm for the duration of the contract and not subject to any index or escalation."
+  },
+  "7.7": {
+   "title": "Advance payment",
+   "text": "The Supplier shall state the advance payment it requires, which shall not exceed 10% of the contract price and shall be covered by a bank guarantee."
+  },
+  "7.8": {
+   "title": "Training",
+   "text": "On-site training for 6 of the Purchaser's operators shall be included in the price."
+  },
+  "7.9": {
+   "title": "Spare parts",
+   "text": "Spare parts for two years of operation, as recommended by the manufacturer, shall be included in the price."
+  },
+  "4.9": {
+   "title": "Fuel polishing",
+   "text": "A fuel polishing system shall be provided, with a flow of at least 40 litres per minute."
+  },
+  "5.4": {
+   "title": "Cyber security",
+   "text": "Controllers with a network interface shall be certified to IEC 62443-4-2, security level 2."
+  }
+ },
+ "quotes": [
+  {
+   "supplier": "Halden Power Systems GmbH",
+   "style": 0,
+   "total_price": 7338000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "2,000 kVA prime power per set at 40 °C ambient"
+    },
+    "4.2": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "sound pressure 70 dB(A) at 7 m, full load"
+    },
+    "4.4": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "double-walled day tank for 8 hours at full load"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "engines certified to EU Stage II"
+    },
+    "4.6": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "synchronising and load-sharing controls for six sets with redundant master controllers",
+     "annex": "data sheet",
+     "annex_fact": "synchronising and load-sharing controls for six sets with a single master controller"
+    },
+    "4.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "set-mounted radiator, full load without derating at the specified ambient"
+    },
+    "5.1": {
+     "state": "option",
+     "gap": true,
+     "option_price": 65700,
+     "fact": "witnessed factory acceptance testing: offered as an option at EUR 65,700, not in the total price"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "site load bank test of the complete plant with load banks provided by us"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "operating manuals in English and Turkish"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 120 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 26 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 24 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over",
+     "annex": "terms",
+     "annex_fact": "the seller does not issue on-demand bonds; a letter from the parent company is available instead"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "prices fixed and firm for the duration of the contract",
+     "annex": "terms",
+     "annex_fact": "prices are adjusted for changes in raw material costs and exchange rates between order and dispatch"
+    },
+    "7.7": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "advance payment of 30% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "on-site training for 6 operators: not included, to be provided by others"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "fuel polishing system at 40 litres per minute"
+    },
+    "5.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "network controllers certified to IEC 62443-4-2, security level 2"
+    }
+   },
+   "withdrawn": {
+    "4.7": "lead-acid starting batteries with dual redundant chargers"
+   }
+  },
+  {
+   "supplier": "Marlowe Generation Ltd",
+   "style": 1,
+   "total_price": 7726000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "2,000 kVA prime power per set at 40 °C ambient"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "start to rated load in 15 seconds from mains failure signal"
+    },
+    "4.3": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "sound pressure 68 dB(A) at 7 m, full load",
+     "annex": "data sheet",
+     "annex_fact": "sound pressure 75 dB(A) at 7 m, full load"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "double-walled day tank for 12 hours at full load"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "engines certified to EU Stage V"
+    },
+    "4.6": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "synchronising and load-sharing controls for six sets with a single master controller"
+    },
+    "4.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "set-mounted radiator, full load without derating at the specified ambient"
+    },
+    "5.1": {
+     "state": "option",
+     "gap": true,
+     "option_price": 147900,
+     "fact": "witnessed factory acceptance testing: offered as an option at EUR 147,900, not in the total price"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "site load bank test of the complete plant with load banks provided by us"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "operating manuals in English and Turkish"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 120 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 168 days after purchase order"
+    },
+    "7.3": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "warranty of 36 months starting at taking-over",
+     "annex": "terms",
+     "annex_fact": "warranty claims are limited to defects notified within 12 months of dispatch from the works"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 6 operators is included in the price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "fuel polishing system at 40 litres per minute"
+    },
+    "5.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "network controllers certified to IEC 62443-4-2, security level 2"
+    }
+   },
+   "withdrawn": {
+    "4.7": "lead-acid starting batteries with dual redundant chargers"
+   }
+  },
+  {
+   "supplier": "Tessara Enerji A.Ş.",
+   "style": 2,
+   "total_price": 6747000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "2,000 kVA prime power per set at 40 °C ambient"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "start to rated load in 15 seconds from mains failure signal"
+    },
+    "4.3": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "sound pressure 75 dB(A) at 7 m, full load"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "double-walled day tank for 12 hours at full load"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "engines certified to EU Stage V"
+    },
+    "4.6": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "set-mounted radiator, full load without derating at the specified ambient"
+    },
+    "5.1": {
+     "state": "option",
+     "gap": true,
+     "option_price": 62800,
+     "fact": "witnessed factory acceptance testing: offered as an option at EUR 62,800, not in the total price"
+    },
+    "5.2": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "operating manuals in English and Turkish"
+    },
+    "7.1": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.2": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "delivery DAP site 30 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 36 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted",
+     "annex": "terms",
+     "annex_fact": "the seller accepts no damages for late delivery, whatever the cause"
+    },
+    "7.6": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "prices fixed and firm for the duration of the contract",
+     "annex": "terms",
+     "annex_fact": "prices are adjusted for changes in raw material costs and exchange rates between order and dispatch"
+    },
+    "7.7": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "advance payment of 30% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 6 operators is included in the price"
+    },
+    "7.9": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "spare parts for two years of operation: not included, to be provided by others"
+    },
+    "4.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "fuel polishing system at 40 litres per minute"
+    },
+    "5.4": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "network controllers certified to IEC 62443-4-2, security level 2",
+     "annex": "data sheet",
+     "annex_fact": "network controllers certified to IEC 62443-4-2, security level 1"
+    }
+   },
+   "withdrawn": {
+    "4.7": "lead-acid starting batteries with dual redundant chargers"
+   }
+  }
+ ]
+}

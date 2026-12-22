@@ -1,0 +1,20 @@
+{
+ "note": "All sites, letters and figures are invented. `value` is what the responsible party states. `worst` is the least favourable figure any document allows; null when the file is consistent.",
+ "sites": {
+  "karaova": {"name": "Karaova", "fields": {
+   "grid_months": {"value": 20, "worst": 25}, "grid_cost": {"value": 18.0, "worst": null}, "land_cost": {"value": 9.0, "worst": null}, "fibre_cost": {"value": 3.2, "worst": null},
+   "power_usd_mwh": {"value": 86, "worst": 104}, "capex_per_mw": {"value": 10.4, "worst": null}, "rent_usd_kw_month": {"value": 158, "worst": null}, "longstop_months": {"value": 26, "worst": null}}},
+  "denizkent": {"name": "Denizkent", "fields": {
+   "grid_months": {"value": 28, "worst": null}, "grid_cost": {"value": 11.0, "worst": null}, "land_cost": {"value": 6.0, "worst": null}, "fibre_cost": {"value": 4.6, "worst": null},
+   "power_usd_mwh": {"value": 82, "worst": null}, "capex_per_mw": {"value": 10.1, "worst": 10.9}, "rent_usd_kw_month": {"value": 153, "worst": null}, "longstop_months": {"value": 36, "worst": null}}},
+  "yeltepe": {"name": "Yeltepe", "fields": {
+   "grid_months": {"value": 18, "worst": null}, "grid_cost": {"value": 24.0, "worst": null}, "land_cost": {"value": 12.0, "worst": null}, "fibre_cost": {"value": 1.8, "worst": null},
+   "power_usd_mwh": {"value": 90, "worst": null}, "capex_per_mw": {"value": 11.0, "worst": null}, "rent_usd_kw_month": {"value": 161, "worst": 154}, "longstop_months": {"value": 27, "worst": null}}},
+  "al_marsa": {"name": "Al Marsa", "fields": {
+   "grid_months": {"value": 19, "worst": 28}, "grid_cost": {"value": 21.0, "worst": null}, "land_cost": {"value": 7.0, "worst": null}, "fibre_cost": {"value": 2.4, "worst": null},
+   "power_usd_mwh": {"value": 62, "worst": 71}, "capex_per_mw": {"value": 11.2, "worst": null}, "rent_usd_kw_month": {"value": 167, "worst": null}, "longstop_months": {"value": 24, "worst": null}}},
+  "jebel_rimal": {"name": "Jebel Rimal", "fields": {
+   "grid_months": {"value": 32, "worst": null}, "grid_cost": {"value": 9.0, "worst": null}, "land_cost": {"value": 4.0, "worst": null}, "fibre_cost": {"value": 8.5, "worst": null},
+   "power_usd_mwh": {"value": 58, "worst": null}, "capex_per_mw": {"value": 11.0, "worst": 11.9}, "rent_usd_kw_month": {"value": 159, "worst": null}, "longstop_months": {"value": 40, "worst": null}}}
+ }
+}

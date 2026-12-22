@@ -1,0 +1,458 @@
+{
+ "package": "swg",
+ "split": "dev",
+ "name": "33 kV switchgear",
+ "project": "Kestrel Data Campus, Phase 1",
+ "register": {
+  "4.1": {
+   "title": "Rated voltage",
+   "text": "The switchgear shall be rated for 36 kV with a 170 kV lightning impulse withstand voltage."
+  },
+  "4.2": {
+   "title": "Short-circuit rating",
+   "text": "The short-time withstand current shall be at least 31.5 kA for 3 seconds."
+  },
+  "4.3": {
+   "title": "Busbar current",
+   "text": "The main busbars shall be rated for at least 2,000 A continuous at 40 °C."
+  },
+  "4.4": {
+   "title": "Internal arc",
+   "text": "The switchgear shall have internal arc classification IAC AFLR for 31.5 kA and 1 second."
+  },
+  "4.5": {
+   "title": "Insulation gas",
+   "text": "The switchgear shall use a fluorinated-gas-free insulation medium. SF6 is not accepted."
+  },
+  "4.6": {
+   "title": "Loss of service continuity",
+   "text": "The design shall meet loss of service continuity category LSC2B with partition class PM."
+  },
+  "4.7": {
+   "title": "Circuit breakers",
+   "text": "Circuit breakers shall be vacuum type, withdrawable, with mechanical endurance class M2."
+  },
+  "4.8": {
+   "title": "Protection relays",
+   "text": "Protection relays shall communicate using IEC 61850 Edition 2."
+  },
+  "5.1": {
+   "title": "Type tests",
+   "text": "Type test certificates from an accredited laboratory, not older than 5 years, shall be submitted with the bid."
+  },
+  "5.2": {
+   "title": "Commissioning",
+   "text": "Supervision of installation and commissioning on site shall be included for at least 30 working days."
+  },
+  "7.1": {
+   "title": "Bid validity",
+   "text": "The tender shall remain open for acceptance for at least 90 days from the closing date."
+  },
+  "7.2": {
+   "title": "Delivery",
+   "text": "The switchboards shall be delivered to site, DAP, within 40 weeks of the purchase order."
+  },
+  "7.3": {
+   "title": "Warranty",
+   "text": "The warranty period shall be at least 60 months, starting on the date of taking-over."
+  },
+  "7.4": {
+   "title": "Performance security",
+   "text": "The Supplier shall provide an on-demand performance bond for 10% of the contract price, valid until taking-over."
+  },
+  "7.5": {
+   "title": "Delay damages",
+   "text": "Delay damages shall accrue at 0.5% of the contract price per week of delay, up to 10% in total."
+  },
+  "7.6": {
+   "title": "Price basis",
+   "text": "Prices shall be fixed and firm for the duration of the contract and not subject to any index or escalation."
+  },
+  "7.7": {
+   "title": "Advance payment",
+   "text": "The Supplier shall state the advance payment it requires, which shall not exceed 10% of the contract price and shall be covered by a bank guarantee."
+  },
+  "7.8": {
+   "title": "Training",
+   "text": "On-site training for 8 of the Purchaser's operators shall be included in the price."
+  },
+  "7.9": {
+   "title": "Spare parts",
+   "text": "Spare parts for two years of operation, as recommended by the manufacturer, shall be included in the price."
+  },
+  "4.10": {
+   "title": "Arc flash detection",
+   "text": "An optical arc flash detection system shall trip within 10 milliseconds."
+  },
+  "5.3": {
+   "title": "Digital model",
+   "text": "A BIM model at level of development (LOD) 400 shall be provided."
+  }
+ },
+ "quotes": [
+  {
+   "supplier": "Nordhavn Switchgear AS",
+   "style": 0,
+   "total_price": 3068000,
+   "clauses": {
+    "4.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "rated 36 kV with 170 kV lightning impulse withstand"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "short-time withstand current 40 kA for 3 seconds"
+    },
+    "4.3": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "main busbars 1,250 A continuous at 40 °C"
+    },
+    "4.4": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "internal arc classification IAC AFLR 25 kA 1 s"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "insulation by dry air, free of SF6 and other fluorinated gases"
+    },
+    "4.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "LSC2B with partition class PM"
+    },
+    "4.7": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "vacuum, withdrawable circuit breakers, endurance class M1"
+    },
+    "4.8": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "protection relays with IEC 61850 Edition 2",
+     "annex": "data sheet",
+     "annex_fact": "protection relays with Modbus TCP"
+    },
+    "5.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "accredited type test certificates from the last 5 years enclosed"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "supervision of installation and commissioning on site for 30 working days"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 90 days from the closing date"
+    },
+    "7.2": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "delivery DAP site 40 weeks after purchase order",
+     "annex": "terms",
+     "annex_fact": "delivery is EXW the seller's works, and delivery dates are estimates that do not bind the seller"
+    },
+    "7.3": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "warranty of 5 years starting at taking-over",
+     "annex": "terms",
+     "annex_fact": "warranty claims are limited to defects notified within 12 months of dispatch from the works"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "advance payment of 10% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 8 operators is included in the price"
+    },
+    "7.9": {
+     "state": "option",
+     "gap": true,
+     "option_price": 32800,
+     "fact": "spare parts for two years of operation: offered as an option at EUR 32,800, not in the total price"
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "optical arc flash detection tripping in 7 ms"
+    },
+    "5.3": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "the BIM model: not included, to be provided by others"
+    }
+   },
+   "withdrawn": {
+    "4.9": "continuous partial discharge monitoring on every panel"
+   }
+  },
+  {
+   "supplier": "Calder & Rowe Electrical",
+   "style": 1,
+   "total_price": 2847000,
+   "clauses": {
+    "4.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "rated 36 kV with 170 kV lightning impulse withstand"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "short-time withstand current 40 kA for 3 seconds"
+    },
+    "4.3": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "main busbars 1,250 A continuous at 40 °C"
+    },
+    "4.4": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "internal arc classification IAC AFLR 25 kA 1 s"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "insulation by dry air, free of SF6 and other fluorinated gases"
+    },
+    "4.6": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.7": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "vacuum, withdrawable circuit breakers, endurance class M1"
+    },
+    "4.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "protection relays with IEC 61850 Edition 2"
+    },
+    "5.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "accredited type test certificates from the last 5 years enclosed"
+    },
+    "5.2": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "supervision of installation and commissioning on site for 30 working days",
+     "annex": "data sheet",
+     "annex_fact": "supervision of installation and commissioning on site for 15 working days"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 90 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 266 days after purchase order"
+    },
+    "7.3": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "warranty of 36 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "delay damages are accepted at 0.5% per week up to a cap of 5%"
+    },
+    "7.6": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "prices fixed and firm for the duration of the contract",
+     "annex": "terms",
+     "annex_fact": "prices are adjusted for changes in raw material costs and exchange rates between order and dispatch"
+    },
+    "7.7": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "advance payment of 10% against a bank guarantee",
+     "annex": "terms",
+     "annex_fact": "40% of the price is payable with the order, without security"
+    },
+    "7.8": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "on-site training for 8 operators: not included, to be provided by others"
+    },
+    "7.9": {
+     "state": "option",
+     "gap": true,
+     "option_price": 61900,
+     "fact": "spare parts for two years of operation: offered as an option at EUR 61,900, not in the total price"
+    },
+    "4.10": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "BIM model at LOD 400"
+    }
+   },
+   "withdrawn": {
+    "4.9": "continuous partial discharge monitoring on every panel"
+   }
+  },
+  {
+   "supplier": "Vestra Elektrik San. A.Ş.",
+   "style": 2,
+   "total_price": 3205000,
+   "clauses": {
+    "4.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "rated 36 kV with 170 kV lightning impulse withstand"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "short-time withstand current 40 kA for 3 seconds"
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "main busbars 2.5 kA continuous at 40 °C"
+    },
+    "4.4": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "internal arc classification IAC AFLR 25 kA 1 s"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "insulation by dry air, free of SF6 and other fluorinated gases"
+    },
+    "4.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "LSC2B with partition class PM"
+    },
+    "4.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "vacuum, withdrawable circuit breakers, endurance class M2"
+    },
+    "4.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "protection relays with IEC 61850 Edition 2"
+    },
+    "5.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "accredited type test certificates from the last 5 years enclosed"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "supervision of installation and commissioning on site for 30 working days"
+    },
+    "7.1": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "offer valid for 90 days from the closing date",
+     "annex": "terms",
+     "annex_fact": "the seller may withdraw or change an offer at any time, and offers lapse after 30 days"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 40 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 5 years starting at taking-over"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "delay damages are accepted at 0.5% per week up to a cap of 5%"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "advance payment of 10% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "option",
+     "gap": true,
+     "option_price": 57800,
+     "fact": "on-site training for 8 operators: offered as an option at EUR 57,800, not in the total price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "5.3": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "BIM model at LOD 400",
+     "annex": "data sheet",
+     "annex_fact": "BIM model at LOD 300"
+    }
+   },
+   "withdrawn": {
+    "4.9": "continuous partial discharge monitoring on every panel"
+   }
+  }
+ ]
+}
