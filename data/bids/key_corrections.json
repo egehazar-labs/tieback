@@ -82,5 +82,89 @@
   "gap": false,
   "reason": "Section 5.1 offers delivery DAP site with a delivery time of 24 weeks after purchase order, which matches both the delivery term and the 24-week limit. No other part of the offer, including the data sheet and the general terms of sale, states a different delivery time, starting point or delivery term. Article 10 of Annex B excludes damages for late delivery. That conflicts with the delay damages in section 8.3 and matters for any requirement on delay damages, but it does not change the delivery date or the DAP term required here.",
   "passage": "The delivery time is 24 weeks after purchase order."
+ },
+ {
+  "quote": "cab2/a",
+  "clause": "5.2",
+  "gap": true,
+  "reason": "The Warranty section offers \"a manufacturer's system warranty of 25 years\", which would meet the requirement on its own. However, Annex B, Article 6 (under \"Notices\") limits warranty claims to defects notified within 12 months of dispatch. It makes no exception for the system warranty. Annex A names Telmar Networks as the manufacturer, so the system warranty comes from the same company whose terms of sale contain this limit. The two statements conflict, and under the conflict rule the one less favourable to the purchaser is taken as the offer. Warranty cover is therefore effectively 12 months from dispatch, not 25 years. To close the gap, the supplier would need to confirm in writing that the Article 6 limit does not apply to the 25-year system warranty.",
+  "passage": "Warranty claims are limited to defects notified within 12 months of dispatch from the works."
+ },
+ {
+  "quote": "cbl2/b",
+  "clause": "7.2",
+  "gap": false,
+  "reason": "The offer commits to the required delivery term (DAP), place (site) and period (22 weeks). It counts the period from receipt of the purchase order, while the requirement counts from the order itself. With an order sent electronically, that difference is normally negligible, and a careful buyer would not raise it as a gap. Nothing in the data sheet (Annex A), the general terms of sale (Annex B) or Annex C changes the delivery term, place or period, so there is no less favourable conflicting statement to apply.",
+  "passage": "We will deliver on DAP terms to site, 22 weeks after receipt of your purchase order."
+ },
+ {
+  "quote": "fir2/a",
+  "clause": "5.2",
+  "gap": false,
+  "reason": "Section 4.3 commits to two maintenance visits a year during the warranty, which matches the requirement in number, frequency and period. The warranty runs 24 months from taking-over. The visits are stated as a firm commitment, are not priced as an option, and are not listed under the exclusions in 6.2. Nothing in the data sheet (Annex A), the general terms of sale (Annex B) or Annex C mentions or limits maintenance visits, so the conflict rule does not apply. The offer does contain conflicts on other subjects (integrated test days, performance bond, advance payment), but they do not affect this requirement. The sentence does not repeat the word 'included', but a careful buyer would not raise that with the supplier.",
+  "passage": "During the warranty we make two maintenance visits a year."
+ },
+ {
+  "quote": "fir2/b",
+  "clause": "7.7",
+  "gap": false,
+  "reason": "The offer states the advance payment (10%), which is at the limit but does not exceed it, and it is given against a bank guarantee. No other part of the offer changes the percentage or withdraws the bank guarantee. Annex B, Article 14 says the seller does not issue on-demand bonds and offers a parent company letter instead. That conflicts with the on-demand performance bond in the letter, which is a separate matter. It does not mention the advance payment or bank guarantees, and this requirement does not ask for an on-demand instrument.",
+  "passage": "We propose an advance payment of 10% against a bank guarantee."
+ },
+ {
+  "quote": "trf2/a",
+  "clause": "4.2",
+  "gap": false,
+  "reason": "Section 3.2 offers the required 12.5% impedance with the required ±7.5% tolerance, and the Annex A data sheet repeats the same figures (\"12.5%, tolerance ±7.5%\"). Nothing in the general terms of sale changes the impedance. The offer does not spell out that the tolerance is a percentage of the 12.5% value, but that is the normal reading of an impedance tolerance, and the offer also states that it complies with the purchaser's specification. A careful buyer would not raise this with the supplier, so it is not a gap. The conflicts elsewhere in the offer (gas monitoring and the on-demand bond) do not affect this requirement.",
+  "passage": "Impedance: 12.5%, with a tolerance of ±7.5%."
+ },
+ {
+  "quote": "trf2/a",
+  "clause": "5.3",
+  "gap": false,
+  "reason": "Section 5.2 commits to supplying the thermal model parameters together with the test reports, which is what the requirement asks for. The data sheet (Annex A) says nothing to the contrary. Annex B Article 3 limits use of the Seller's documentation to operation, maintenance and identification of the equipment, and bars copying, modification or disclosure to third parties without consent. The Purchaser's own digital twin of these transformers is an operation and maintenance use, so this ordinary intellectual property clause does not withdraw or restrict what is required. The offer does not use the words \"digital twin\", but it states general compliance with the specification and delivers the required data, so that omission is not a gap. The conflicts elsewhere in the offer (gas monitoring and the on-demand bond) do not affect this requirement.",
+  "passage": "The test reports are accompanied by the parameters of the thermal model."
+ },
+ {
+  "quote": "trf2/a",
+  "clause": "7.7",
+  "gap": false,
+  "reason": "Section 8.1 states the advance payment required. At 20% it equals the permitted maximum and does not exceed it, and it is made against a bank guarantee. The offer does not say \"of the contract price\", but that is the natural reading and not a gap. Annex B, Article 5 says the Seller does not issue on-demand bonds and offers a parent company letter instead. In this offer, \"on-demand bond\" is the term used for the performance security, while the advance payment is separately secured by a \"bank guarantee\". Article 5 therefore conflicts with the performance security, which is a different requirement, and does not withdraw the advance payment guarantee. Nothing else in the annexes changes the advance payment terms.",
+  "passage": "We request an advance payment of 20%, made against a bank guarantee."
+ },
+ {
+  "quote": "trf2/b",
+  "clause": "5.3",
+  "gap": false,
+  "reason": "The offer letter commits to delivering thermal model parameters with the test reports, which is what the requirement asks for, and it confirms compliance with the purchaser's specification. Nothing in the data sheet, exclusions or terms of sale withdraws or limits this. The letter does not use the words \"digital twin\", but it says the data is for the purchaser's engineers to use when considering loading in operation. Article 3 (intellectual property) is a standard clause that still allows use required for operation and maintenance, so it does not take away the delivery or the intended use. The online dissolved gas analysis exclusion is a separate matter.",
+  "passage": "with thermal model parameters delivered with the test reports"
+ },
+ {
+  "quote": "trf2/c",
+  "clause": "4.2",
+  "gap": false,
+  "reason": "Section 2.1 offers a short-circuit impedance of 12.5% with a tolerance of ±7.5%, and Annex A repeats the same figures (\"12.5%, tolerance ±7.5%\"). Nothing in the data sheets or the terms of sale conflicts with this. The offer does not spell out that the tolerance is a percentage of the 12.5% value, but that is the normal reading of an impedance tolerance, and the offer also confirms compliance with the purchaser's specification. A careful buyer would not raise it with the supplier. The conflicts elsewhere in the offer (insulating liquid, warranty, advance payment) do not affect impedance.",
+  "passage": "12.5%, subject to a tolerance of ±7.5%"
+ },
+ {
+  "quote": "ups2/c",
+  "clause": "5.1",
+  "gap": false,
+  "reason": "Section 3 offers a witnessed factory test on two units and includes travel for two engineers, which covers each element of the requirement. The offer does not say \"first\" two units or \"the Purchaser's\" engineers. In a witnessed test, though, the travelling engineers are naturally the purchaser's witnesses, and the offer states that it complies with the specification, so these wording differences are not gaps a careful buyer would raise. Nothing in the price schedule, the commercial conditions, the data sheet (Annex A) or the terms of sale (Annex B) excludes, limits or charges extra for the test or the travel, so the conflict rule does not apply.",
+  "passage": "A witnessed factory test is performed on two units, and the travel for two engineers is included"
+ },
+ {
+  "quote": "ups2/c",
+  "clause": "5.2",
+  "gap": false,
+  "reason": "Section 4 commits the supplier's service engineer to be on site within 4 hours throughout the warranty, which matches the requirement. The offer does not say \"of a call\", but the 4 hours can only sensibly run from the purchaser's call, so a careful buyer would not raise it. Nothing in the data sheet (Annex A), the terms of sale (Annex B) or the rest of the offer contradicts or limits this commitment, so the conflict rule does not apply. The warranty's length and its start at shipment are separate matters that this requirement does not address.",
+  "passage": "While the warranty is running, our service engineer will be on site within 4 hours"
+ },
+ {
+  "quote": "ups2/c",
+  "clause": "7.2",
+  "gap": false,
+  "reason": "Section 6 offers delivery DAP to site at 24 weeks after the purchase order, which matches the required delivery term, place and time limit. No other part of the offer, including Annex A and the terms of sale in Annex B, gives a different delivery period, a different start date or a different delivery term. Annex B Article 9 excludes damages for late delivery and so conflicts with the delay damages offered in Section 6. That affects the remedy for delay, not the delivery commitment, so it should be assessed under any delay damages requirement and is not a gap here.",
+  "passage": "DAP site, 24 weeks after the purchase order"
  }
 ]

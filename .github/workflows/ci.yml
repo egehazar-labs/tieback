@@ -1,0 +1,30 @@
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env: { POSTGRES_PASSWORD: postgres }
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 3s --health-retries 20
+    env:
+      TIEBACK_TEST_DSN: postgresql://postgres:postgres@localhost/postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --frozen
+      - run: uv run ruff check . && uv run ruff format --check .
+      - run: uv run pytest -q
+      - name: Replay the evaluations and check that the published results come out the same
+        run: |
+          uv run python -m evals.run_bids --split test --arms tool tool-before single-strong single-fast chat-strong
+          uv run python -m evals.run_bids --split fresh --arms tool tool-before single-strong single-fast
+          uv run python -m evals.run_stress
+          uv run python -m evals.run_sites
+          uv run python -m evals.export_web
+          git diff --exit-code -- reports web/data.json

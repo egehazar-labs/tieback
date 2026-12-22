@@ -31,7 +31,7 @@ h2 { font: 700 22px/1.2 var(--cond); margin: 38px 0 6px; }
 .offer .sum { font: 700 30px/1.15 var(--cond); margin: 8px 0 2px; font-variant-numeric: tabular-nums; }
 .offer .sum small { font: 400 14px var(--sans); color: var(--soft); }
 .offer dl { display: grid; grid-template-columns: 1fr auto; gap: 3px 12px; margin: 12px 0 0; font-size: 14.5px; }
-.offer dt { color: var(--soft); } .offer dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+.offer dt { color: var(--soft); } .offer dt.sub { padding-left: 14px; } .offer dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
 .offer dd.hot { color: var(--flag); font-weight: 600; }
 .takeaway { margin: 14px 0 26px; font-size: 17px; max-width: 80ch; }
 
@@ -39,7 +39,7 @@ h2 { font: 700 22px/1.2 var(--cond); margin: 38px 0 6px; }
 .grid { width: 100%; border-collapse: collapse; background: var(--paper); border: 1px solid var(--line); font-size: 14.5px; }
 .grid th { text-align: left; font-weight: 600; padding: 9px 10px; vertical-align: bottom; border-bottom: 1px solid var(--line); }
 .grid thead th { font-size: 13px; line-height: 1.25; }
-.grid tbody th { font-weight: 400; }
+.grid tbody th { font-weight: 400; vertical-align: middle; }
 .grid tbody th span { display: inline-block; width: 38px; color: var(--soft); font-variant-numeric: tabular-nums; }
 .grid tbody th em { font-style: normal; font-size: 12.5px; color: var(--act); margin-left: 6px; white-space: nowrap; }
 .grid td { padding: 3px; border-left: 1px solid var(--hair); width: 21%; }
@@ -73,7 +73,7 @@ mark { background: #cfeae2; color: inherit; padding: 1px 0; } mark.against { bac
 .controls { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 40px; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 18px 22px; }
 .controls output { float: right; font-weight: 600; font-variant-numeric: tabular-nums; }
 .controls input { width: 100%; margin: 10px 0 0; accent-color: var(--act); height: 24px; }
-.verdict { font-size: 18px; margin: 20px 0; max-width: 84ch; min-height: 3em; }
+.verdict { font-size: 18px; margin: 20px 0; max-width: 92ch; min-height: 4.5em; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 figure { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 18px 22px; min-width: 0; }
 figcaption b { display: block; } figcaption span { color: var(--soft); font-size: 14px; }

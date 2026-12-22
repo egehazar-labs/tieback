@@ -1,0 +1,25 @@
+# docker compose up -d
+# docker compose run --rm api tieback install     prints the two API keys
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set it in .env}
+    volumes: [data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 3s
+      retries: 20
+  api:
+    build: .
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      TIEBACK_OWNER_DSN: postgresql://postgres:${POSTGRES_PASSWORD}@db/postgres
+      TIEBACK_DSN: postgresql://tieback_app:${TIEBACK_APP_PASSWORD:?set it in .env}@db/postgres
+      TIEBACK_APP_PASSWORD: ${TIEBACK_APP_PASSWORD}
+      TIEBACK_LLM: anthropic
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    ports: ["127.0.0.1:8000:8000"]
+volumes:
+  data:

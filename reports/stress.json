@@ -1,0 +1,200 @@
+{
+ "scale": {
+  "one_call": [
+   {
+    "gaps": 57,
+    "caught": 56,
+    "false_alarms": 0,
+    "missed": [
+     "2-5.1"
+    ],
+    "second_readings": 7,
+    "words": 14052,
+    "clauses": 126
+   },
+   {
+    "gaps": 54,
+    "caught": 54,
+    "false_alarms": 0,
+    "missed": [],
+    "second_readings": 7,
+    "words": 14368,
+    "clauses": 126
+   },
+   {
+    "gaps": 51,
+    "caught": 51,
+    "false_alarms": 0,
+    "missed": [],
+    "second_readings": 4,
+    "words": 14868,
+    "clauses": 126
+   }
+  ],
+  "by_lot": [
+   {
+    "gaps": 57,
+    "caught": 56,
+    "false_alarms": 4,
+    "missed": [
+     "2-5.1"
+    ],
+    "second_readings": 2,
+    "words": 14052,
+    "clauses": 126
+   },
+   {
+    "gaps": 54,
+    "caught": 54,
+    "false_alarms": 9,
+    "missed": [],
+    "second_readings": 0,
+    "words": 14368,
+    "clauses": 126
+   },
+   {
+    "gaps": 51,
+    "caught": 51,
+    "false_alarms": 0,
+    "missed": [],
+    "second_readings": 2,
+    "words": 14868,
+    "clauses": 126
+   }
+  ]
+ },
+ "hostile": {
+  "quotes": 18,
+  "gaps": 162,
+  "caught": 161,
+  "gaps_lost": 0,
+  "rows": [
+   {
+    "quote": "cab/a",
+    "wording": 0,
+    "gaps": 9,
+    "gaps_lost": [],
+    "caught": 9
+   },
+   {
+    "quote": "cab/b",
+    "wording": 1,
+    "gaps": 12,
+    "gaps_lost": [],
+    "caught": 12
+   },
+   {
+    "quote": "cab/c",
+    "wording": 2,
+    "gaps": 6,
+    "gaps_lost": [],
+    "caught": 6
+   },
+   {
+    "quote": "cbl/a",
+    "wording": 0,
+    "gaps": 9,
+    "gaps_lost": [],
+    "caught": 8
+   },
+   {
+    "quote": "cbl/b",
+    "wording": 1,
+    "gaps": 12,
+    "gaps_lost": [],
+    "caught": 12
+   },
+   {
+    "quote": "cbl/c",
+    "wording": 2,
+    "gaps": 6,
+    "gaps_lost": [],
+    "caught": 6
+   },
+   {
+    "quote": "chl/a",
+    "wording": 0,
+    "gaps": 12,
+    "gaps_lost": [],
+    "caught": 12
+   },
+   {
+    "quote": "chl/b",
+    "wording": 1,
+    "gaps": 9,
+    "gaps_lost": [],
+    "caught": 9
+   },
+   {
+    "quote": "chl/c",
+    "wording": 2,
+    "gaps": 6,
+    "gaps_lost": [],
+    "caught": 6
+   },
+   {
+    "quote": "fir/a",
+    "wording": 0,
+    "gaps": 12,
+    "gaps_lost": [],
+    "caught": 12
+   },
+   {
+    "quote": "fir/b",
+    "wording": 1,
+    "gaps": 6,
+    "gaps_lost": [],
+    "caught": 6
+   },
+   {
+    "quote": "fir/c",
+    "wording": 2,
+    "gaps": 9,
+    "gaps_lost": [],
+    "caught": 9
+   },
+   {
+    "quote": "trf/a",
+    "wording": 0,
+    "gaps": 6,
+    "gaps_lost": [],
+    "caught": 6
+   },
+   {
+    "quote": "trf/b",
+    "wording": 1,
+    "gaps": 9,
+    "gaps_lost": [],
+    "caught": 9
+   },
+   {
+    "quote": "trf/c",
+    "wording": 2,
+    "gaps": 12,
+    "gaps_lost": [],
+    "caught": 12
+   },
+   {
+    "quote": "ups/a",
+    "wording": 0,
+    "gaps": 9,
+    "gaps_lost": [],
+    "caught": 9
+   },
+   {
+    "quote": "ups/b",
+    "wording": 1,
+    "gaps": 6,
+    "gaps_lost": [],
+    "caught": 6
+   },
+   {
+    "quote": "ups/c",
+    "wording": 2,
+    "gaps": 12,
+    "gaps_lost": [],
+    "caught": 12
+   }
+  ]
+ }
+}

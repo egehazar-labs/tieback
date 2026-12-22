@@ -27,7 +27,5 @@ def dsns(server):
         conn.execute("drop database if exists tieback_test with (force)")
         conn.execute("create database tieback_test")
     owner = make_conninfo(server, dbname="tieback_test")
-    db.install(owner)
-    with psycopg.connect(owner, autocommit=True) as conn:
-        conn.execute("alter role tieback_app password 'app'")
+    db.install(owner, "app")
     return owner, make_conninfo(owner, user="tieback_app", password="app")

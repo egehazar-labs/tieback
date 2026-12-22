@@ -60,7 +60,7 @@ function drawComparison() {
   const rows = tender.bids.map((bid) => ({ bid, ...summary(bid) }));
   const cheapest = rows.reduce((a, b) => (b.bid.price < a.bid.price ? b : a));
   const cleanest = rows.reduce((a, b) => (b.unpriced < a.unpriced ? b : a));
-  const line = (name, value, hot) => [el("dt", {}, name), el("dd", { class: hot ? "hot" : "" }, value)];
+  const line = (name, value, hot, sub) => [el("dt", { class: sub ? "sub" : "" }, name), el("dd", { class: hot ? "hot" : "" }, value)];
   const offers = el("div", { class: "offers" }, ...rows.map((r) =>
     el("section", { class: "offer" },
       el("h3", {}, r.bid.supplier),
@@ -68,8 +68,8 @@ function drawComparison() {
       el("dl", {},
         ...line("Required items sold as options", r.options ? `+${eur(r.options)}` : "none", r.options),
         ...line("Gaps without a price", String(r.unpriced), r.unpriced === Math.max(...rows.map((x) => x.unpriced))),
-        ...line("of these, hidden in annexes", String(r.small)),
-        ...line("of these, answering an old revision", String(r.old))))));
+        ...line("hidden in the annexes", String(r.small), false, true),
+        ...line("answering an old revision", String(r.old), false, true)))));
   const text = cheapest === cleanest
     ? `${cheapest.bid.supplier} is cheapest and also has the fewest open gaps.`
     : `${cheapest.bid.supplier} looks cheapest by ${eur(rows.filter((r) => r !== cheapest).reduce((m, r) => Math.min(m, r.bid.price), Infinity) - cheapest.bid.price)}, but leaves ${cheapest.unpriced} requirements open. ${cleanest.bid.supplier} leaves ${cleanest.unpriced}. The prices are not comparable until those gaps are priced.`;
@@ -127,31 +127,48 @@ function drawEvidence() {
   ].filter(Boolean));
 }
 
-const flat = (s) => s.toLowerCase().replace(/[*_`|#>]/g, " ").replace(/\s+/g, " ").trim();
+// Finds a passage in the raw text, whatever markdown or line breaks sit between its words.
+function locate(text, passage) {
+  const any = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/['\u2019]/g, "['\u2019]").replace(/["\u201c\u201d]/g, '["\u201c\u201d]').replace(/[-\u2010-\u2013]/g, "[-\u2010-\u2013]");
+  const words = passage.split(/[\s*_`|#>]+/).filter(Boolean).map(any);
+  const gap = "[\\s*_`|#>]+";
+  for (const part of [words, words.slice(0, 6), words.slice(-6)]) {
+    const hit = part.length > 1 && new RegExp(part.join(gap), "i").exec(text);
+    if (hit) return [hit.index, hit.index + hit[0].length];
+  }
+  return null;
+}
 
 function openQuote(bid, f) {
-  const wanted = [[f.against, "against"], [f.passage, ""]].filter(([t]) => t).map(([t, c]) => [flat(t).replace(/^[ .;:,"'-]+|[ .;:,"'-]+$/g, ""), c]);
-  const paint = (text, node) => {
-    const hit = wanted.find(([t]) => t.length > 7 && (flat(text).includes(t) || (t.includes(flat(text)) && flat(text).length > 25)));
-    node.append(hit ? el("mark", { class: hit[1] }, text) : text);
+  const spans = [[f.passage, ""], [f.against, "against"]].filter(([t]) => t).map(([t, c]) => [locate(bid.text, t), c]).filter(([s]) => s);
+  // Splits a stretch of the raw text into plain and highlighted parts.
+  const paint = (from, to, node) => {
+    const cuts = [from, to, ...spans.flatMap(([s]) => s)].filter((c) => c >= from && c <= to).sort((a, b) => a - b);
+    for (let i = 0; i + 1 < cuts.length; i++) {
+      const part = bid.text.slice(cuts[i], cuts[i + 1]).replace(/\*\*|`/g, "");
+      if (!part) continue;
+      const hit = spans.filter(([s]) => s[0] <= cuts[i] && cuts[i + 1] <= s[1]).pop();
+      node.append(hit ? el("mark", { class: hit[1] }, part) : part);
+    }
     return node;
   };
   const doc = el("div", { class: "doc" });
-  let table = null;
+  let table = null, at = 0;
   for (const raw of bid.text.split("\n")) {
-    const line = raw.trim();
-    if (line.startsWith("|")) {
-      if (/^[|\s:-]+$/.test(line)) continue;
+    const start = at, end = at + raw.length;
+    at = end + 1;
+    if (raw.trim().startsWith("|")) {
+      if (/^[|\s:-]+$/.test(raw)) continue;
       if (!table) doc.append((table = el("table")));
-      const cells = line.replace(/^\||\|$/g, "").split("|").map((c) => c.trim().replace(/\*\*/g, ""));
-      const hit = wanted.find(([t]) => t.length > 7 && flat(line).includes(t));
-      table.append(el("tr", {}, ...cells.map((c) => el("td", {}, hit ? el("mark", { class: hit[1] }, c) : paint(c, el("span"))))));
+      const row = el("tr"), bars = [...raw.matchAll(/\|/g)].map((m) => start + m.index);
+      for (let i = 0; i + 1 < bars.length; i++) row.append(paint(bars[i] + 1, bars[i + 1], el("td")));
+      table.append(row);
       continue;
     }
     table = null;
-    if (!line || /^-+$/.test(line)) continue;
-    const heading = /^#+\s/.test(line);
-    doc.append(paint(line.replace(/^#+\s*/, "").replace(/\*\*/g, ""), el(heading ? "h5" : "p")));
+    if (!raw.trim() || /^\s*-+\s*$/.test(raw)) continue;
+    const mark = /^\s*(#+\s*)/.exec(raw);
+    doc.append(paint(start + (mark ? mark[0].length : 0), end, el(mark ? "h5" : "p")));
   }
   const box = el("dialog", { "aria-label": `Quote from ${bid.supplier}` },
     el("header", {}, el("b", {}, `Quote from ${bid.supplier}`), el("button", { class: "open", style: "margin:0", onclick: () => box.close() }, "Close")), doc);
@@ -159,7 +176,7 @@ function openQuote(bid, f) {
   box.addEventListener("click", (e) => { if (e.target === box) box.close(); });
   document.body.append(box);
   box.showModal();
-  box.querySelector("mark.against, mark")?.scrollIntoView({ block: "center" });
+  (box.querySelector("mark.against") ?? box.querySelector("mark"))?.scrollIntoView({ block: "center" });
 }
 
 function openTender(id) {
@@ -193,8 +210,13 @@ function drawSites() {
   const kept = evaluate({ ...slip(leader, months), longstop_months: 1e9 }, market).npv;
   let words = `${now[0].site.name} leads with ${text(now[0].npv)}.`;
   if (months) {
-    words += ` The delay costs ${leader.name} ${text(onTime - mine.npv)}`;
-    words += mine.anchor_kept ? ", all of it from late revenue." : `: ${text(onTime - kept)} from late revenue and ${text(kept - mine.npv)} because the anchor tenant's deadline in month ${leader.longstop_months} passes.`;
+    const total = Math.round((onTime - mine.npv) * 10) / 10, late = Math.round((onTime - kept) * 10) / 10;
+    words += ` The delay costs ${leader.name} ${text(total)}`;
+    words += mine.anchor_kept ? ", all of it from late revenue." : `: ${text(late)} from late revenue and ${text(total - late)} because the anchor tenant's deadline in month ${leader.longstop_months} passes.`;
+    const rented = evaluate(slip(leader, months), market, true).npv;
+    words += rented > mine.npv
+      ? ` Renting generators until the grid arrives brings it back to ${text(rented)}.`
+      : " Renting generators until the grid arrives would cost more than waiting.";
   }
   $("verdict").textContent = words;
   drawRanking(now);

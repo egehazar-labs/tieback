@@ -9,6 +9,7 @@ from contextlib import contextmanager
 from pathlib import Path
 
 import psycopg
+from psycopg import sql
 from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
 
@@ -19,9 +20,11 @@ def hash_key(key: str) -> str:
     return hashlib.sha256(key.encode()).hexdigest()
 
 
-def install(owner_dsn: str) -> None:
+def install(owner_dsn: str, app_password: str | None = None) -> None:
     with psycopg.connect(owner_dsn) as conn:
         conn.execute(SCHEMA.read_text(encoding="utf8"))
+        if app_password:
+            conn.execute(sql.SQL("alter role tieback_app password {}").format(sql.Literal(app_password)))
 
 
 def add_user(owner_dsn: str, name: str) -> tuple[int, str]:

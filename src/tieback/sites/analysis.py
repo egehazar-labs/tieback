@@ -38,6 +38,7 @@ def analyse(
     after_shock = rank(sites, shock(market, basis_points))
     both = rank([late if s is leader else s for s in sites], shock(market, basis_points))
     bridge = highest_bridge_price(late, market)
+    loss, late_revenue = round(base.npv - slipped.npv, 1), round(base.npv - kept.npv, 1)
     return {
         "leader": leader.name,
         "ranking": [
@@ -53,9 +54,9 @@ def analyse(
             "months": slip,
             "npv_before_usd_m": round(base.npv, 1),
             "npv_after_usd_m": round(slipped.npv, 1),
-            "loss_usd_m": round(base.npv - slipped.npv, 1),
-            "loss_from_late_revenue_usd_m": round(base.npv - kept.npv, 1),
-            "loss_from_losing_the_tenant_usd_m": round(kept.npv - slipped.npv, 1),
+            "loss_usd_m": loss,
+            "loss_from_late_revenue_usd_m": late_revenue,
+            "loss_from_losing_the_tenant_usd_m": round(loss - late_revenue, 1),  # so the printed parts add up
             "tenant_deadline_month": leader.longstop_months,
             "tenant_kept": slipped.anchor_kept,
             "new_leader": after[0][0].name,

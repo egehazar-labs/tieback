@@ -19,7 +19,7 @@ from tieback.sites.extract import extract_site, to_site
 
 def tenders() -> list[dict]:
     out = []
-    for split in ("test", "dev"):
+    for split in ("fresh", "dev"):
         llm = tape(f"bids-{split}-tool")
         for p in load(split):
             register = [
@@ -69,7 +69,8 @@ def tenders() -> list[dict]:
                     "bids": bids,
                 }
             )
-    return out
+    first = ["trf2", "ups2", "chl2"]
+    return sorted(out, key=lambda t: first.index(t["id"]) if t["id"] in first else len(first))
 
 
 def sites() -> dict:
@@ -96,7 +97,7 @@ def sites() -> dict:
 
 
 def main() -> None:
-    bids = json.loads((ROOT / "reports" / "bids_test.json").read_text(encoding="utf8"))
+    bids = json.loads((ROOT / "reports" / "bids_fresh.json").read_text(encoding="utf8"))
     tool = bids["arms"]["tool"]
     results = {
         "quotes": bids["quotes"],

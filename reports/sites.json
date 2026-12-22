@@ -15,14 +15,14 @@
   "blocked": 0,
   "examples": [
    [
-    0.8
+    51.9
    ],
    [
     0.8
    ]
   ]
  },
- "cost_usd": 0.116,
+ "cost_usd": 0.0937,
  "case": {
   "leader": "Al Marsa",
   "ranking": [
@@ -63,7 +63,7 @@
    "npv_after_usd_m": 7.0,
    "loss_usd_m": 41.0,
    "loss_from_late_revenue_usd_m": 16.0,
-   "loss_from_losing_the_tenant_usd_m": 25.1,
+   "loss_from_losing_the_tenant_usd_m": 25.0,
    "tenant_deadline_month": 24,
    "tenant_kept": false,
    "new_leader": "Jebel Rimal",
@@ -137,7 +137,7 @@
    }
   ]
  },
- "brief": "## Decision\nAdvance Al Marsa as the preferred site (NPV USD 48.0m, service from month 19, capex USD 299.2m). Do not commit full capex until the grid energisation date is confirmed in writing. Keep Jebel Rimal (NPV USD 40.9m) as the fallback.\n\n## What would change it\n- A grid slip of 2.7 months or more makes Jebel Rimal the leader. The file allows up to 9 months.\n- A 6-month slip cuts Al Marsa's NPV to USD 7.0m and loses the tenant, whose deadline is month 24. Renting generation restores USD 32.2m. A premium up to USD 1,101/MWh is still worth paying.\n- A 100bp rate rise cuts Al Marsa to USD 18.9m. It still leads, unless the grid also slips.\n\n## Risks to close\n- Grid date: the file range runs to 28 months against a base of 19. The decisive risk.\n- Power price: base USD 62/MWh; the proposed consultation is USD 71/MWh for large users.\n- Fallback capex: Jebel Rimal could rise to USD 11.9m/MW from USD 11.0m.\n\n## Next steps\n- Grid liaison lead: obtain a written energisation date for Al Marsa.\n- Commercial lead: rerun Al Marsa at USD 71/MWh and confirm the tenant deadline.\n- Project finance lead: price the rented-generation option against the USD 1,101/MWh ceiling.\n- Development lead: validate Jebel Rimal capex at USD 11.9m/MW and keep it on standby.",
+ "brief": "## Decision\nAdvance Al Marsa (NPV USD 48.0m, service from month 19, capex USD 299.2m) as the preferred site, conditional on a written grid energisation date. Keep Jebel Rimal (NPV USD 40.9m) as fallback. Do not commit capital until the grid condition is met.\n\n## What would change it\n- A grid slip of about 2.7 months makes Jebel Rimal the leader. The file allows up to 9 months.\n- A 6-month slip cuts Al Marsa's NPV to USD 7.0m and loses the tenant, whose deadline is month 24.\n- A 100bp rate rise alone leaves Al Marsa first (USD 18.9m). A rate rise combined with a grid slip hands the lead to Jebel Rimal.\n\n## Risks to close\n- **Grid date:** the largest exposure, worth USD 41m at a 6-month slip.\n- **Power price:** the published consultation proposes USD 71/MWh for large users, against 62 in the base case.\n- **Yeltepe rent:** the tenant is unlikely to approve above USD 154/kW/month, against 161 assumed.\n- **Capex:** Denizkent may reach USD 10.9m/MW (base 10.1). Jebel Rimal may reach USD 11.9m/MW (base 11.0).\n- **Karaova:** grid up to 25 months and power up to USD 104/MWh.\n\n## Next steps\n- **Development lead:** obtain a written grid energisation commitment for Al Marsa.\n- **Finance analyst:** rerun Al Marsa NPV at a 28-month grid date and USD 71/MWh.\n- **Commercial lead:** test tenant approval at USD 154/kW/month for Yeltepe.\n- **Procurement lead:** firm capex quotes for Jebel Rimal and Denizkent.\n- **Committee secretary:** re-table the decision once the grid commitment and reruns are in.",
  "evidence": {
   "Karaova": {
    "grid_months": {

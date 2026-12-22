@@ -7,4 +7,5 @@ __pycache__/
 .env
 /tmp/
 traces.jsonl
+reports/*_rows.json
 .DS_Store
