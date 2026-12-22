@@ -5,9 +5,6 @@
 2. Code tests each answer. Is the passage really there? Does it speak to this clause? Do its figures meet the limit?
 3. Only answers that fail a test go to a stronger model for a second reading.
 4. Whatever still fails is marked "needs review" for a person. The tool never settles it.
-
-An earlier version used six steps and two models for every clause. One pass was as accurate, raised fewer false alarms
-and cost a fraction as much, so the steps went. See docs/DECISIONS.md.
 """
 
 from __future__ import annotations
