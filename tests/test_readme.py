@@ -33,6 +33,7 @@ def test_every_figure_in_the_readme_is_in_the_results():
         stress["hostile"]["gaps_lost"], stress["hostile"]["gaps"],
         six["caught"], six["false_alarms"], six["cost_per_quote_usd"], plain["false_alarms"], plain["cost_per_quote_usd"],
         round(100 * (1 - plain["cost_per_quote_usd"] / six["cost_per_quote_usd"])),
+        int(100 * (1 - tool["cost_per_quote_usd"] / six["cost_per_quote_usd"])),
         [sites["inputs"][k] for k in ("right", "total", "conflicts_found", "conflicts_planted")], sites["briefs"], sites["case"]["grid_slip"], sites["case"]["decisive_assumptions"],
     ]  # fmt: skip
     assert six["caught"] == plain["caught"] == old["gaps"] == 54 and before["caught"] == 162
