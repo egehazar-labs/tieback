@@ -1,0 +1,1236 @@
+{
+ "split": "test",
+ "quotes": 18,
+ "clauses": 378,
+ "gaps": 162,
+ "arms": {
+  "tool": {
+   "label": "Tieback",
+   "recall": 0.9938,
+   "precision": 0.9527,
+   "f1": 0.9728,
+   "ci": {
+    "recall": [
+     0.98,
+     1.0
+    ],
+    "precision": [
+     0.9167,
+     0.9828
+    ],
+    "f1": [
+     0.9535,
+     0.9886
+    ]
+   },
+   "caught": 161,
+   "missed": 1,
+   "false_alarms": 8,
+   "needs_review": 0,
+   "perfect_quotes": 11,
+   "passages_verbatim": [
+    352,
+    352
+   ],
+   "by_state": {
+    "contradicted": [
+     47,
+     48
+    ],
+    "outdated": [
+     36,
+     36
+    ],
+    "deviation": [
+     22,
+     22
+    ],
+    "missing": [
+     26,
+     26
+    ],
+    "excluded": [
+     12,
+     12
+    ],
+    "option": [
+     18,
+     18
+    ]
+   },
+   "cost_per_quote_usd": 0.0041,
+   "calls": 30,
+   "latency_ms_p50": 16479,
+   "register_errors": [],
+   "detail": {
+    "cab/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cab/b": {
+     "missed": [],
+     "false_alarms": [
+      "7.2"
+     ],
+     "review": []
+    },
+    "cab/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/a": {
+     "missed": [
+      "5.1"
+     ],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/b": {
+     "missed": [],
+     "false_alarms": [
+      "5.2"
+     ],
+     "review": []
+    },
+    "fir/c": {
+     "missed": [],
+     "false_alarms": [
+      "7.7"
+     ],
+     "review": []
+    },
+    "trf/a": {
+     "missed": [],
+     "false_alarms": [
+      "4.2",
+      "5.3"
+     ],
+     "review": []
+    },
+    "trf/b": {
+     "missed": [],
+     "false_alarms": [
+      "5.3",
+      "7.6"
+     ],
+     "review": []
+    },
+    "trf/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/a": {
+     "missed": [],
+     "false_alarms": [
+      "7.2"
+     ],
+     "review": []
+    },
+    "ups/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    }
+   },
+   "options_priced": [
+    14,
+    18
+   ],
+   "outdated_named": [
+    36,
+    36
+   ],
+   "small_print_named": [
+    46,
+    48
+   ],
+   "second_readings": 0,
+   "original_key": {
+    "recall": 0.9938,
+    "precision": 0.9527,
+    "f1": 0.9728,
+    "ci": {
+     "recall": [
+      0.98,
+      1.0
+     ],
+     "precision": [
+      0.9167,
+      0.9828
+     ],
+     "f1": [
+      0.9535,
+      0.9886
+     ]
+    },
+    "missed": 1,
+    "false_alarms": 8,
+    "perfect_quotes": 11,
+    "detail": {
+     "cab/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cab/b": {
+      "missed": [],
+      "false_alarms": [
+       "7.2"
+      ],
+      "review": []
+     },
+     "cab/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/a": {
+      "missed": [
+       "5.1"
+      ],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/b": {
+      "missed": [],
+      "false_alarms": [
+       "5.2"
+      ],
+      "review": []
+     },
+     "fir/c": {
+      "missed": [],
+      "false_alarms": [
+       "7.7"
+      ],
+      "review": []
+     },
+     "trf/a": {
+      "missed": [],
+      "false_alarms": [
+       "4.2",
+       "5.3"
+      ],
+      "review": []
+     },
+     "trf/b": {
+      "missed": [],
+      "false_alarms": [
+       "5.3",
+       "7.6"
+      ],
+      "review": []
+     },
+     "trf/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/a": {
+      "missed": [],
+      "false_alarms": [
+       "7.2"
+      ],
+      "review": []
+     },
+     "ups/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     }
+    }
+   }
+  },
+  "single-strong": {
+   "label": "One careful prompt, claude-sonnet-5-6",
+   "recall": 0.9938,
+   "precision": 0.9938,
+   "f1": 0.9938,
+   "ci": {
+    "recall": [
+     0.98,
+     1.0
+    ],
+    "precision": [
+     0.9796,
+     1.0
+    ],
+    "f1": [
+     0.9838,
+     1.0
+    ]
+   },
+   "caught": 161,
+   "missed": 1,
+   "false_alarms": 1,
+   "needs_review": 0,
+   "perfect_quotes": 16,
+   "passages_verbatim": [
+    352,
+    352
+   ],
+   "by_state": {
+    "contradicted": [
+     47,
+     48
+    ],
+    "outdated": [
+     36,
+     36
+    ],
+    "deviation": [
+     22,
+     22
+    ],
+    "missing": [
+     26,
+     26
+    ],
+    "excluded": [
+     12,
+     12
+    ],
+    "option": [
+     18,
+     18
+    ]
+   },
+   "cost_per_quote_usd": 0.0516,
+   "calls": 18,
+   "latency_ms_p50": 11459,
+   "register_errors": [],
+   "detail": {
+    "cab/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cab/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cab/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/a": {
+     "missed": [
+      "5.1"
+     ],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/c": {
+     "missed": [],
+     "false_alarms": [
+      "7.5"
+     ],
+     "review": []
+    },
+    "fir/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "trf/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "trf/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "trf/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    }
+   },
+   "original_key": {
+    "recall": 0.9938,
+    "precision": 0.9938,
+    "f1": 0.9938,
+    "ci": {
+     "recall": [
+      0.98,
+      1.0
+     ],
+     "precision": [
+      0.9796,
+      1.0
+     ],
+     "f1": [
+      0.9838,
+      1.0
+     ]
+    },
+    "missed": 1,
+    "false_alarms": 1,
+    "perfect_quotes": 16,
+    "detail": {
+     "cab/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cab/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cab/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/a": {
+      "missed": [
+       "5.1"
+      ],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/c": {
+      "missed": [],
+      "false_alarms": [
+       "7.5"
+      ],
+      "review": []
+     },
+     "fir/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "trf/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "trf/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "trf/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     }
+    }
+   }
+  },
+  "single-fast": {
+   "label": "One careful prompt, claude-haiku-5-5",
+   "recall": 1.0,
+   "precision": 0.9878,
+   "f1": 0.9939,
+   "ci": {
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "precision": [
+     0.9689,
+     1.0
+    ],
+    "f1": [
+     0.9842,
+     1.0
+    ]
+   },
+   "caught": 162,
+   "missed": 0,
+   "false_alarms": 2,
+   "needs_review": 0,
+   "perfect_quotes": 16,
+   "passages_verbatim": [
+    348,
+    352
+   ],
+   "by_state": {
+    "contradicted": [
+     48,
+     48
+    ],
+    "outdated": [
+     36,
+     36
+    ],
+    "deviation": [
+     22,
+     22
+    ],
+    "missing": [
+     26,
+     26
+    ],
+    "excluded": [
+     12,
+     12
+    ],
+    "option": [
+     18,
+     18
+    ]
+   },
+   "cost_per_quote_usd": 0.0041,
+   "calls": 18,
+   "latency_ms_p50": 18507,
+   "register_errors": [],
+   "detail": {
+    "cab/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cab/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cab/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/c": {
+     "missed": [],
+     "false_alarms": [
+      "7.7"
+     ],
+     "review": []
+    },
+    "trf/a": {
+     "missed": [],
+     "false_alarms": [
+      "4.2"
+     ],
+     "review": []
+    },
+    "trf/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "trf/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    }
+   },
+   "original_key": {
+    "recall": 1.0,
+    "precision": 0.9878,
+    "f1": 0.9939,
+    "ci": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      0.9689,
+      1.0
+     ],
+     "f1": [
+      0.9842,
+      1.0
+     ]
+    },
+    "missed": 0,
+    "false_alarms": 2,
+    "perfect_quotes": 16,
+    "detail": {
+     "cab/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cab/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cab/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/c": {
+      "missed": [],
+      "false_alarms": [
+       "7.7"
+      ],
+      "review": []
+     },
+     "trf/a": {
+      "missed": [],
+      "false_alarms": [
+       "4.2"
+      ],
+      "review": []
+     },
+     "trf/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "trf/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     }
+    }
+   }
+  },
+  "chat-strong": {
+   "label": "One plain request, claude-sonnet-5-6",
+   "recall": 0.9938,
+   "precision": 0.9758,
+   "f1": 0.9847,
+   "ci": {
+    "recall": [
+     0.98,
+     1.0
+    ],
+    "precision": [
+     0.9474,
+     1.0
+    ],
+    "f1": [
+     0.9689,
+     0.997
+    ]
+   },
+   "caught": 161,
+   "missed": 1,
+   "false_alarms": 4,
+   "needs_review": 0,
+   "perfect_quotes": 14,
+   "passages_verbatim": [
+    66,
+    167
+   ],
+   "by_state": {
+    "contradicted": [
+     47,
+     48
+    ],
+    "outdated": [
+     36,
+     36
+    ],
+    "deviation": [
+     22,
+     22
+    ],
+    "missing": [
+     26,
+     26
+    ],
+    "excluded": [
+     12,
+     12
+    ],
+    "option": [
+     18,
+     18
+    ]
+   },
+   "cost_per_quote_usd": 0.0499,
+   "calls": 18,
+   "latency_ms_p50": 12977,
+   "register_errors": [],
+   "detail": {
+    "cab/a": {
+     "missed": [],
+     "false_alarms": [
+      "4.2",
+      "7.5"
+     ],
+     "review": []
+    },
+    "cab/b": {
+     "missed": [],
+     "false_alarms": [
+      "4.2"
+     ],
+     "review": []
+    },
+    "cab/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/a": {
+     "missed": [
+      "5.1"
+     ],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/c": {
+     "missed": [],
+     "false_alarms": [
+      "7.5"
+     ],
+     "review": []
+    },
+    "fir/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "trf/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "trf/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "trf/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    }
+   },
+   "original_key": {
+    "recall": 0.9938,
+    "precision": 0.9758,
+    "f1": 0.9847,
+    "ci": {
+     "recall": [
+      0.98,
+      1.0
+     ],
+     "precision": [
+      0.9474,
+      1.0
+     ],
+     "f1": [
+      0.9689,
+      0.997
+     ]
+    },
+    "missed": 1,
+    "false_alarms": 4,
+    "perfect_quotes": 14,
+    "detail": {
+     "cab/a": {
+      "missed": [],
+      "false_alarms": [
+       "4.2",
+       "7.5"
+      ],
+      "review": []
+     },
+     "cab/b": {
+      "missed": [],
+      "false_alarms": [
+       "4.2"
+      ],
+      "review": []
+     },
+     "cab/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/a": {
+      "missed": [
+       "5.1"
+      ],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/c": {
+      "missed": [],
+      "false_alarms": [
+       "7.5"
+      ],
+      "review": []
+     },
+     "fir/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "trf/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "trf/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "trf/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     }
+    }
+   }
+  }
+ },
+ "tool_minus": {
+  "single-strong": {
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "precision": [
+    -0.0798,
+    -0.006
+   ],
+   "f1": [
+    -0.0414,
+    -0.003
+   ]
+  },
+  "single-fast": {
+   "recall": [
+    -0.02,
+    0.0
+   ],
+   "precision": [
+    -0.0648,
+    -0.0109
+   ],
+   "f1": [
+    -0.0371,
+    -0.0065
+   ]
+  },
+  "chat-strong": {
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "precision": [
+    -0.0685,
+    0.0217
+   ],
+   "f1": [
+    -0.0357,
+    0.0112
+   ]
+  }
+ },
+ "planted_gaps": 162,
+ "tool_minus_original_key": {
+  "single-strong": {
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "precision": [
+    -0.0798,
+    -0.006
+   ],
+   "f1": [
+    -0.0414,
+    -0.003
+   ]
+  },
+  "single-fast": {
+   "recall": [
+    -0.02,
+    0.0
+   ],
+   "precision": [
+    -0.0648,
+    -0.0109
+   ],
+   "f1": [
+    -0.0371,
+    -0.0065
+   ]
+  },
+  "chat-strong": {
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "precision": [
+    -0.0685,
+    0.0217
+   ],
+   "f1": [
+    -0.0357,
+    0.0112
+   ]
+  }
+ }
+}
