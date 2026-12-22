@@ -8,7 +8,7 @@ The first quotes were letters of about two pages. Every arm found every gap, dow
 
 The models still found everything on the development set. That is a finding about the models, and it shaped the next decision.
 
-## 2. Six steps became one
+## 2. Seven calls became one
 
 The first design read the quote in batches of seven clauses, extracted figures, compared them in code, sent doubtful and silent clauses to the large model, and then searched the whole quote again for anything that contradicted each finding.
 
@@ -16,11 +16,11 @@ On the six development quotes:
 
 | | Gaps found | False alarms | Cost per quote |
 |---|---|---|---|
-| Six steps, two models | 54 of 54 | 5 | $0.068 |
+| First design, about seven calls, two models | 54 of 54 | 5 | $0.068 |
 | One careful prompt, small model | 54 of 54 | 4 | $0.004 |
 | One careful prompt, large model | 54 of 54 | 2 | $0.054 |
 
-The extra steps bought nothing. They were deleted. What stayed is what a prompt cannot give: the register built by code, the check that every passage exists, the limits compared as quantities, and the hand-over to a person. The old results are in `docs/history`, and the old code is in the first commit.
+The extra calls bought nothing. They were deleted. What stayed is what a prompt cannot give: the register built by code, the check that every passage exists, the limits compared as quantities, and the hand-over to a person. The old results are in `docs/history`, and the old code is in the first commit.
 
 The search for contradictions was also tried in the site screen. It found nothing that the first reading had missed, so it was removed there too.
 

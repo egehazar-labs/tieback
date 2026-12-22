@@ -23,7 +23,7 @@ def test_every_figure_in_the_readme_is_in_the_results():
     fresh, first, sites, stress = (
         read(f"reports/{n}.json") for n in ("bids_fresh", "bids_test", "sites", "stress")
     )
-    old = read("docs/history/bids_dev_six_steps.json")
+    old = read("docs/history/bids_dev_first_design.json")
     tool, before = fresh["arms"]["tool"], fresh["arms"]["tool-before"]
     six, plain = old["arms"]["tool"], old["arms"]["single-fast"]
     figures = [
@@ -36,6 +36,7 @@ def test_every_figure_in_the_readme_is_in_the_results():
         int(100 * (1 - tool["cost_per_quote_usd"] / six["cost_per_quote_usd"])),
         [sites["inputs"][k] for k in ("right", "total", "conflicts_found", "conflicts_planted")], sites["briefs"], sites["case"]["grid_slip"], sites["case"]["decisive_assumptions"],
     ]  # fmt: skip
+    assert round(six["calls"] / old["quotes"]) == 7  # "about seven model calls per quote"
     assert six["caught"] == plain["caught"] == old["gaps"] == 54 and before["caught"] == 162
     text = (ROOT / "README.md").read_text(encoding="utf8")
     text = re.sub(r"```.*?```", "", text, flags=re.S)  # commands and the diagram

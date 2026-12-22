@@ -33,7 +33,7 @@ A careful prompt to a large model finds as much. What it does not give you is th
 
 ## Two failures I fixed
 
-**The first version was too clever.** It took six steps and two models to read a quote. Then I ran the control: one careful prompt to the small model. On the same six quotes both found all 54 gaps. The prompt raised 4 false alarms against my 5, and cost $0.004 a quote against $0.068. I deleted the extra steps and kept what costs nothing, the checks in code. Cost fell by 93%. The next fix added some of it back, and the final version costs 82% less than the first.
+**The first version was too clever.** It made about seven model calls per quote, across two models. Then I ran the control: one careful prompt to the small model. On the same six quotes both found all 54 gaps. The prompt raised 4 false alarms against my 5, and cost $0.004 a quote against $0.068. I deleted the extra calls and kept what costs nothing, the checks in code. Cost fell by 93%. The next fix added some of it back, and the final version costs 82% less than the first.
 
 **Then one sentence was blamed twice.** On the first held-out test the tool raised 8 false alarms, more than the plain prompt. Half had one cause: "no damages for late delivery" was held against the delay damages, which it cancels, and against the delivery date, which it does not touch. Now an objection used against two clauses gets a second reading. I measured old and new on 18 fresh quotes: false alarms went from 7 to 4 and gaps found from 162 to 163. The direction matches the first set, though the numbers are too small to be certain.
 

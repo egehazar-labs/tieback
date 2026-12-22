@@ -5,8 +5,8 @@
 3. Only answers that fail a test go to a stronger model for a second reading.
 4. Whatever still fails is marked "needs review" for a person. The tool never settles it.
 
-An earlier version used six steps and two models for every clause. One pass was as accurate, raised fewer false alarms
-and cost a fraction as much, so the steps went. See docs/DECISIONS.md.
+The first design made about seven model calls per quote. One pass found as much, raised fewer false alarms and cost a
+fraction as much, so the rest went. See docs/DECISIONS.md.
 """
 
 from __future__ import annotations
