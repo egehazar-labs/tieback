@@ -2,16 +2,314 @@
  "split": "test",
  "quotes": 18,
  "clauses": 378,
- "gaps": 162,
+ "gaps": 164,
  "arms": {
   "tool": {
    "label": "Tieback",
-   "recall": 0.9938,
-   "precision": 0.9527,
-   "f1": 0.9728,
+   "recall": 0.9817,
+   "precision": 0.9817,
+   "f1": 0.9817,
    "ci": {
     "recall": [
-     0.98,
+     0.9595,
+     1.0
+    ],
+    "precision": [
+     0.9605,
+     1.0
+    ],
+    "f1": [
+     0.9679,
+     0.994
+    ]
+   },
+   "caught": 161,
+   "missed": 3,
+   "false_alarms": 3,
+   "needs_review": 0,
+   "perfect_quotes": 12,
+   "passages_verbatim": [
+    352,
+    352
+   ],
+   "by_state": {
+    "contradicted": [
+     47,
+     48
+    ],
+    "outdated": [
+     36,
+     36
+    ],
+    "deviation": [
+     22,
+     22
+    ],
+    "missing": [
+     26,
+     26
+    ],
+    "excluded": [
+     12,
+     12
+    ],
+    "option": [
+     18,
+     18
+    ]
+   },
+   "cost_per_quote_usd": 0.0075,
+   "calls": 32,
+   "latency_ms_p50": 15569,
+   "register_errors": [],
+   "detail": {
+    "cab/a": {
+     "missed": [
+      "7.5"
+     ],
+     "false_alarms": [],
+     "review": []
+    },
+    "cab/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cab/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/a": {
+     "missed": [
+      "5.1"
+     ],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "cbl/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "chl/c": {
+     "missed": [
+      "7.5"
+     ],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "fir/c": {
+     "missed": [],
+     "false_alarms": [
+      "7.6"
+     ],
+     "review": []
+    },
+    "trf/a": {
+     "missed": [],
+     "false_alarms": [
+      "5.3"
+     ],
+     "review": []
+    },
+    "trf/b": {
+     "missed": [],
+     "false_alarms": [
+      "5.3"
+     ],
+     "review": []
+    },
+    "trf/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "ups/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    }
+   },
+   "options_priced": [
+    18,
+    18
+   ],
+   "outdated_named": [
+    36,
+    36
+   ],
+   "small_print_named": [
+    47,
+    48
+   ],
+   "second_readings": 4,
+   "original_key": {
+    "recall": 0.9938,
+    "precision": 0.9817,
+    "f1": 0.9877,
+    "ci": {
+     "recall": [
+      0.98,
+      1.0
+     ],
+     "precision": [
+      0.9605,
+      1.0
+     ],
+     "f1": [
+      0.9753,
+      0.9971
+     ]
+    },
+    "missed": 1,
+    "false_alarms": 3,
+    "perfect_quotes": 14,
+    "detail": {
+     "cab/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cab/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cab/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/a": {
+      "missed": [
+       "5.1"
+      ],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "cbl/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "chl/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "fir/c": {
+      "missed": [],
+      "false_alarms": [
+       "7.6"
+      ],
+      "review": []
+     },
+     "trf/a": {
+      "missed": [],
+      "false_alarms": [
+       "5.3"
+      ],
+      "review": []
+     },
+     "trf/b": {
+      "missed": [],
+      "false_alarms": [
+       "5.3"
+      ],
+      "review": []
+     },
+     "trf/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "ups/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     }
+    }
+   }
+  },
+  "tool-before": {
+   "label": "Tieback before the fix",
+   "recall": 0.9817,
+   "precision": 0.9527,
+   "f1": 0.967,
+   "ci": {
+    "recall": [
+     0.9595,
      1.0
     ],
     "precision": [
@@ -19,15 +317,15 @@
      0.9828
     ],
     "f1": [
-     0.9535,
-     0.9886
+     0.9477,
+     0.9836
     ]
    },
    "caught": 161,
-   "missed": 1,
+   "missed": 3,
    "false_alarms": 8,
    "needs_review": 0,
-   "perfect_quotes": 11,
+   "perfect_quotes": 9,
    "passages_verbatim": [
     352,
     352
@@ -64,7 +362,9 @@
    "register_errors": [],
    "detail": {
     "cab/a": {
-     "missed": [],
+     "missed": [
+      "7.5"
+     ],
      "false_alarms": [],
      "review": []
     },
@@ -108,7 +408,9 @@
      "review": []
     },
     "chl/c": {
-     "missed": [],
+     "missed": [
+      "7.5"
+     ],
      "false_alarms": [],
      "review": []
     },
@@ -316,26 +618,26 @@
   },
   "single-strong": {
    "label": "One careful prompt, claude-sonnet-5-6",
-   "recall": 0.9938,
-   "precision": 0.9938,
-   "f1": 0.9938,
+   "recall": 0.9878,
+   "precision": 1.0,
+   "f1": 0.9939,
    "ci": {
     "recall": [
-     0.98,
+     0.9695,
      1.0
     ],
     "precision": [
-     0.9796,
+     1.0,
      1.0
     ],
     "f1": [
-     0.9838,
+     0.9845,
      1.0
     ]
    },
-   "caught": 161,
-   "missed": 1,
-   "false_alarms": 1,
+   "caught": 162,
+   "missed": 2,
+   "false_alarms": 0,
    "needs_review": 0,
    "perfect_quotes": 16,
    "passages_verbatim": [
@@ -374,7 +676,9 @@
    "register_errors": [],
    "detail": {
     "cab/a": {
-     "missed": [],
+     "missed": [
+      "7.5"
+     ],
      "false_alarms": [],
      "review": []
     },
@@ -417,9 +721,7 @@
     },
     "chl/c": {
      "missed": [],
-     "false_alarms": [
-      "7.5"
-     ],
+     "false_alarms": [],
      "review": []
     },
     "fir/a": {
@@ -589,12 +891,12 @@
   },
   "single-fast": {
    "label": "One careful prompt, claude-haiku-5-5",
-   "recall": 1.0,
+   "recall": 0.9878,
    "precision": 0.9878,
-   "f1": 0.9939,
+   "f1": 0.9878,
    "ci": {
     "recall": [
-     1.0,
+     0.9695,
      1.0
     ],
     "precision": [
@@ -602,15 +904,15 @@
      1.0
     ],
     "f1": [
-     0.9842,
-     1.0
+     0.975,
+     0.9971
     ]
    },
    "caught": 162,
-   "missed": 0,
+   "missed": 2,
    "false_alarms": 2,
    "needs_review": 0,
-   "perfect_quotes": 16,
+   "perfect_quotes": 14,
    "passages_verbatim": [
     348,
     352
@@ -647,7 +949,9 @@
    "register_errors": [],
    "detail": {
     "cab/a": {
-     "missed": [],
+     "missed": [
+      "7.5"
+     ],
      "false_alarms": [],
      "review": []
     },
@@ -687,7 +991,9 @@
      "review": []
     },
     "chl/c": {
-     "missed": [],
+     "missed": [
+      "7.5"
+     ],
      "false_alarms": [],
      "review": []
     },
@@ -862,28 +1168,28 @@
   },
   "chat-strong": {
    "label": "One plain request, claude-sonnet-5-6",
-   "recall": 0.9938,
-   "precision": 0.9758,
-   "f1": 0.9847,
+   "recall": 0.9939,
+   "precision": 0.9879,
+   "f1": 0.9909,
    "ci": {
     "recall": [
-     0.98,
+     0.9803,
      1.0
     ],
     "precision": [
-     0.9474,
+     0.9714,
      1.0
     ],
     "f1": [
-     0.9689,
-     0.997
+     0.9808,
+     1.0
     ]
    },
-   "caught": 161,
+   "caught": 163,
    "missed": 1,
-   "false_alarms": 4,
+   "false_alarms": 2,
    "needs_review": 0,
-   "perfect_quotes": 14,
+   "perfect_quotes": 15,
    "passages_verbatim": [
     66,
     167
@@ -922,8 +1228,7 @@
     "cab/a": {
      "missed": [],
      "false_alarms": [
-      "4.2",
-      "7.5"
+      "4.2"
      ],
      "review": []
     },
@@ -968,9 +1273,7 @@
     },
     "chl/c": {
      "missed": [],
-     "false_alarms": [
-      "7.5"
-     ],
+     "false_alarms": [],
      "review": []
     },
     "fir/a": {
@@ -1145,63 +1448,91 @@
   }
  },
  "tool_minus": {
-  "single-strong": {
+  "tool-before": {
    "recall": [
     0.0,
     0.0
    ],
    "precision": [
-    -0.0798,
-    -0.006
+    0.0067,
+    0.0513
    ],
    "f1": [
-    -0.0414,
-    -0.003
+    0.0033,
+    0.0267
+   ]
+  },
+  "single-strong": {
+   "recall": [
+    -0.0201,
+    0.0
+   ],
+   "precision": [
+    -0.0395,
+    0.0
+   ],
+   "f1": [
+    -0.0245,
+    -0.0028
    ]
   },
   "single-fast": {
    "recall": [
-    -0.02,
+    -0.0197,
     0.0
    ],
    "precision": [
-    -0.0648,
-    -0.0109
+    -0.019,
+    0.0
    ],
    "f1": [
-    -0.0371,
-    -0.0065
+    -0.0153,
+    0.0
    ]
   },
   "chat-strong": {
    "recall": [
-    0.0,
+    -0.0305,
     0.0
    ],
    "precision": [
-    -0.0685,
-    0.0217
+    -0.0325,
+    0.0186
    ],
    "f1": [
-    -0.0357,
-    0.0112
+    -0.0233,
+    0.0028
    ]
   }
  },
  "planted_gaps": 162,
  "tool_minus_original_key": {
+  "tool-before": {
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "precision": [
+    0.0067,
+    0.0513
+   ],
+   "f1": [
+    0.0033,
+    0.0268
+   ]
+  },
   "single-strong": {
    "recall": [
     0.0,
     0.0
    ],
    "precision": [
-    -0.0798,
-    -0.006
+    -0.0359,
+    0.012
    ],
    "f1": [
-    -0.0414,
-    -0.003
+    -0.0182,
+    0.0061
    ]
   },
   "single-fast": {
@@ -1210,12 +1541,12 @@
     0.0
    ],
    "precision": [
-    -0.0648,
-    -0.0109
+    -0.019,
+    0.0
    ],
    "f1": [
-    -0.0371,
-    -0.0065
+    -0.0153,
+    0.0
    ]
   },
   "chat-strong": {
@@ -1224,12 +1555,12 @@
     0.0
    ],
    "precision": [
-    -0.0685,
-    0.0217
+    -0.0286,
+    0.0419
    ],
    "f1": [
-    -0.0357,
-    0.0112
+    -0.0144,
+    0.0214
    ]
   }
  }

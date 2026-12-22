@@ -7,6 +7,168 @@
   "tool": {
    "label": "Tieback",
    "recall": 1.0,
+   "precision": 0.9818,
+   "f1": 0.9908,
+   "ci": {
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "precision": [
+     0.9375,
+     1.0
+    ],
+    "f1": [
+     0.9677,
+     1.0
+    ]
+   },
+   "caught": 54,
+   "missed": 0,
+   "false_alarms": 1,
+   "needs_review": 0,
+   "perfect_quotes": 5,
+   "passages_verbatim": [
+    117,
+    117
+   ],
+   "by_state": {
+    "contradicted": [
+     16,
+     16
+    ],
+    "outdated": [
+     12,
+     12
+    ],
+    "deviation": [
+     7,
+     7
+    ],
+    "missing": [
+     9,
+     9
+    ],
+    "excluded": [
+     4,
+     4
+    ],
+    "option": [
+     6,
+     6
+    ]
+   },
+   "cost_per_quote_usd": 0.0042,
+   "calls": 10,
+   "latency_ms_p50": 18075,
+   "register_errors": [],
+   "detail": {
+    "gen/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "gen/b": {
+     "missed": [],
+     "false_alarms": [
+      "4.8"
+     ],
+     "review": []
+    },
+    "gen/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "swg/a": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "swg/b": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    },
+    "swg/c": {
+     "missed": [],
+     "false_alarms": [],
+     "review": []
+    }
+   },
+   "options_priced": [
+    6,
+    6
+   ],
+   "outdated_named": [
+    12,
+    12
+   ],
+   "small_print_named": [
+    16,
+    16
+   ],
+   "second_readings": 0,
+   "original_key": {
+    "recall": 1.0,
+    "precision": 0.9818,
+    "f1": 0.9908,
+    "ci": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      0.9375,
+      1.0
+     ],
+     "f1": [
+      0.9677,
+      1.0
+     ]
+    },
+    "missed": 0,
+    "false_alarms": 1,
+    "perfect_quotes": 5,
+    "detail": {
+     "gen/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "gen/b": {
+      "missed": [],
+      "false_alarms": [
+       "4.8"
+      ],
+      "review": []
+     },
+     "gen/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "swg/a": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "swg/b": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     },
+     "swg/c": {
+      "missed": [],
+      "false_alarms": [],
+      "review": []
+     }
+    }
+   }
+  },
+  "tool-before": {
+   "label": "Tieback before the fix",
+   "recall": 1.0,
    "precision": 0.9643,
    "f1": 0.9818,
    "ci": {
@@ -647,17 +809,31 @@
   }
  },
  "tool_minus": {
+  "tool-before": {
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "precision": [
+    0.0,
+    0.0535
+   ],
+   "f1": [
+    0.0,
+    0.028
+   ]
+  },
   "single-strong": {
    "recall": [
     0.0,
     0.0
    ],
    "precision": [
-    -0.0535,
+    0.0,
     0.0
    ],
    "f1": [
-    -0.028,
+    0.0,
     0.0
    ]
   },
@@ -667,12 +843,12 @@
     0.0
    ],
    "precision": [
-    -0.0397,
-    0.0666
+    0.0,
+    0.069
    ],
    "f1": [
-    -0.0217,
-    0.0351
+    0.0,
+    0.0357
    ]
   },
   "chat-strong": {
@@ -681,28 +857,42 @@
     0.0
    ],
    "precision": [
-    0.0375,
-    0.114
+    0.0403,
+    0.1429
    ],
    "f1": [
-    0.0204,
-    0.0615
+    0.0217,
+    0.0769
    ]
   }
  },
  "planted_gaps": 54,
  "tool_minus_original_key": {
+  "tool-before": {
+   "recall": [
+    0.0,
+    0.0
+   ],
+   "precision": [
+    0.0,
+    0.0535
+   ],
+   "f1": [
+    0.0,
+    0.028
+   ]
+  },
   "single-strong": {
    "recall": [
     0.0,
     0.0
    ],
    "precision": [
-    -0.0535,
+    0.0,
     0.0
    ],
    "f1": [
-    -0.028,
+    0.0,
     0.0
    ]
   },
@@ -712,12 +902,12 @@
     0.0
    ],
    "precision": [
-    -0.0397,
-    0.0666
+    0.0,
+    0.069
    ],
    "f1": [
-    -0.0217,
-    0.0351
+    0.0,
+    0.0357
    ]
   },
   "chat-strong": {
@@ -726,12 +916,12 @@
     0.0
    ],
    "precision": [
-    0.0375,
-    0.114
+    0.0403,
+    0.1429
    ],
    "f1": [
-    0.0204,
-    0.0615
+    0.0217,
+    0.0769
    ]
   }
  }

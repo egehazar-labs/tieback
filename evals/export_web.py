@@ -1,6 +1,6 @@
 """Writes web/data.json from the recorded runs, so the demo shows what the tool really returned.
 
-    uv run python -m evals.export_web
+uv run python -m evals.export_web
 """
 
 from __future__ import annotations
@@ -22,7 +22,9 @@ def tenders() -> list[dict]:
     for split in ("test", "dev"):
         llm = tape(f"bids-{split}-tool")
         for p in load(split):
-            register = [c for c in in_force(build_register(llm, p["tender"], p["addenda"])) if c.number[0] in "457"]
+            register = [
+                c for c in in_force(build_register(llm, p["tender"], p["addenda"])) if c.number[0] in "457"
+            ]
             bids = []
             for q in p["quotes"]:
                 findings = check_quote(llm, register, q["text"])
@@ -55,7 +57,14 @@ def tenders() -> list[dict]:
                     "project": p["project"],
                     "split": split,
                     "clauses": [
-                        {"no": c.number, "title": c.title, "text": c.text, "source": c.source, "history": c.history} for c in register
+                        {
+                            "no": c.number,
+                            "title": c.title,
+                            "text": c.text,
+                            "source": c.source,
+                            "history": c.history,
+                        }
+                        for c in register
                     ],
                     "bids": bids,
                 }
@@ -73,7 +82,14 @@ def sites() -> dict:
         rows.append(
             {
                 "model": asdict(to_site(truth["name"], inputs)),
-                "inputs": {f: {k: v for k, v in asdict(i).items() if k not in ("field", "checked") and v not in (None, "")} for f, i in inputs.items()},
+                "inputs": {
+                    f: {
+                        k: v
+                        for k, v in asdict(i).items()
+                        if k not in ("field", "checked") and v not in (None, "")
+                    }
+                    for f, i in inputs.items()
+                },
             }
         )
     return {"sites": rows, "case": report["case"], "brief": report["brief"]}

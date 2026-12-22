@@ -1,0 +1,458 @@
+{
+ "package": "cbl2",
+ "split": "fresh",
+ "name": "Medium-voltage cables",
+ "project": "Kestrel Grid Connection",
+ "register": {
+  "4.1": {
+   "title": "Conductor",
+   "text": "Cables shall be single-core with a compacted aluminium conductor of 800 mm² cross-section."
+  },
+  "4.2": {
+   "title": "Insulation",
+   "text": "Insulation shall be water-tree-retardant XLPE rated for 90 °C continuous conductor temperature."
+  },
+  "4.3": {
+   "title": "Screen",
+   "text": "The copper wire screen shall carry an earth fault of 31.5 kA for 1 second."
+  },
+  "4.4": {
+   "title": "Water blocking",
+   "text": "Cables shall be longitudinally and radially water-blocked."
+  },
+  "4.6": {
+   "title": "Drum length",
+   "text": "Drum lengths shall be at least 1,500 m to limit the number of joints."
+  },
+  "4.7": {
+   "title": "Joints and terminations",
+   "text": "Joints and terminations shall be of premoulded type from the cable manufacturer or a type-tested combination."
+  },
+  "4.8": {
+   "title": "Temperature sensing",
+   "text": "A fibre for distributed temperature sensing shall be included in each circuit."
+  },
+  "4.9": {
+   "title": "Fire performance",
+   "text": "Cables laid in buildings shall meet Euroclass Cca-s1b,d1,a1."
+  },
+  "5.1": {
+   "title": "After-laying test",
+   "text": "A VLF withstand test with partial discharge measurement shall be carried out on every circuit after laying."
+  },
+  "5.2": {
+   "title": "Laying supervision",
+   "text": "A laying supervisor shall be on site for the full duration of cable pulling."
+  },
+  "7.1": {
+   "title": "Bid validity",
+   "text": "The tender shall remain open for acceptance for at least 120 days from the closing date."
+  },
+  "7.2": {
+   "title": "Delivery",
+   "text": "The cables shall be delivered to site, DAP, within 22 weeks of the purchase order."
+  },
+  "7.3": {
+   "title": "Warranty",
+   "text": "The warranty period shall be at least 24 months, starting on the date of taking-over."
+  },
+  "7.4": {
+   "title": "Performance security",
+   "text": "The Supplier shall provide an on-demand performance bond for 10% of the contract price, valid until taking-over."
+  },
+  "7.5": {
+   "title": "Delay damages",
+   "text": "Delay damages shall accrue at 0.5% of the contract price per week of delay, up to 10% in total."
+  },
+  "7.6": {
+   "title": "Price basis",
+   "text": "Prices shall be fixed and firm for the duration of the contract and not subject to any index or escalation."
+  },
+  "7.7": {
+   "title": "Advance payment",
+   "text": "The Supplier shall state the advance payment it requires, which shall not exceed 10% of the contract price and shall be covered by a bank guarantee."
+  },
+  "7.8": {
+   "title": "Training",
+   "text": "On-site training for 3 of the Purchaser's operators shall be included in the price."
+  },
+  "7.9": {
+   "title": "Spare parts",
+   "text": "Spare parts for two years of operation, as recommended by the manufacturer, shall be included in the price."
+  },
+  "4.10": {
+   "title": "Recycled content",
+   "text": "At least 30% of the aluminium shall be certified recycled content."
+  },
+  "5.3": {
+   "title": "Warning tape and tiles",
+   "text": "Warning tape and protective tiles for the full route shall be included."
+  }
+ },
+ "quotes": [
+  {
+   "supplier": "Norrland Kabel AB",
+   "style": 0,
+   "total_price": 5851000,
+   "clauses": {
+    "4.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "single-core, compacted aluminium, 800 mm²"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "water-tree-retardant XLPE, 90 °C continuous"
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "copper wire screen for 31.5 kA, 1 second"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "longitudinal and radial water blocking"
+    },
+    "4.6": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "drum length 1,000 m"
+    },
+    "4.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "premoulded joints and terminations, type-tested with this cable"
+    },
+    "4.8": {
+     "state": "option",
+     "gap": true,
+     "option_price": 111600,
+     "fact": "the temperature-sensing fibre: offered as an option at EUR 111,600, not in the total price"
+    },
+    "4.9": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "Euroclass Cca-s1b,d1,a1 for cables in buildings",
+     "annex": "data sheet",
+     "annex_fact": "Euroclass Eca for cables in buildings"
+    },
+    "5.1": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "after-laying tests: not included, to be provided by others"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "laying supervisor on site for the full duration of pulling"
+    },
+    "7.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "offer valid for 60 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 22 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 24 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "on-demand performance bond for 5% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted",
+     "annex": "terms",
+     "annex_fact": "the seller accepts no damages for late delivery, whatever the cause"
+    },
+    "7.6": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.7": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "advance payment of 10% against a bank guarantee",
+     "annex": "terms",
+     "annex_fact": "40% of the price is payable with the order, without security"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 3 operators is included in the price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "30% certified recycled aluminium"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warning tape and protective tiles for the full route"
+    }
+   },
+   "withdrawn": {
+    "4.5": "PVC outer sheath"
+   }
+  },
+  {
+   "supplier": "Ellery Cable Works",
+   "style": 1,
+   "total_price": 6137000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "single-core, compacted aluminium, 630 mm²"
+    },
+    "4.2": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "copper wire screen for 31.5 kA, 1 second"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "longitudinal and radial water blocking"
+    },
+    "4.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "drum length 1.6 km"
+    },
+    "4.7": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "heat-shrink joints and terminations"
+    },
+    "4.8": {
+     "state": "option",
+     "gap": true,
+     "option_price": 115300,
+     "fact": "the temperature-sensing fibre: offered as an option at EUR 115,300, not in the total price"
+    },
+    "4.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "Euroclass Cca-s1b,d1,a1 for cables in buildings"
+    },
+    "5.1": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "VLF withstand test with partial discharge measurement on every circuit",
+     "annex": "data sheet",
+     "annex_fact": "DC withstand test on every circuit"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "laying supervisor on site for the full duration of pulling"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 120 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 22 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 36 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over",
+     "annex": "terms",
+     "annex_fact": "the seller does not issue on-demand bonds; a letter from the parent company is available instead"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "advance payment of 10% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 3 operators is included in the price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "40% certified recycled aluminium"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warning tape and protective tiles for the full route"
+    }
+   },
+   "withdrawn": {
+    "4.5": "PVC outer sheath"
+   }
+  },
+  {
+   "supplier": "Pamukkale Kablo A.Ş.",
+   "style": 2,
+   "total_price": 5419000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "single-core, compacted aluminium, 630 mm²"
+    },
+    "4.2": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "standard XLPE, 90 °C continuous"
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "copper wire screen for 31.5 kA, 1 second"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "longitudinal and radial water blocking"
+    },
+    "4.6": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "drum length 1,000 m"
+    },
+    "4.7": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "heat-shrink joints and terminations"
+    },
+    "4.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "fibre for distributed temperature sensing in each circuit"
+    },
+    "4.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "Euroclass Cca-s1b,d1,a1 for cables in buildings"
+    },
+    "5.1": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "after-laying tests: not included, to be provided by others"
+    },
+    "5.2": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "laying supervisor on site for the full duration of pulling",
+     "annex": "data sheet",
+     "annex_fact": "laying supervisor on site for up to 10 days"
+    },
+    "7.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "offer valid for 60 days from the closing date"
+    },
+    "7.2": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 36 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.6": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "prices fixed and firm for the duration of the contract",
+     "annex": "terms",
+     "annex_fact": "prices are adjusted for changes in raw material costs and exchange rates between order and dispatch"
+    },
+    "7.7": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "advance payment of 10% against a bank guarantee",
+     "annex": "terms",
+     "annex_fact": "40% of the price is payable with the order, without security"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 3 operators is included in the price"
+    },
+    "7.9": {
+     "state": "option",
+     "gap": true,
+     "option_price": 88700,
+     "fact": "spare parts for two years of operation: offered as an option at EUR 88,700, not in the total price"
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "40% certified recycled aluminium"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warning tape and protective tiles for the full route"
+    }
+   },
+   "withdrawn": {
+    "4.5": "PVC outer sheath"
+   }
+  }
+ ]
+}

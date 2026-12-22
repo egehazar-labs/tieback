@@ -25,7 +25,7 @@ SEED = 20261222
 
 SECTIONS = {"4": "4 Technical requirements", "5": "5 Testing and services", "7": "7 Commercial requirements"}
 # Clauses whose revision is easier to meet than the original: an offer for the old value still complies.
-RELAXED = {("trf", "4.4")}
+RELAXED = {("trf", "4.4"), ("trf2", "4.4")}
 
 STYLES = (
     "A structured offer with short headings and tight bullet points, written by an engineer.",

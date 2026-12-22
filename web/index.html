@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tieback: check bids and sites against their evidence</title>
+<meta name="description" content="Checks supplier quotes against revised tenders and shows what a grid delay does to a data center site. Every finding opens its source.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v18M4 6l15 9M19 11v8"/><circle cx="19" cy="15" r="2.6"/></svg>Tieback</a>
+  <nav role="tablist" aria-label="Tools">
+    <button role="tab" id="tab-bids" aria-controls="bids" aria-selected="true">Bid check</button>
+    <button role="tab" id="tab-sites" aria-controls="sites" aria-selected="false" tabindex="-1">Site screen</button>
+  </nav>
+  <a class="code" id="code-link" href="https://github.com/egehazar-labs/tieback">Code and results</a>
+</header>
+<main>
+  <section id="bids" role="tabpanel" aria-labelledby="tab-bids">
+    <div class="lead">
+      <h1>Which bid is really the cheapest?</h1>
+      <p>Three suppliers answered a tender that was revised twice. Each quote was read against every clause in force. Select any mark to see the clause and the supplier's own words.</p>
+      <label class="pick">Tender <select id="tender"></select></label>
+    </div>
+    <div id="comparison"></div>
+    <div class="work">
+      <div id="matrix"></div>
+      <aside id="evidence" aria-live="polite"></aside>
+    </div>
+  </section>
+  <section id="sites" role="tabpanel" aria-labelledby="tab-sites" hidden>
+    <div class="lead">
+      <h1>What does a grid delay cost?</h1>
+      <p>Five possible data center sites, 24 MW each. Move the sliders to delay the leading site's grid connection or to raise interest rates, and see who leads.</p>
+    </div>
+    <div class="controls">
+      <label for="slip">Grid delay at <b id="leader-name"></b> <output id="slip-out"></output><input id="slip" type="range" min="0" max="12" step="0.5" value="0"></label>
+      <label for="bp">Change in the discount rate <output id="bp-out"></output><input id="bp" type="range" min="-100" max="400" step="25" value="0"></label>
+    </div>
+    <p id="verdict" class="verdict" aria-live="polite"></p>
+    <div class="pair">
+      <figure><figcaption><b>Value of each site</b><span>Net present value, USD million</span></figcaption><div id="ranking"></div></figure>
+      <figure><figcaption><b>Who leads, for every combination</b><span>The ring marks the sliders. Select a cell to move them.</span></figcaption><div id="map"></div></figure>
+    </div>
+    <h2>Assumptions that decide the ranking</h2>
+    <p class="note">For the leading site, the point where first place changes, against the worst case its own file allows.</p>
+    <div id="flips"></div>
+    <h2>Where the file disagrees with itself</h2>
+    <div id="conflicts"></div>
+    <h2>Brief for the committee</h2>
+    <p class="note">Written by a model from stored figures. A draft with a figure that has no source is not released.</p>
+    <article id="brief"></article>
+  </section>
+</main>
+<footer>
+  <p>All companies, sites and figures are invented. <span id="score"></span></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

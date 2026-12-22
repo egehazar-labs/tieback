@@ -15,9 +15,11 @@ import re
 from dataclasses import dataclass, field
 
 from tieback.core.documents import Clause
-from tieback.core.evidence import find_verbatim, is_specific
+from tieback.core.evidence import find_verbatim, is_specific, normalise
 from tieback.core.llm import FAST, LLM, STRONG
 from tieback.core.units import Quantity, compare, limits_in, numbers, quantities
+
+from .price import amounts_in
 
 BATCH = 45  # clauses per call; see docs/DECISIONS.md for what happens when one call has to answer more
 STATES = ("met", "shortfall", "contradicted", "excluded", "option", "silent")
@@ -57,7 +59,7 @@ PROMPT = """For each requirement, decide what the quote says about it. Return on
 
 met: the quote commits to everything the requirement asks for, or better.
 shortfall: the quote speaks to the subject but falls short of any part of the requirement.
-contradicted: one part of the quote meets the requirement and another part takes it back.
+contradicted: one part of the quote meets the requirement and another part changes that same commitment for the worse. A statement about a different subject is not a contradiction, even if it makes the commitment worth less.
 excluded: the quote leaves it out, or leaves it to others.
 option: it is offered only for an extra price outside the total.
 silent: the quote does not speak to it. A general sentence that the offer complies is not an answer to any requirement.
@@ -119,6 +121,41 @@ def doubts(clause: Clause, answer: dict, quote: str) -> list[str]:
     return []
 
 
+def shared_objections(answers: dict[str, dict]) -> dict[str, list[str]]:
+    """One sentence of small print should not count against several clauses unless each of them really falls.
+
+    "No damages for late delivery" takes back the delay damages. It does not change the delivery date.
+    """
+    held = {
+        n: normalise(a.get("against", ""))
+        for n, a in answers.items()
+        if a["verdict"] == "contradicted" and a.get("against")
+    }
+    out = {}
+    for n, text in held.items():
+        others = [m for m, t in held.items() if m != n and (t in text or text in t)]
+        if others:
+            out[n] = [
+                f"the passage held against it is also held against clause {', '.join(others)}; "
+                "it counts here only if it changes this commitment itself"
+            ]
+    return out
+
+
+def option_price(answer: dict, quote: str) -> float | None:
+    """The price of an option, taken from the quote. The model's figure is used only if it is written there."""
+    stated = answer.get("option_price")
+    if stated and stated in numbers(quote):
+        return stated
+    passage = normalise(answer.get("passage", ""))
+    for line in quote.splitlines():
+        if passage and passage in normalise(line):
+            amounts = set(amounts_in(line))
+            if len(amounts) == 1:
+                return amounts.pop()
+    return None
+
+
 def _show(q: Quantity) -> str:
     return f"{q.value:g} {q.unit}"
 
@@ -160,6 +197,7 @@ def check_quote(
         )
         if found:
             open_points[c.number] = found
+    open_points = shared_objections(answers) | open_points
     second = (
         _ask(
             llm, "second-reading", strong, [c for c in clauses if c.number in open_points], quote, open_points
@@ -189,7 +227,7 @@ def check_quote(
                 answer.get("against", ""),
                 outdated=verdict in ("shortfall", "contradicted")
                 and answers_old_version(c, f"{passage} {answer.get('against', '')}"),
-                option_price=answer.get("option_price") if verdict == "option" else None,
+                option_price=option_price(answer, quote) if verdict == "option" else None,
                 second_reading=c.number in second,
                 doubts=left,
             )

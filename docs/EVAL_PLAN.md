@@ -43,3 +43,15 @@ The planted gaps are certain. "Met" is less certain, because the filler text aro
 ## What this cannot show
 
 The documents are invented. Real quotes are longer, scanned, and messier, and real gaps are not planted. This measures whether the method works on clean text with a known answer. It does not measure time saved for a team. `docs/PILOT.md` says how that would be measured.
+
+## Addendum: the confirmation run
+
+Added on 22 December 2026, after the test split was scored and before any fresh quote was.
+
+On the test split the tool raised 8 false alarms and the careful fast prompt raised 2. Reading them showed one cause behind half of them: a single sentence of small print was held against several clauses. It also left 4 of 18 option prices blank. Both were changed, so the test split can no longer show whether the change works.
+
+Eighteen new quotes were therefore generated for the same six tenders, with new suppliers, new gaps and new text. The version from before the change (`evals/check_before.py`) and the current one both read them.
+
+- **Main reading:** false alarms before and after, on the same fresh quotes.
+- **Condition:** the fix counts only if the number of gaps found does not fall by more than one.
+- The careful single prompt runs again with both models, and the result is reported whichever way it comes out.

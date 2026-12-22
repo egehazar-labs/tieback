@@ -14,6 +14,7 @@ import statistics
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from evals.check_before import check_quote as check_before
 from tieback.bidcheck.baseline import chat, single
 from tieback.bidcheck.check import check_quote
 from tieback.bidcheck.register import build_register
@@ -25,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BIDS = ROOT / "data" / "bids"
 ARMS = {
     "tool": "Tieback",
+    "tool-before": "Tieback before the fix",
     "single-strong": f"One careful prompt, {STRONG}",
     "single-fast": f"One careful prompt, {FAST}",
     "chat-strong": f"One plain request, {STRONG}",
@@ -73,7 +75,7 @@ def by_number(rows: dict[str, dict]) -> dict[str, dict]:
 def run_arm(arm: str, packages: list[dict], split: str, fixes: dict[str, set[str]]) -> dict:
     llm = tape(f"bids-{split}-{arm}")
     registers, register_errors = {}, []
-    if arm == "tool":
+    if arm.startswith("tool"):
         for p in packages:
             clauses = in_force(build_register(llm, p["tender"], p["addenda"]))
             registers[p["package"]] = [c for c in clauses if c.number[0] in "457"]
@@ -85,8 +87,8 @@ def run_arm(arm: str, packages: list[dict], split: str, fixes: dict[str, set[str
 
     def one(job):
         p, q = job
-        if arm == "tool":
-            found = check_quote(llm, registers[p["package"]], q["text"])
+        if arm.startswith("tool"):
+            found = (check_quote if arm == "tool" else check_before)(llm, registers[p["package"]], q["text"])
             rows = {
                 f.clause: {
                     "verdict": f.verdict,
@@ -135,7 +137,7 @@ def run_arm(arm: str, packages: list[dict], split: str, fixes: dict[str, set[str
                 for s in ("contradicted", "outdated", "deviation", "missing", "excluded", "option")
             },
         }
-        if arm == "tool":
+        if arm.startswith("tool"):
             opts = [n for n, c in q["clauses"].items() if c["state"] == "option"]
             old = [n for n, c in q["clauses"].items() if c["state"] == "outdated"]
             small = [n for n, c in q["clauses"].items() if c["state"] == "contradicted"]
@@ -222,7 +224,7 @@ def summarise(split: str, arms: list[str], fixes: dict[str, set[str]]) -> dict:
                 k: {m: v[m] for m in ("missed", "false_alarms", "review")} for k, v in r["quotes"].items()
             },
         }
-        if a == "tool":
+        if a.startswith("tool"):
             for k in ("options_priced", "outdated_named", "small_print_named"):
                 report["arms"][a][k] = [sum(x[k][i] for x in rows) for i in (0, 1)]
             report["arms"][a]["second_readings"] = sum(x["second_readings"] for x in rows)
@@ -237,7 +239,7 @@ def summarise(split: str, arms: list[str], fixes: dict[str, set[str]]) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--split", choices=["dev", "test"], default="dev")
+    ap.add_argument("--split", choices=["dev", "test", "fresh"], default="dev")
     ap.add_argument("--arms", nargs="*", default=list(ARMS))
     args = ap.parse_args()
     fixes = corrections()

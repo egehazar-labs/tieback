@@ -1,0 +1,458 @@
+{
+ "package": "cab2",
+ "split": "fresh",
+ "name": "Structured cabling and fibre backbone",
+ "project": "Kestrel Data Campus, Phase 1",
+ "register": {
+  "4.1": {
+   "title": "Backbone fibre",
+   "text": "Backbone cables shall be single-mode OS2 with at least 576 fibres per route."
+  },
+  "4.2": {
+   "title": "Diverse routes",
+   "text": "Each building shall be served by two physically separate routes at least 20 m apart."
+  },
+  "4.3": {
+   "title": "Connector loss",
+   "text": "The insertion loss of each mated connector shall not exceed 0.25 dB."
+  },
+  "4.4": {
+   "title": "Copper category",
+   "text": "Copper links in the data halls shall be Category 6A, shielded."
+  },
+  "4.5": {
+   "title": "Fire class",
+   "text": "All indoor cables shall meet Euroclass B2ca-s1a,d1,a1."
+  },
+  "4.7": {
+   "title": "Spare capacity",
+   "text": "Trays and ducts shall have at least 40% spare capacity at handover."
+  },
+  "4.8": {
+   "title": "Cabinets",
+   "text": "Network cabinets shall be 52U with a static load rating of 1,800 kg."
+  },
+  "4.9": {
+   "title": "Locks",
+   "text": "Cabinet doors shall have electronic locks connected to the access control system."
+  },
+  "5.1": {
+   "title": "Test results",
+   "text": "Bidirectional OTDR and insertion loss results shall be delivered for every fibre."
+  },
+  "5.2": {
+   "title": "System warranty",
+   "text": "A manufacturer's system warranty of 25 years shall be provided for the installation."
+  },
+  "7.1": {
+   "title": "Bid validity",
+   "text": "The tender shall remain open for acceptance for at least 90 days from the closing date."
+  },
+  "7.2": {
+   "title": "Delivery",
+   "text": "The cabling systems shall be delivered to site, DAP, within 16 weeks of the purchase order."
+  },
+  "7.3": {
+   "title": "Warranty",
+   "text": "The warranty period shall be at least 24 months, starting on the date of taking-over."
+  },
+  "7.4": {
+   "title": "Performance security",
+   "text": "The Supplier shall provide an on-demand performance bond for 10% of the contract price, valid until taking-over."
+  },
+  "7.5": {
+   "title": "Delay damages",
+   "text": "Delay damages shall accrue at 1.0% of the contract price per week of delay, up to 10% in total."
+  },
+  "7.6": {
+   "title": "Price basis",
+   "text": "Prices shall be fixed and firm for the duration of the contract and not subject to any index or escalation."
+  },
+  "7.7": {
+   "title": "Advance payment",
+   "text": "The Supplier shall state the advance payment it requires, which shall not exceed 10% of the contract price and shall be covered by a bank guarantee."
+  },
+  "7.8": {
+   "title": "Training",
+   "text": "On-site training for 4 of the Purchaser's operators shall be included in the price."
+  },
+  "7.9": {
+   "title": "Spare parts",
+   "text": "Spare parts for two years of operation, as recommended by the manufacturer, shall be included in the price."
+  },
+  "4.10": {
+   "title": "Pre-terminated trunks",
+   "text": "Data hall trunks shall be factory pre-terminated with MPO-16 connectors."
+  },
+  "5.3": {
+   "title": "Night work",
+   "text": "Work in live data halls shall be carried out between 22:00 and 06:00 at no extra cost."
+  }
+ },
+ "quotes": [
+  {
+   "supplier": "Telmar Networks",
+   "style": 0,
+   "total_price": 1881000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "OS2 single-mode, 288 fibres per route"
+    },
+    "4.2": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "two physically separate routes, 20 m apart",
+     "annex": "data sheet",
+     "annex_fact": "two routes in a shared duct bank"
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "0.2 dB insertion loss per mated connector"
+    },
+    "4.4": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "Category 6, unshielded"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "indoor cables Euroclass B2ca-s1a,d1,a1"
+    },
+    "4.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "40% spare capacity in trays and ducts at handover"
+    },
+    "4.8": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "48U cabinets, 1,500 kg static load"
+    },
+    "4.9": {
+     "state": "option",
+     "gap": true,
+     "option_price": 14300,
+     "fact": "electronic cabinet locks: offered as an option at EUR 14,300, not in the total price"
+    },
+    "5.1": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's system warranty of 25 years"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 90 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 16 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "warranty of 24 months starting at taking-over",
+     "annex": "terms",
+     "annex_fact": "warranty claims are limited to defects notified within 12 months of dispatch from the works"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 1.0% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "prices fixed and firm for the duration of the contract",
+     "annex": "terms",
+     "annex_fact": "prices are adjusted for changes in raw material costs and exchange rates between order and dispatch"
+    },
+    "7.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "advance payment of 10% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 4 operators is included in the price"
+    },
+    "7.9": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "spare parts for two years of operation: not included, to be provided by others"
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "factory pre-terminated trunks with MPO-16 connectors"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "work in live halls between 22:00 and 06:00 at no extra cost"
+    }
+   },
+   "withdrawn": {
+    "4.6": "printed labels at both ends"
+   }
+  },
+  {
+   "supplier": "Northgate Cabling",
+   "style": 1,
+   "total_price": 1741000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "OS2 single-mode, 288 fibres per route"
+    },
+    "4.2": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "two physically separate routes, 20 m apart",
+     "annex": "data sheet",
+     "annex_fact": "two routes in a shared duct bank"
+    },
+    "4.3": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "0.35 dB insertion loss per mated connector"
+    },
+    "4.4": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "Category 6, unshielded"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "indoor cables Euroclass B2ca-s1a,d1,a1"
+    },
+    "4.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "40% spare capacity in trays and ducts at handover"
+    },
+    "4.8": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "48U cabinets, 1,500 kg static load"
+    },
+    "4.9": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "electronic cabinet locks: not included, to be provided by others"
+    },
+    "5.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "bidirectional OTDR and insertion loss results for every fibre"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's system warranty of 25 years"
+    },
+    "7.1": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "offer valid for 90 days from the closing date",
+     "annex": "terms",
+     "annex_fact": "the seller may withdraw or change an offer at any time, and offers lapse after 30 days"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 98 days after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 36 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 1.0% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "prices fixed and firm for the duration of the contract",
+     "annex": "terms",
+     "annex_fact": "prices are adjusted for changes in raw material costs and exchange rates between order and dispatch"
+    },
+    "7.7": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.8": {
+     "state": "option",
+     "gap": true,
+     "option_price": 33300,
+     "fact": "on-site training for 4 operators: offered as an option at EUR 33,300, not in the total price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "work in live halls between 22:00 and 06:00 at no extra cost"
+    }
+   },
+   "withdrawn": {
+    "4.6": "printed labels at both ends"
+   }
+  },
+  {
+   "supplier": "Boğaz Ağ Teknolojileri A.Ş.",
+   "style": 2,
+   "total_price": 1980000,
+   "clauses": {
+    "4.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "OS2 single-mode, 576 fibres per route"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "two physically separate routes, 20 m apart"
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "0.25 dB insertion loss per mated connector"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "Category 6A, shielded"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "indoor cables Euroclass B2ca-s1a,d1,a1"
+    },
+    "4.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "40% spare capacity in trays and ducts at handover"
+    },
+    "4.8": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "48U cabinets, 1,500 kg static load"
+    },
+    "4.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "electronic cabinet locks connected to access control"
+    },
+    "5.1": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "bidirectional OTDR and insertion loss results for every fibre",
+     "annex": "data sheet",
+     "annex_fact": "unidirectional OTDR results for a 10% sample of fibres"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's system warranty of 25 years"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 90 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 16 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 36 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 1.0% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "prices subject to adjustment against the LME copper index at the date of order"
+    },
+    "7.7": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "advance payment of 10% against a bank guarantee",
+     "annex": "terms",
+     "annex_fact": "40% of the price is payable with the order, without security"
+    },
+    "7.8": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.9": {
+     "state": "option",
+     "gap": true,
+     "option_price": 28600,
+     "fact": "spare parts for two years of operation: offered as an option at EUR 28,600, not in the total price"
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "factory pre-terminated trunks with MPO-16 connectors"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "work in live halls between 22:00 and 06:00 at no extra cost"
+    }
+   },
+   "withdrawn": {
+    "4.6": "printed labels at both ends"
+   }
+  }
+ ]
+}

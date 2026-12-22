@@ -1,0 +1,458 @@
+{
+ "package": "fir2",
+ "split": "fresh",
+ "name": "Fire detection and gas suppression",
+ "project": "Kestrel Data Campus, Phase 1",
+ "register": {
+  "4.1": {
+   "title": "Extinguishing agent",
+   "text": "The extinguishing agent shall be an inert gas mixture. Halocarbon agents are not accepted."
+  },
+  "4.2": {
+   "title": "Discharge time",
+   "text": "95% of the design concentration shall be reached within 60 seconds."
+  },
+  "4.3": {
+   "title": "Nozzle noise",
+   "text": "Discharge nozzles shall be of the silent type with a sound level not above 100 dB, to protect hard disk drives."
+  },
+  "4.4": {
+   "title": "Aspirating detection",
+   "text": "Very early smoke detection shall be by aspirating detectors of class A to EN 54-20."
+  },
+  "4.5": {
+   "title": "Detection zones",
+   "text": "A gas release shall require confirmation from two independent detection zones."
+  },
+  "4.7": {
+   "title": "Pressure relief",
+   "text": "Pressure relief dampers with calculations shall be provided for each hall."
+  },
+  "4.8": {
+   "title": "Hold time",
+   "text": "The design concentration shall be held for at least 20 minutes, shown by a room integrity test."
+  },
+  "4.9": {
+   "title": "Control panels",
+   "text": "Fire control panels shall be networked in a fault-tolerant loop."
+  },
+  "5.1": {
+   "title": "Approval",
+   "text": "Approval of the design by the local fire authority shall be obtained by the Supplier."
+  },
+  "5.2": {
+   "title": "Maintenance",
+   "text": "Two maintenance visits a year shall be included during the warranty period."
+  },
+  "7.1": {
+   "title": "Bid validity",
+   "text": "The tender shall remain open for acceptance for at least 90 days from the closing date."
+  },
+  "7.2": {
+   "title": "Delivery",
+   "text": "The systems shall be delivered to site, DAP, within 20 weeks of the purchase order."
+  },
+  "7.3": {
+   "title": "Warranty",
+   "text": "The warranty period shall be at least 36 months, starting on the date of taking-over."
+  },
+  "7.4": {
+   "title": "Performance security",
+   "text": "The Supplier shall provide an on-demand performance bond for 5% of the contract price, valid until taking-over."
+  },
+  "7.5": {
+   "title": "Delay damages",
+   "text": "Delay damages shall accrue at 0.5% of the contract price per week of delay, up to 10% in total."
+  },
+  "7.6": {
+   "title": "Price basis",
+   "text": "Prices shall be fixed and firm for the duration of the contract and not subject to any index or escalation."
+  },
+  "7.7": {
+   "title": "Advance payment",
+   "text": "The Supplier shall state the advance payment it requires, which shall not exceed 10% of the contract price and shall be covered by a bank guarantee."
+  },
+  "7.8": {
+   "title": "Training",
+   "text": "On-site training for 12 of the Purchaser's operators shall be included in the price."
+  },
+  "7.9": {
+   "title": "Spare parts",
+   "text": "Spare parts for two years of operation, as recommended by the manufacturer, shall be included in the price."
+  },
+  "4.10": {
+   "title": "Lithium battery rooms",
+   "text": "The battery rooms shall have a separate water mist system."
+  },
+  "5.3": {
+   "title": "Integration test",
+   "text": "The Supplier shall take part in the integrated systems test of the building for at least 5 days."
+  }
+ },
+ "quotes": [
+  {
+   "supplier": "Sentinel Løsninger AS",
+   "style": 0,
+   "total_price": 2581000,
+   "clauses": {
+    "4.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "inert gas agent IG-55"
+    },
+    "4.2": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "silent nozzles, 100 dB"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "aspirating detectors, class A to EN 54-20"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "release only on confirmation from two independent zones"
+    },
+    "4.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "pressure relief dampers with calculations for each hall"
+    },
+    "4.8": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "10 minutes hold time, shown by room integrity test"
+    },
+    "4.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "control panels networked in a fault-tolerant loop"
+    },
+    "5.1": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "obtaining approval from the local fire authority: not included, to be provided by others"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "two maintenance visits a year during warranty"
+    },
+    "7.1": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "offer valid for 45 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 20 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "warranty of 24 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "on-demand performance bond for 5% of the contract price, valid until taking-over",
+     "annex": "terms",
+     "annex_fact": "the seller does not issue on-demand bonds; a letter from the parent company is available instead"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "advance payment of 10% against a bank guarantee",
+     "annex": "terms",
+     "annex_fact": "40% of the price is payable with the order, without security"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 12 operators is included in the price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "option",
+     "gap": true,
+     "option_price": 23500,
+     "fact": "the water mist system for the battery rooms: offered as an option at EUR 23,500, not in the total price"
+    },
+    "5.3": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "participation in the integrated systems test for 5 days",
+     "annex": "data sheet",
+     "annex_fact": "participation in the integrated systems test for 2 days"
+    }
+   },
+   "withdrawn": {
+    "4.6": "connected reserve bank, 50% capacity"
+   }
+  },
+  {
+   "supplier": "Hartwell Fire Systems",
+   "style": 1,
+   "total_price": 2685000,
+   "clauses": {
+    "4.1": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "95% of design concentration within 60 seconds"
+    },
+    "4.3": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "silent nozzles, 110 dB"
+    },
+    "4.4": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "aspirating detectors, class A to EN 54-20",
+     "annex": "data sheet",
+     "annex_fact": "aspirating detectors, class C to EN 54-20"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "release only on confirmation from two independent zones"
+    },
+    "4.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "pressure relief dampers with calculations for each hall"
+    },
+    "4.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "20 minutes hold time, shown by room integrity test"
+    },
+    "4.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "control panels networked in a fault-tolerant loop"
+    },
+    "5.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "design approval by the local fire authority obtained by us"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "two maintenance visits a year during warranty"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 90 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 126 days after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 3 years starting at taking-over"
+    },
+    "7.4": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "on-demand performance bond for 5% of the contract price, valid until taking-over",
+     "annex": "terms",
+     "annex_fact": "the seller does not issue on-demand bonds; a letter from the parent company is available instead"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "advance payment of 10% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "option",
+     "gap": true,
+     "option_price": 37800,
+     "fact": "on-site training for 12 operators: offered as an option at EUR 37,800, not in the total price"
+    },
+    "7.9": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "separate water mist system for the battery rooms"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "participation in the integrated systems test for 5 days"
+    }
+   },
+   "withdrawn": {
+    "4.6": "connected reserve bank, 50% capacity"
+   }
+  },
+  {
+   "supplier": "Anadolu Yangın Güvenlik A.Ş.",
+   "style": 2,
+   "total_price": 2408000,
+   "clauses": {
+    "4.1": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.2": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "95% of design concentration within 120 seconds"
+    },
+    "4.3": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "silent nozzles, 110 dB"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "aspirating detectors, class A to EN 54-20"
+    },
+    "4.5": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "release only on confirmation from two independent zones",
+     "annex": "data sheet",
+     "annex_fact": "release on confirmation from one zone"
+    },
+    "4.7": {
+     "state": "option",
+     "gap": true,
+     "option_price": 28900,
+     "fact": "pressure relief dampers: offered as an option at EUR 28,900, not in the total price"
+    },
+    "4.8": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "10 minutes hold time, shown by room integrity test"
+    },
+    "4.9": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "stand-alone control panels"
+    },
+    "5.1": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "obtaining approval from the local fire authority: not included, to be provided by others"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "two maintenance visits a year during warranty"
+    },
+    "7.1": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "offer valid for 90 days from the closing date",
+     "annex": "terms",
+     "annex_fact": "the seller may withdraw or change an offer at any time, and offers lapse after 30 days"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 126 days after purchase order"
+    },
+    "7.3": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 5% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "prices fixed and firm for the duration of the contract",
+     "annex": "terms",
+     "annex_fact": "prices are adjusted for changes in raw material costs and exchange rates between order and dispatch"
+    },
+    "7.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "advance payment of 10% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 12 operators is included in the price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "separate water mist system for the battery rooms"
+    },
+    "5.3": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "participation in the integrated systems test for 2 days"
+    }
+   },
+   "withdrawn": {
+    "4.6": "connected reserve bank, 50% capacity"
+   }
+  }
+ ]
+}

@@ -91,7 +91,9 @@ def test_another_project_does_not_exist_for_an_outsider(world):
 def test_the_database_itself_hides_other_projects(world):
     with db.session(world["app"], world["users"]["outsider"][0]) as conn:
         for table in ("document", "finding", "bid_check", "llm_call", "audit_event"):
-            query = psycopg.sql.SQL("select count(*) as n from {} where project_id = %s").format(psycopg.sql.Identifier(table))
+            query = psycopg.sql.SQL("select count(*) as n from {} where project_id = %s").format(
+                psycopg.sql.Identifier(table)
+            )
             assert conn.execute(query, (world["project"],)).fetchone()["n"] == 0
     with db.session(world["app"]) as conn:  # no identity at all
         assert conn.execute("select count(*) as n from document").fetchone()["n"] == 0

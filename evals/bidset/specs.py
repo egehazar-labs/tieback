@@ -6,7 +6,7 @@ All companies, projects and prices are invented.
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 
 
 @dataclass(frozen=True)
@@ -1438,4 +1438,16 @@ CAB = Package(
     ("Meridian Network Infrastructure", "Castellan Fibre Ltd", "Yıldız Altyapı Çözümleri A.Ş."),
 )
 
-PACKAGES: tuple[Package, ...] = (GEN, SWG, UPS, CHL, TRF, CBL, FIR, CAB)
+# Fresh quotes for the six test tenders, written after the test split was scored, to measure a fix on unseen text.
+FRESH = {
+    "ups": ("Varden Kraft AS", "Selwyn Power Systems", "Anka Enerji Çözümleri A.Ş."),
+    "chl": ("Oberland Kältetechnik GmbH", "Penrose Cooling", "Marmara İklim Sistemleri A.Ş."),
+    "trf": ("Transelektra d.d.", "Whitcombe Transformers", "Kuzey Trafo Sanayi A.Ş."),
+    "cbl": ("Norrland Kabel AB", "Ellery Cable Works", "Pamukkale Kablo A.Ş."),
+    "fir": ("Sentinel Løsninger AS", "Hartwell Fire Systems", "Anadolu Yangın Güvenlik A.Ş."),
+    "cab": ("Telmar Networks", "Northgate Cabling", "Boğaz Ağ Teknolojileri A.Ş."),
+}
+_FIRST = (GEN, SWG, UPS, CHL, TRF, CBL, FIR, CAB)
+PACKAGES: tuple[Package, ...] = _FIRST + tuple(
+    replace(p, id=f"{p.id}2", split="fresh", suppliers=FRESH[p.id]) for p in _FIRST if p.id in FRESH
+)

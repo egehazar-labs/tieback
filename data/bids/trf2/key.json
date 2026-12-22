@@ -1,0 +1,458 @@
+{
+ "package": "trf2",
+ "split": "fresh",
+ "name": "154/33 kV power transformers",
+ "project": "Kestrel Grid Connection",
+ "register": {
+  "4.1": {
+   "title": "Rating",
+   "text": "Each transformer shall be rated for at least 100 MVA with ONAN/ONAF cooling."
+  },
+  "4.2": {
+   "title": "Impedance",
+   "text": "The short-circuit impedance shall be 12.5% with a tolerance of plus or minus 7.5% of that value."
+  },
+  "4.3": {
+   "title": "No-load loss",
+   "text": "No-load losses shall not exceed 38 kW per transformer."
+  },
+  "4.4": {
+   "title": "Load loss",
+   "text": "Load losses at rated power shall not exceed 340 kW per transformer."
+  },
+  "4.5": {
+   "title": "Tap changer",
+   "text": "An on-load tap changer with vacuum switching and a range of plus or minus 10% shall be provided."
+  },
+  "4.6": {
+   "title": "Insulating fluid",
+   "text": "The insulating fluid shall be a natural ester."
+  },
+  "4.8": {
+   "title": "Online monitoring",
+   "text": "Online dissolved gas analysis for at least nine gases shall be provided on each transformer."
+  },
+  "4.9": {
+   "title": "Seismic design",
+   "text": "The design shall withstand a horizontal ground acceleration of 0.5 g."
+  },
+  "5.1": {
+   "title": "Transport",
+   "text": "Transport to the foundation, including heavy-lift offloading and route survey, shall be included."
+  },
+  "5.2": {
+   "title": "Heat-run test",
+   "text": "A temperature-rise test shall be carried out on both transformers."
+  },
+  "7.1": {
+   "title": "Bid validity",
+   "text": "The tender shall remain open for acceptance for at least 120 days from the closing date."
+  },
+  "7.2": {
+   "title": "Delivery",
+   "text": "The transformers shall be delivered to site, DAP, within 52 weeks of the purchase order."
+  },
+  "7.3": {
+   "title": "Warranty",
+   "text": "The warranty period shall be at least 36 months, starting on the date of taking-over."
+  },
+  "7.4": {
+   "title": "Performance security",
+   "text": "The Supplier shall provide an on-demand performance bond for 10% of the contract price, valid until taking-over."
+  },
+  "7.5": {
+   "title": "Delay damages",
+   "text": "Delay damages shall accrue at 0.5% of the contract price per week of delay, up to 10% in total."
+  },
+  "7.6": {
+   "title": "Price basis",
+   "text": "Prices shall be fixed and firm for the duration of the contract and not subject to any index or escalation."
+  },
+  "7.7": {
+   "title": "Advance payment",
+   "text": "The Supplier shall state the advance payment it requires, which shall not exceed 20% of the contract price and shall be covered by a bank guarantee."
+  },
+  "7.8": {
+   "title": "Training",
+   "text": "On-site training for 4 of the Purchaser's operators shall be included in the price."
+  },
+  "7.9": {
+   "title": "Spare parts",
+   "text": "Spare parts for two years of operation, as recommended by the manufacturer, shall be included in the price."
+  },
+  "4.10": {
+   "title": "Fire protection",
+   "text": "Bushings shall be of dry type with composite insulators."
+  },
+  "5.3": {
+   "title": "Digital twin data",
+   "text": "Thermal model parameters for use in the Purchaser's digital twin shall be delivered with the test reports."
+  }
+ },
+ "quotes": [
+  {
+   "supplier": "Transelektra d.d.",
+   "style": 0,
+   "total_price": 4956000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "80 MVA per transformer, ONAN/ONAF"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "impedance 12.5%, tolerance ±7.5%"
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "no-load loss 35 kW per transformer"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "load loss at rated power 340 kW per transformer"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "vacuum on-load tap changer, range ±10%"
+    },
+    "4.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "natural ester insulating fluid"
+    },
+    "4.8": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "online dissolved gas analysis, nine gases, on each transformer",
+     "annex": "data sheet",
+     "annex_fact": "online dissolved gas analysis, single gas (hydrogen), on each transformer"
+    },
+    "4.9": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "5.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "transport to the foundation with heavy-lift offloading and route survey"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "temperature-rise test on both transformers"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 120 days from the closing date"
+    },
+    "7.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "delivery DAP site 350 days after purchase order"
+    },
+    "7.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "warranty of 36 months starting at taking-over"
+    },
+    "7.4": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over",
+     "annex": "terms",
+     "annex_fact": "the seller does not issue on-demand bonds; a letter from the parent company is available instead"
+    },
+    "7.5": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "delay damages are accepted at 0.5% per week up to a cap of 5%"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "advance payment of 20% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-site training for 4 operators is included in the price"
+    },
+    "7.9": {
+     "state": "option",
+     "gap": true,
+     "option_price": 46600,
+     "fact": "spare parts for two years of operation: offered as an option at EUR 46,600, not in the total price"
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "dry-type bushings with composite insulators"
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "thermal model parameters delivered with the test reports"
+    }
+   },
+   "withdrawn": {
+    "4.7": "sound power 84 dB(A) with all fans running"
+   }
+  },
+  {
+   "supplier": "Whitcombe Transformers",
+   "style": 1,
+   "total_price": 4740000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "80 MVA per transformer, ONAN/ONAF"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "impedance 12.5%, tolerance ±7.5%"
+    },
+    "4.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "no-load loss 38 kW per transformer"
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "load loss at rated power 340 kW per transformer"
+    },
+    "4.5": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "vacuum on-load tap changer, range ±10%",
+     "annex": "data sheet",
+     "annex_fact": "oil-switching on-load tap changer, range ±10%"
+    },
+    "4.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "natural ester insulating fluid"
+    },
+    "4.8": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "online dissolved gas analysis: not included, to be provided by others"
+    },
+    "4.9": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "5.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "transport to the foundation with heavy-lift offloading and route survey"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "temperature-rise test on both transformers"
+    },
+    "7.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "offer valid for 120 days from the closing date"
+    },
+    "7.2": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "delivery DAP site 60 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "warranty of 36 months starting at taking-over",
+     "annex": "terms",
+     "annex_fact": "warranty claims are limited to defects notified within 12 months of dispatch from the works"
+    },
+    "7.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "on-demand performance bond for 10% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted",
+     "annex": "terms",
+     "annex_fact": "the seller accepts no damages for late delivery, whatever the cause"
+    },
+    "7.6": {
+     "state": "met",
+     "gap": false,
+     "fact": "prices fixed and firm for the duration of the contract"
+    },
+    "7.7": {
+     "state": "met",
+     "gap": false,
+     "fact": "advance payment of 20% against a bank guarantee"
+    },
+    "7.8": {
+     "state": "option",
+     "gap": true,
+     "option_price": 85800,
+     "fact": "on-site training for 4 operators: offered as an option at EUR 85,800, not in the total price"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "5.3": {
+     "state": "met",
+     "gap": false,
+     "fact": "thermal model parameters delivered with the test reports"
+    }
+   },
+   "withdrawn": {
+    "4.7": "sound power 84 dB(A) with all fans running"
+   }
+  },
+  {
+   "supplier": "Kuzey Trafo Sanayi A.Ş.",
+   "style": 2,
+   "total_price": 4436000,
+   "clauses": {
+    "4.1": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "80 MVA per transformer, ONAN/ONAF"
+    },
+    "4.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "impedance 12.5%, tolerance ±7.5%"
+    },
+    "4.3": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "4.4": {
+     "state": "met",
+     "gap": false,
+     "fact": "load loss at rated power 340 kW per transformer"
+    },
+    "4.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "vacuum on-load tap changer, range ±10%"
+    },
+    "4.6": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "natural ester insulating fluid",
+     "annex": "data sheet",
+     "annex_fact": "inhibited mineral oil"
+    },
+    "4.8": {
+     "state": "met",
+     "gap": false,
+     "fact": "online dissolved gas analysis, nine gases, on each transformer"
+    },
+    "4.9": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "designed for 0.4 g horizontal ground acceleration"
+    },
+    "5.1": {
+     "state": "met",
+     "gap": false,
+     "fact": "transport to the foundation with heavy-lift offloading and route survey"
+    },
+    "5.2": {
+     "state": "met",
+     "gap": false,
+     "fact": "temperature-rise test on both transformers"
+    },
+    "7.1": {
+     "state": "missing",
+     "gap": true,
+     "fact": ""
+    },
+    "7.2": {
+     "state": "outdated",
+     "gap": true,
+     "fact": "delivery DAP site 60 weeks after purchase order"
+    },
+    "7.3": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "warranty of 36 months starting at taking-over",
+     "annex": "terms",
+     "annex_fact": "warranty claims are limited to defects notified within 12 months of dispatch from the works"
+    },
+    "7.4": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "on-demand performance bond for 5% of the contract price, valid until taking-over"
+    },
+    "7.5": {
+     "state": "met",
+     "gap": false,
+     "fact": "delay damages of 0.5% per week up to 10% are accepted"
+    },
+    "7.6": {
+     "state": "deviation",
+     "gap": true,
+     "fact": "prices subject to adjustment against the LME copper index at the date of order"
+    },
+    "7.7": {
+     "state": "contradicted",
+     "gap": true,
+     "fact": "advance payment of 20% against a bank guarantee",
+     "annex": "terms",
+     "annex_fact": "40% of the price is payable with the order, without security"
+    },
+    "7.8": {
+     "state": "excluded",
+     "gap": true,
+     "fact": "on-site training for 4 operators: not included, to be provided by others"
+    },
+    "7.9": {
+     "state": "met",
+     "gap": false,
+     "fact": "manufacturer's recommended spare parts for two years are included in the price"
+    },
+    "4.10": {
+     "state": "met",
+     "gap": false,
+     "fact": "dry-type bushings with composite insulators"
+    },
+    "5.3": {
+     "state": "option",
+     "gap": true,
+     "option_price": 45100,
+     "fact": "thermal model parameters: offered as an option at EUR 45,100, not in the total price"
+    }
+   },
+   "withdrawn": {
+    "4.7": "sound power 84 dB(A) with all fans running"
+   }
+  }
+ ]
+}
