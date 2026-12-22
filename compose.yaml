@@ -20,6 +20,7 @@ services:
       TIEBACK_APP_PASSWORD: ${TIEBACK_APP_PASSWORD}
       TIEBACK_LLM: anthropic
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      TIEBACK_PRICES: ${TIEBACK_PRICES:-}
     ports: ["127.0.0.1:8000:8000"]
 volumes:
   data:

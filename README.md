@@ -82,14 +82,14 @@ Everything replays from recorded model replies, so no API key is needed:
 
 ```bash
 uv sync
-uv run pytest                                   # 42 tests, starts its own PostgreSQL
+uv run pytest                                   # starts its own PostgreSQL
 uv run python -m evals.run_bids --split fresh   --arms tool tool-before single-strong single-fast
 uv run tieback check --tender data/bids/gen/tender_rev0.md \
   --addendum data/bids/gen/addendum_1.md --addendum data/bids/gen/addendum_2.md \
   --quote data/bids/gen/quotes/b.md --cassette evals/cassettes/bids-dev-tool.jsonl
 ```
 
-For your own documents, set `TIEBACK_LLM=anthropic` and `ANTHROPIC_API_KEY`. `docker compose up -d` starts the API with PostgreSQL. Its reference is at `/docs`.
+For your own documents, set `TIEBACK_LLM=anthropic`, `ANTHROPIC_API_KEY`, and `TIEBACK_PRICES` with the token prices of both models. Without prices it refuses to run, because it could not keep to a budget. [`compose.yaml`](compose.yaml) starts the API with PostgreSQL, and its reference is at `/docs`.
 
 ## Limits
 
@@ -97,6 +97,7 @@ For your own documents, set `TIEBACK_LLM=anthropic` and `ANTHROPIC_API_KEY`. `do
 - The gaps were planted by me, and the filler text was written by a model. Real offers are longer and stranger.
 - "Met" means the offer says so. It does not mean the equipment does it.
 - The site model is a screening model: one currency, no tax and no debt.
+- The recorded runs used Claude through its command line. The API backend sends the same prompts and is tested with a stand-in client.
 
 ---
 

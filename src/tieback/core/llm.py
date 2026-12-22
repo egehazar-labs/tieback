@@ -143,8 +143,17 @@ def _claude_cli(model: str, system: str, user: str, schema: dict):
     )
 
 
-# USD per million tokens (input, output). Check against the current price list before relying on them.
-PRICES = {k: tuple(v) for k, v in json.loads(os.environ.get("TIEBACK_PRICES", "{}")).items()}
+def _price(model: str) -> tuple[float, float]:
+    """USD per million input and output tokens, from TIEBACK_PRICES.
+
+    There is no default. A call logged at zero cost would quietly switch off the project budget.
+    """
+    prices = json.loads(os.environ.get("TIEBACK_PRICES") or "{}")
+    if model not in prices:
+        raise LLMError(
+            f'set TIEBACK_PRICES, for example {{"{model}": [input, output]}} in USD per million tokens'
+        )
+    return tuple(prices[model])
 
 
 def _anthropic(model: str, system: str, user: str, schema: dict):
@@ -152,6 +161,7 @@ def _anthropic(model: str, system: str, user: str, schema: dict):
         import anthropic
     except ImportError as e:
         raise LLMError("pip install 'tieback[anthropic]' to use this backend") from e
+    price_in, price_out = _price(model)
     started = time.monotonic()
     try:
         reply = anthropic.Anthropic().messages.create(
@@ -168,6 +178,5 @@ def _anthropic(model: str, system: str, user: str, schema: dict):
     block = next((b for b in reply.content if b.type == "tool_use"), None)
     if block is None:
         raise LLMError("no structured output")
-    price_in, price_out = PRICES.get(model, (0.0, 0.0))
     cost = (reply.usage.input_tokens * price_in + reply.usage.output_tokens * price_out) / 1e6
     return block.input, reply.usage.input_tokens, reply.usage.output_tokens, cost, ms
